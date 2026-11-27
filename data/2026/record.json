@@ -1,0 +1,21 @@
+{
+ "common": 0,
+ "flags": {
+  "aftertax": 0,
+  "n": 0,
+  "pretax": 0
+ },
+ "games": 0,
+ "own": {
+  "Kalshi (mid)": null,
+  "Model": null,
+  "Polymarket (mid)": null,
+  "Sportsbook (no-vig)": null
+ },
+ "same": {
+  "Kalshi (mid)": null,
+  "Model": null,
+  "Polymarket (mid)": null,
+  "Sportsbook (no-vig)": null
+ }
+}

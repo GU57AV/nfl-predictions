@@ -1,0 +1,46 @@
+name: Update predictions
+
+on:
+  schedule:
+    - cron: "0 11 * * *"     # every day, 6 AM US Eastern in winter (7 AM in summer)
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write            # to commit the report
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # nflverse downloads (about 25 MB after trimming); past seasons never change, so keep them
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: nflverse-${{ github.run_id }}
+          restore-keys: nflverse-
+
+      - name: Build report
+        run: python report.py
+
+      - name: Commit if anything changed
+        run: |
+          git add README.md reports data
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Update predictions $(date -u +%Y-%m-%d)"
+          git push
