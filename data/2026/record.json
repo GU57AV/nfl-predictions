@@ -1,21 +1,61 @@
 {
- "common": 0,
+ "common": 1,
  "flags": {
   "aftertax": 0,
   "n": 0,
   "pretax": 0
  },
- "games": 0,
+ "games": 1,
  "own": {
-  "Kalshi (mid)": null,
-  "Model": null,
-  "Polymarket (mid)": null,
-  "Sportsbook (no-vig)": null
+  "Kalshi (mid)": {
+   "acc": 1.0,
+   "brier": 0.15602500000000002,
+   "logloss": 0.5025268209512956,
+   "n": 1
+  },
+  "Model": {
+   "acc": 1.0,
+   "brier": 0.12645136,
+   "logloss": 0.43943562767931776,
+   "n": 1
+  },
+  "Polymarket (mid)": {
+   "acc": 1.0,
+   "brier": 0.15602500000000002,
+   "logloss": 0.5025268209512956,
+   "n": 1
+  },
+  "Sportsbook (no-vig)": {
+   "acc": 1.0,
+   "brier": 0.17305600000000004,
+   "logloss": 0.53785429615391,
+   "n": 1
+  }
  },
  "same": {
-  "Kalshi (mid)": null,
-  "Model": null,
-  "Polymarket (mid)": null,
-  "Sportsbook (no-vig)": null
+  "Kalshi (mid)": {
+   "acc": 1.0,
+   "brier": 0.15602500000000002,
+   "logloss": 0.5025268209512956,
+   "n": 1
+  },
+  "Model": {
+   "acc": 1.0,
+   "brier": 0.12645136,
+   "logloss": 0.43943562767931776,
+   "n": 1
+  },
+  "Polymarket (mid)": {
+   "acc": 1.0,
+   "brier": 0.15602500000000002,
+   "logloss": 0.5025268209512956,
+   "n": 1
+  },
+  "Sportsbook (no-vig)": {
+   "acc": 1.0,
+   "brier": 0.17305600000000004,
+   "logloss": 0.53785429615391,
+   "n": 1
+  }
  }
 }
