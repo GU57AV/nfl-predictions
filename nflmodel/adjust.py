@@ -7,7 +7,8 @@ them. This stage corrects for two things the stats can't see:
   regressed toward replacement level). The team's pass stats reflect the mix of QBs who took its
   dropbacks; the adjustment is starter's rating minus that mix.
 * Injuries elsewhere. Players listed Out / Doubtful / Questionable on the final injury report, each
-  weighted by their usual snap share, summed by position group. QBs are left out (handled above).
+  weighted by their usual snap share, summed by position group. QBs are left out (handled above;
+  for unplayed games a projected starter listed Out or Doubtful is replaced by the backup).
 
 These become home-minus-away features in a logistic regression that uses the efficiency model's
 logit as a fixed offset, so the weights are learned from game results rather than guessed.
@@ -224,8 +225,52 @@ class GameFeatures:
     detail: dict                   # for printing
 
 
+QB_OUT = ("Out", "Doubtful")
+BACKUP = "backup"                # placeholder id: rated at replacement level
+
+
+def qb_listed_out(pl: Players, season: int, week: int, team: str, name: str) -> bool:
+    """Is this QB Out or Doubtful on the team's latest injury report at or before `week`?
+    Carrying the last report forward covers next week's game before its report is published."""
+    if not name:
+        return False
+    rows = [i for i in pl.injuries(season) if i.team == team and i.week <= week]
+    if not rows:
+        return False
+    last = max(i.week for i in rows)
+    n = data.norm_name(name)
+    return any(i.week == last and i.position == "QB" and i.name == n and i.status in QB_OUT for i in rows)
+
+
+def backup_qb(pl: Players, season: int, week: int, team: str, out_id: str, view: QBView) -> str:
+    """The team's QB with the most dropbacks this season, other than the injured starter and not
+    listed out himself; BACKUP (replacement level) if there is none."""
+    db = defaultdict(float)
+    for r in pl.qb(season):
+        if r.team == team and r.week < week and r.player_id != out_id:
+            db[r.player_id] += r.dropbacks
+    for pid in sorted(db, key=db.get, reverse=True):
+        if not qb_listed_out(pl, season, week, team, view.names.get(pid, "")):
+            return pid
+    return BACKUP
+
+
+def projected_qb(pl: Players, g: data.Game, team: str, qb_id: str, qb_name: str, view: QBView):
+    """For unplayed games, swap a projected starter listed Out/Doubtful for the backup.
+    (The schedule's projected starter often lags the injury report.)"""
+    if g.home_score is not None or not qb_id:
+        return qb_id, qb_name
+    name = qb_name or view.names.get(qb_id, "")
+    if not qb_listed_out(pl, g.season, g.week, team, name):
+        return qb_id, qb_name
+    b = backup_qb(pl, g.season, g.week, team, qb_id, view)
+    bname = view.names.get(b, "backup") if b != BACKUP else "backup"
+    return b, f"{bname} ({name} out)"
+
+
 def game_features(pl: Players, g: data.Game, view: QBView, shares) -> GameFeatures:
     def side(team, qb_id, qb_name):
+        qb_id, qb_name = projected_qb(pl, g, team, qb_id, qb_name, view)
         qd = view.q(qb_id) - view.mix.get(team, view.league) if qb_id else 0.0
         inj = injury_load(pl, g.season, g.week, team, shares)
         return [qd] + [inj[k] for k in GROUPS], qb_name or view.names.get(qb_id, "?"), view.q(qb_id) if qb_id else None

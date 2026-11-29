@@ -100,7 +100,11 @@ home-minus-away features:
   0.6 and 0.3), regressed with 250 dropbacks of replacement-level play. Replacement level is
   measured from QBs with little playing time. The feature is the starter's rating minus the
   dropback-weighted rating of the QBs behind the team's stats. Starters come from the nflverse
-  schedule, which lists projected starters for upcoming games. Weight: about +3.1 per EPA/dropback.
+  schedule, which lists projected starters for upcoming games. That projection often lags the injury
+  report, so for upcoming games a projected starter listed Out or Doubtful on the team's latest
+  report is replaced by the team's QB with the most dropbacks this season (or a replacement-level
+  backup if none); the report table shows this as "backup (starter out)". Weight: about +3.1 per
+  EPA/dropback.
 - **Injuries:** players listed Out, Doubtful or Questionable (weights 1, 0.75 and 0.15) on the NFL's
   official injury report, times their usual snap share, summed by position group (OL, skill
   positions, DL, LB, DB), with QBs left out. The weights are small, from −0.02 to −0.21 per
