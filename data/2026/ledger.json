@@ -1,4 +1,6198 @@
 {
+ "2026_01_ARI_LAC": {
+  "away": "ARI",
+  "away_qb": "Jacoby Brissett",
+  "backfill": true,
+  "book": 0.7867,
+  "flags": [],
+  "game_id": "2026_01_ARI_LAC",
+  "gameday": "2026-09-13",
+  "home": "LAC",
+  "home_qb": "Justin Herbert",
+  "injuries": [
+   2.2,
+   0.23
+  ],
+  "kickoff": "2026-09-13T20:25:00+00:00",
+  "margin": 8.01,
+  "model": 0.7226,
+  "model_base": 0.6725,
+  "near": [],
+  "qb_delta": [
+   -0.051,
+   -0.007
+  ],
+  "result": [
+   26.0,
+   14.0
+  ],
+  "score": [
+   19.4,
+   27.4
+  ],
+  "snapshot": null,
+  "spread": 8.5,
+  "total": 46.74,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_ATL_PIT": {
+  "away": "ATL",
+  "away_qb": "Cooper Rush",
+  "backfill": true,
+  "book": 0.718,
+  "flags": [],
+  "game_id": "2026_01_ATL_PIT",
+  "gameday": "2026-09-13",
+  "home": "PIT",
+  "home_qb": "Aaron Rodgers",
+  "injuries": [
+   1.66,
+   0.14
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": 7.06,
+  "model": 0.6986,
+  "model_base": 0.6201,
+  "near": [],
+  "qb_delta": [
+   -0.109,
+   -0.021
+  ],
+  "result": [
+   13.0,
+   20.0
+  ],
+  "score": [
+   18.5,
+   25.6
+  ],
+  "snapshot": null,
+  "spread": 6.5,
+  "total": 44.04,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_BAL_IND": {
+  "away": "BAL",
+  "away_qb": "Lamar Jackson",
+  "backfill": true,
+  "book": 0.4066,
+  "flags": [],
+  "game_id": "2026_01_BAL_IND",
+  "gameday": "2026-09-13",
+  "home": "IND",
+  "home_qb": "Daniel Jones",
+  "injuries": [
+   1.39,
+   0.16
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": 0.56,
+  "model": 0.5166,
+  "model_base": 0.5022,
+  "near": [],
+  "qb_delta": [
+   0.025,
+   -0.006
+  ],
+  "result": [
+   41.0,
+   23.0
+  ],
+  "score": [
+   24.4,
+   25.0
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 49.45,
+  "total_line": 48.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_BUF_HOU": {
+  "away": "BUF",
+  "away_qb": "Josh Allen",
+  "backfill": true,
+  "book": 0.4957,
+  "flags": [],
+  "game_id": "2026_01_BUF_HOU",
+  "gameday": "2026-09-13",
+  "home": "HOU",
+  "home_qb": "C.J. Stroud",
+  "injuries": [
+   0.15,
+   0.0
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": 0.39,
+  "model": 0.5115,
+  "model_base": 0.5279,
+  "near": [],
+  "qb_delta": [
+   0.016,
+   -0.011
+  ],
+  "result": [
+   36.0,
+   31.0
+  ],
+  "score": [
+   23.4,
+   23.8
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 47.22,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_CHI_CAR": {
+  "away": "CHI",
+  "away_qb": "Caleb Williams",
+  "backfill": true,
+  "book": 0.4004,
+  "flags": [],
+  "game_id": "2026_01_CHI_CAR",
+  "gameday": "2026-09-13",
+  "home": "CAR",
+  "home_qb": "Bryce Young",
+  "injuries": [
+   0.34,
+   0.7
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": -3.37,
+  "model": 0.402,
+  "model_base": 0.428,
+  "near": [],
+  "qb_delta": [
+   -0.026,
+   -0.046
+  ],
+  "result": [
+   59.0,
+   37.0
+  ],
+  "score": [
+   23.7,
+   20.3
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 43.95,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_CLE_JAX": {
+  "away": "CLE",
+  "away_qb": "Deshaun Watson",
+  "backfill": true,
+  "book": 0.7914,
+  "flags": [],
+  "game_id": "2026_01_CLE_JAX",
+  "gameday": "2026-09-13",
+  "home": "JAX",
+  "home_qb": "Trevor Lawrence",
+  "injuries": [
+   0.33,
+   0.03
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": 10.32,
+  "model": 0.7766,
+  "model_base": 0.7402,
+  "near": [],
+  "qb_delta": [
+   -0.085,
+   -0.022
+  ],
+  "result": [
+   10.0,
+   34.0
+  ],
+  "score": [
+   15.0,
+   25.3
+  ],
+  "snapshot": null,
+  "spread": 8.5,
+  "total": 40.27,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_DAL_NYG": {
+  "away": "DAL",
+  "away_qb": "Dak Prescott",
+  "backfill": true,
+  "book": 0.4004,
+  "flags": [],
+  "game_id": "2026_01_DAL_NYG",
+  "gameday": "2026-09-13",
+  "home": "NYG",
+  "home_qb": "Jaxson Dart",
+  "injuries": [
+   0.21,
+   0.12
+  ],
+  "kickoff": "2026-09-14T00:20:00+00:00",
+  "margin": 1.57,
+  "model": 0.5461,
+  "model_base": 0.573,
+  "near": [],
+  "qb_delta": [
+   0.003,
+   -0.038
+  ],
+  "result": [
+   20.0,
+   28.0
+  ],
+  "score": [
+   23.2,
+   24.8
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 47.97,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_DEN_KC": {
+  "away": "DEN",
+  "away_qb": "Bo Nix",
+  "backfill": true,
+  "book": 0.5427,
+  "flags": [],
+  "game_id": "2026_01_DEN_KC",
+  "gameday": "2026-09-14",
+  "home": "KC",
+  "home_qb": "Patrick Mahomes",
+  "injuries": [
+   0.0,
+   1.91
+  ],
+  "kickoff": "2026-09-15T00:15:00+00:00",
+  "margin": -0.97,
+  "model": 0.4714,
+  "model_base": 0.4799,
+  "near": [],
+  "qb_delta": [
+   -0.007,
+   0.011
+  ],
+  "result": [
+   10.0,
+   31.0
+  ],
+  "score": [
+   21.5,
+   20.6
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 42.1,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_GB_MIN": {
+  "away": "GB",
+  "away_qb": "Jordan Love",
+  "backfill": true,
+  "book": 0.5325,
+  "flags": [],
+  "game_id": "2026_01_GB_MIN",
+  "gameday": "2026-09-13",
+  "home": "MIN",
+  "home_qb": "Kyler Murray",
+  "injuries": [
+   0.69,
+   0.0
+  ],
+  "kickoff": "2026-09-13T20:25:00+00:00",
+  "margin": 1.99,
+  "model": 0.5584,
+  "model_base": 0.5441,
+  "near": [],
+  "qb_delta": [
+   0.022,
+   0.023
+  ],
+  "result": [
+   22.0,
+   39.0
+  ],
+  "score": [
+   21.2,
+   23.2
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 44.36,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_MIA_LV": {
+  "away": "MIA",
+  "away_qb": "Malik Willis",
+  "backfill": true,
+  "book": 0.6038,
+  "flags": [],
+  "game_id": "2026_01_MIA_LV",
+  "gameday": "2026-09-13",
+  "home": "LV",
+  "home_qb": "Kirk Cousins",
+  "injuries": [
+   0.0,
+   0.86
+  ],
+  "kickoff": "2026-09-13T20:25:00+00:00",
+  "margin": -1.56,
+  "model": 0.4542,
+  "model_base": 0.4721,
+  "near": [],
+  "qb_delta": [
+   -0.052,
+   -0.019
+  ],
+  "result": [
+   13.0,
+   27.0
+  ],
+  "score": [
+   22.8,
+   21.2
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 43.99,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_NE_SEA": {
+  "away": "NE",
+  "away_qb": "Drake Maye",
+  "backfill": true,
+  "book": 0.5996,
+  "flags": [],
+  "game_id": "2026_01_NE_SEA",
+  "gameday": "2026-09-09",
+  "home": "SEA",
+  "home_qb": "Sam Darnold",
+  "injuries": [
+   1.12,
+   0.88
+  ],
+  "kickoff": "2026-09-10T00:20:00+00:00",
+  "margin": 2.43,
+  "model": 0.571,
+  "model_base": 0.5803,
+  "near": [],
+  "qb_delta": [
+   0.018,
+   -0.003
+  ],
+  "result": [
+   10.0,
+   13.0
+  ],
+  "score": [
+   21.8,
+   24.2
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 46.0,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_NO_DET": {
+  "away": "NO",
+  "away_qb": "Tyler Shough",
+  "backfill": true,
+  "book": 0.7335,
+  "flags": [],
+  "game_id": "2026_01_NO_DET",
+  "gameday": "2026-09-13",
+  "home": "DET",
+  "home_qb": "Jared Goff",
+  "injuries": [
+   1.09,
+   0.05
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": 9.22,
+  "model": 0.7516,
+  "model_base": 0.6786,
+  "near": [],
+  "qb_delta": [
+   -0.031,
+   0.029
+  ],
+  "result": [
+   30.0,
+   31.0
+  ],
+  "score": [
+   18.8,
+   28.1
+  ],
+  "snapshot": null,
+  "spread": 7.0,
+  "total": 46.9,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_NYJ_TEN": {
+  "away": "NYJ",
+  "away_qb": "Geno Smith",
+  "backfill": true,
+  "book": 0.5174,
+  "flags": [],
+  "game_id": "2026_01_NYJ_TEN",
+  "gameday": "2026-09-13",
+  "home": "TEN",
+  "home_qb": "Cam Ward",
+  "injuries": [
+   1.12,
+   0.91
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": 2.9,
+  "model": 0.5846,
+  "model_base": 0.6114,
+  "near": [],
+  "qb_delta": [
+   -0.024,
+   -0.082
+  ],
+  "result": [
+   23.0,
+   10.0
+  ],
+  "score": [
+   20.3,
+   23.2
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 43.4,
+  "total_line": 39.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_SF_LA": {
+  "away": "SF",
+  "away_qb": "Brock Purdy",
+  "backfill": true,
+  "book": 0.6575,
+  "flags": [],
+  "game_id": "2026_01_SF_LA",
+  "gameday": "2026-09-10",
+  "home": "LA",
+  "home_qb": "Matthew Stafford",
+  "injuries": [
+   0.48,
+   0.0
+  ],
+  "kickoff": "2026-09-11T00:35:00+00:00",
+  "margin": 3.7,
+  "model": 0.6074,
+  "model_base": 0.5851,
+  "near": [],
+  "qb_delta": [
+   0.012,
+   0.022
+  ],
+  "result": [
+   27.0,
+   7.0
+  ],
+  "score": [
+   24.2,
+   27.9
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 52.07,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_TB_CIN": {
+  "away": "TB",
+  "away_qb": "Baker Mayfield",
+  "backfill": true,
+  "book": 0.6447,
+  "flags": [],
+  "game_id": "2026_01_TB_CIN",
+  "gameday": "2026-09-13",
+  "home": "CIN",
+  "home_qb": "Joe Burrow",
+  "injuries": [
+   1.27,
+   0.4
+  ],
+  "kickoff": "2026-09-13T17:00:00+00:00",
+  "margin": 4.7,
+  "model": 0.6354,
+  "model_base": 0.5778,
+  "near": [],
+  "qb_delta": [
+   -0.014,
+   0.037
+  ],
+  "result": [
+   27.0,
+   33.0
+  ],
+  "score": [
+   21.2,
+   25.9
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 47.18,
+  "total_line": 50.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_01_WAS_PHI": {
+  "away": "WAS",
+  "away_qb": "Jayden Daniels",
+  "backfill": true,
+  "book": 0.6806,
+  "flags": [],
+  "game_id": "2026_01_WAS_PHI",
+  "gameday": "2026-09-13",
+  "home": "PHI",
+  "home_qb": "Jalen Hurts",
+  "injuries": [
+   0.0,
+   0.74
+  ],
+  "kickoff": "2026-09-13T20:25:00+00:00",
+  "margin": 5.68,
+  "model": 0.6622,
+  "model_base": 0.6789,
+  "near": [],
+  "qb_delta": [
+   -0.015,
+   -0.011
+  ],
+  "result": [
+   22.0,
+   24.0
+  ],
+  "score": [
+   18.8,
+   24.4
+  ],
+  "snapshot": null,
+  "spread": 6.0,
+  "total": 43.19,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 1
+ },
+ "2026_02_CAR_ATL": {
+  "away": "CAR",
+  "away_qb": "Bryce Young",
+  "backfill": true,
+  "book": 0.417,
+  "flags": [],
+  "game_id": "2026_02_CAR_ATL",
+  "gameday": "2026-09-20",
+  "home": "ATL",
+  "home_qb": "Tua Tagovailoa",
+  "injuries": [
+   0.62,
+   1.07
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": 4.54,
+  "model": 0.6312,
+  "model_base": 0.597,
+  "near": [],
+  "qb_delta": [
+   -0.03,
+   0.016
+  ],
+  "result": [
+   34.0,
+   3.0
+  ],
+  "score": [
+   22.3,
+   26.9
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 49.19,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_CIN_HOU": {
+  "away": "CIN",
+  "away_qb": "Joe Burrow",
+  "backfill": true,
+  "book": 0.5721,
+  "flags": [],
+  "game_id": "2026_02_CIN_HOU",
+  "gameday": "2026-09-20",
+  "home": "HOU",
+  "home_qb": "C.J. Stroud",
+  "injuries": [
+   0.06,
+   2.06
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": 2.07,
+  "model": 0.5608,
+  "model_base": 0.6371,
+  "near": [],
+  "qb_delta": [
+   0.029,
+   -0.008
+  ],
+  "result": [
+   20.0,
+   6.0
+  ],
+  "score": [
+   23.9,
+   26.0
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 49.89,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_CLE_TB": {
+  "away": "CLE",
+  "away_qb": "Deshaun Watson",
+  "backfill": true,
+  "book": 0.7768,
+  "flags": [],
+  "game_id": "2026_02_CLE_TB",
+  "gameday": "2026-09-20",
+  "home": "TB",
+  "home_qb": "Baker Mayfield",
+  "injuries": [
+   0.54,
+   0.13
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": 6.43,
+  "model": 0.6826,
+  "model_base": 0.6363,
+  "near": [],
+  "qb_delta": [
+   -0.08,
+   -0.015
+  ],
+  "result": [
+   23.0,
+   19.0
+  ],
+  "score": [
+   17.3,
+   23.7
+  ],
+  "snapshot": null,
+  "spread": 8.5,
+  "total": 41.06,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_DET_BUF": {
+  "away": "DET",
+  "away_qb": "Jared Goff",
+  "backfill": true,
+  "book": 0.675,
+  "flags": [],
+  "game_id": "2026_02_DET_BUF",
+  "gameday": "2026-09-17",
+  "home": "BUF",
+  "home_qb": "Josh Allen",
+  "injuries": [
+   1.29,
+   0.25
+  ],
+  "kickoff": "2026-09-18T00:15:00+00:00",
+  "margin": 3.84,
+  "model": 0.6118,
+  "model_base": 0.6152,
+  "near": [],
+  "qb_delta": [
+   0.026,
+   0.021
+  ],
+  "result": [
+   31.0,
+   41.0
+  ],
+  "score": [
+   23.5,
+   27.3
+  ],
+  "snapshot": null,
+  "spread": 5.5,
+  "total": 50.82,
+  "total_line": 54.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_GB_NYJ": {
+  "away": "GB",
+  "away_qb": "Jordan Love",
+  "backfill": true,
+  "book": 0.3775,
+  "flags": [],
+  "game_id": "2026_02_GB_NYJ",
+  "gameday": "2026-09-20",
+  "home": "NYJ",
+  "home_qb": "Geno Smith",
+  "injuries": [
+   1.11,
+   1.11
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": -4.84,
+  "model": 0.3605,
+  "model_base": 0.3918,
+  "near": [],
+  "qb_delta": [
+   0.016,
+   -0.012
+  ],
+  "result": [
+   20.0,
+   17.0
+  ],
+  "score": [
+   26.2,
+   21.4
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 47.64,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_IND_KC": {
+  "away": "IND",
+  "away_qb": "Daniel Jones",
+  "backfill": true,
+  "book": 0.6958,
+  "flags": [],
+  "game_id": "2026_02_IND_KC",
+  "gameday": "2026-09-20",
+  "home": "KC",
+  "home_qb": "Patrick Mahomes",
+  "injuries": [
+   0.21,
+   1.99
+  ],
+  "kickoff": "2026-09-21T00:20:00+00:00",
+  "margin": 4.76,
+  "model": 0.6373,
+  "model_base": 0.6362,
+  "near": [],
+  "qb_delta": [
+   -0.012,
+   0.009
+  ],
+  "result": [
+   30.0,
+   33.0
+  ],
+  "score": [
+   20.6,
+   25.3
+  ],
+  "snapshot": null,
+  "spread": 6.0,
+  "total": 45.86,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_JAX_DEN": {
+  "away": "JAX",
+  "away_qb": "Trevor Lawrence",
+  "backfill": true,
+  "book": 0.5721,
+  "flags": [],
+  "game_id": "2026_02_JAX_DEN",
+  "gameday": "2026-09-20",
+  "home": "DEN",
+  "home_qb": "Bo Nix",
+  "injuries": [
+   0.0,
+   0.26
+  ],
+  "kickoff": "2026-09-20T20:05:00+00:00",
+  "margin": -2.85,
+  "model": 0.4168,
+  "model_base": 0.4323,
+  "near": [],
+  "qb_delta": [
+   -0.01,
+   -0.013
+  ],
+  "result": [
+   13.0,
+   20.0
+  ],
+  "score": [
+   24.1,
+   21.3
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 45.44,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_LV_LAC": {
+  "away": "LV",
+  "away_qb": "Kirk Cousins",
+  "backfill": true,
+  "book": 0.7335,
+  "flags": [],
+  "game_id": "2026_02_LV_LAC",
+  "gameday": "2026-09-20",
+  "home": "LAC",
+  "home_qb": "Justin Herbert",
+  "injuries": [
+   1.46,
+   1.16
+  ],
+  "kickoff": "2026-09-20T20:05:00+00:00",
+  "margin": 7.15,
+  "model": 0.7012,
+  "model_base": 0.6695,
+  "near": [],
+  "qb_delta": [
+   -0.018,
+   -0.008
+  ],
+  "result": [
+   26.0,
+   14.0
+  ],
+  "score": [
+   18.7,
+   25.8
+  ],
+  "snapshot": null,
+  "spread": 6.5,
+  "total": 44.5,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_MIA_SF": {
+  "away": "MIA",
+  "away_qb": "Malik Willis",
+  "backfill": true,
+  "book": 0.863,
+  "flags": [],
+  "game_id": "2026_02_MIA_SF",
+  "gameday": "2026-09-20",
+  "home": "SF",
+  "home_qb": "Brock Purdy",
+  "injuries": [
+   1.01,
+   0.38
+  ],
+  "kickoff": "2026-09-20T20:25:00+00:00",
+  "margin": 11.41,
+  "model": 0.8001,
+  "model_base": 0.7561,
+  "near": [],
+  "qb_delta": [
+   -0.053,
+   0.016
+  ],
+  "result": [
+   13.0,
+   35.0
+  ],
+  "score": [
+   17.5,
+   28.9
+  ],
+  "snapshot": null,
+  "spread": 12.5,
+  "total": 46.32,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_MIN_CHI": {
+  "away": "MIN",
+  "away_qb": "Carson Wentz",
+  "backfill": true,
+  "book": 0.6575,
+  "flags": [],
+  "game_id": "2026_02_MIN_CHI",
+  "gameday": "2026-09-20",
+  "home": "CHI",
+  "home_qb": "Caleb Williams",
+  "injuries": [
+   0.63,
+   0.0
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": 5.27,
+  "model": 0.6513,
+  "model_base": 0.6269,
+  "near": [],
+  "qb_delta": [
+   -0.016,
+   -0.015
+  ],
+  "result": [
+   9.0,
+   3.0
+  ],
+  "score": [
+   20.5,
+   25.8
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 46.35,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_NO_BAL": {
+  "away": "NO",
+  "away_qb": "Tyler Shough",
+  "backfill": true,
+  "book": 0.7572,
+  "flags": [],
+  "game_id": "2026_02_NO_BAL",
+  "gameday": "2026-09-20",
+  "home": "BAL",
+  "home_qb": "Lamar Jackson",
+  "injuries": [
+   0.37,
+   2.14
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": 7.42,
+  "model": 0.7081,
+  "model_base": 0.7128,
+  "near": [],
+  "qb_delta": [
+   -0.02,
+   0.031
+  ],
+  "result": [
+   24.0,
+   17.0
+  ],
+  "score": [
+   19.7,
+   27.1
+  ],
+  "snapshot": null,
+  "spread": 8.5,
+  "total": 46.79,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_NYG_LA": {
+  "away": "NYG",
+  "away_qb": "Jaxson Dart",
+  "backfill": true,
+  "book": 0.718,
+  "flags": [],
+  "game_id": "2026_02_NYG_LA",
+  "gameday": "2026-09-21",
+  "home": "LA",
+  "home_qb": "Matthew Stafford",
+  "injuries": [
+   0.15,
+   1.21
+  ],
+  "kickoff": "2026-09-22T00:15:00+00:00",
+  "margin": 4.61,
+  "model": 0.6333,
+  "model_base": 0.644,
+  "near": [],
+  "qb_delta": [
+   -0.01,
+   0.019
+  ],
+  "result": [
+   6.0,
+   28.0
+  ],
+  "score": [
+   23.2,
+   27.8
+  ],
+  "snapshot": null,
+  "spread": 6.5,
+  "total": 50.96,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_PHI_TEN": {
+  "away": "PHI",
+  "away_qb": "Jalen Hurts",
+  "backfill": true,
+  "book": 0.2665,
+  "flags": [],
+  "game_id": "2026_02_PHI_TEN",
+  "gameday": "2026-09-20",
+  "home": "TEN",
+  "home_qb": "Cam Ward",
+  "injuries": [
+   0.89,
+   0.35
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": -7.33,
+  "model": 0.2943,
+  "model_base": 0.3251,
+  "near": [],
+  "qb_delta": [
+   -0.008,
+   -0.075
+  ],
+  "result": [
+   24.0,
+   20.0
+  ],
+  "score": [
+   24.8,
+   17.5
+  ],
+  "snapshot": null,
+  "spread": -7.0,
+  "total": 42.24,
+  "total_line": 39.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_PIT_NE": {
+  "away": "PIT",
+  "away_qb": "Aaron Rodgers",
+  "backfill": true,
+  "book": 0.6636,
+  "flags": [],
+  "game_id": "2026_02_PIT_NE",
+  "gameday": "2026-09-20",
+  "home": "NE",
+  "home_qb": "Drake Maye",
+  "injuries": [
+   1.22,
+   1.21
+  ],
+  "kickoff": "2026-09-20T17:00:00+00:00",
+  "margin": 5.77,
+  "model": 0.6651,
+  "model_base": 0.6391,
+  "near": [],
+  "qb_delta": [
+   -0.021,
+   0.012
+  ],
+  "result": [
+   3.0,
+   20.0
+  ],
+  "score": [
+   20.4,
+   26.1
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 46.52,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_SEA_ARI": {
+  "away": "SEA",
+  "away_qb": "Drew Lock",
+  "backfill": true,
+  "book": 0.3425,
+  "flags": [],
+  "game_id": "2026_02_SEA_ARI",
+  "gameday": "2026-09-20",
+  "home": "ARI",
+  "home_qb": "Jacoby Brissett",
+  "injuries": [
+   1.81,
+   1.38
+  ],
+  "kickoff": "2026-09-20T20:25:00+00:00",
+  "margin": -1.47,
+  "model": 0.4569,
+  "model_base": 0.3928,
+  "near": [],
+  "qb_delta": [
+   -0.125,
+   -0.036
+  ],
+  "result": [
+   31.0,
+   7.0
+  ],
+  "score": [
+   24.6,
+   23.1
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 47.73,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_02_WAS_DAL": {
+  "away": "WAS",
+  "away_qb": "Jayden Daniels",
+  "backfill": true,
+  "book": 0.6575,
+  "flags": [],
+  "game_id": "2026_02_WAS_DAL",
+  "gameday": "2026-09-20",
+  "home": "DAL",
+  "home_qb": "Dak Prescott",
+  "injuries": [
+   1.18,
+   0.91
+  ],
+  "kickoff": "2026-09-20T20:25:00+00:00",
+  "margin": 3.08,
+  "model": 0.59,
+  "model_base": 0.5572,
+  "near": [],
+  "qb_delta": [
+   -0.007,
+   0.007
+  ],
+  "result": [
+   20.0,
+   37.0
+  ],
+  "score": [
+   24.9,
+   28.0
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 52.96,
+  "total_line": 51.5,
+  "venues": {},
+  "week": 2
+ },
+ "2026_03_ARI_SF": {
+  "away": "ARI",
+  "away_qb": "Jacoby Brissett",
+  "backfill": true,
+  "book": 0.7659,
+  "flags": [],
+  "game_id": "2026_03_ARI_SF",
+  "gameday": "2026-09-27",
+  "home": "SF",
+  "home_qb": "Brock Purdy",
+  "injuries": [
+   0.17,
+   2.07
+  ],
+  "kickoff": "2026-09-27T20:05:00+00:00",
+  "margin": 9.55,
+  "model": 0.76,
+  "model_base": 0.7721,
+  "near": [],
+  "qb_delta": [
+   -0.039,
+   0.031
+  ],
+  "result": [
+   30.0,
+   36.0
+  ],
+  "score": [
+   19.9,
+   29.4
+  ],
+  "snapshot": null,
+  "spread": 7.5,
+  "total": 49.32,
+  "total_line": 48.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_ATL_GB": {
+  "away": "ATL",
+  "away_qb": "Michael Penix Jr.",
+  "backfill": true,
+  "book": 0.669,
+  "flags": [],
+  "game_id": "2026_03_ATL_GB",
+  "gameday": "2026-09-24",
+  "home": "GB",
+  "home_qb": "Jordan Love",
+  "injuries": [
+   0.55,
+   1.66
+  ],
+  "kickoff": "2026-09-25T00:15:00+00:00",
+  "margin": 7.56,
+  "model": 0.7119,
+  "model_base": 0.7016,
+  "near": [],
+  "qb_delta": [
+   -0.029,
+   0.01
+  ],
+  "result": [
+   35.0,
+   14.0
+  ],
+  "score": [
+   17.4,
+   25.0
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 42.38,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_BAL_DAL": {
+  "away": "BAL",
+  "away_qb": "Lamar Jackson",
+  "backfill": true,
+  "book": 0.3962,
+  "flags": [],
+  "game_id": "2026_03_BAL_DAL",
+  "gameday": "2026-09-27",
+  "home": "DAL",
+  "home_qb": "Dak Prescott",
+  "injuries": [
+   0.94,
+   1.76
+  ],
+  "kickoff": "2026-09-27T20:25:00+00:00",
+  "margin": -5.79,
+  "model": 0.3343,
+  "model_base": 0.3795,
+  "near": [],
+  "qb_delta": [
+   0.027,
+   0.01
+  ],
+  "result": [
+   34.0,
+   31.0
+  ],
+  "score": [
+   28.0,
+   22.2
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 50.26,
+  "total_line": 53.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_CAR_CLE": {
+  "away": "CAR",
+  "away_qb": "Bryce Young",
+  "backfill": true,
+  "book": 0.4486,
+  "flags": [],
+  "game_id": "2026_03_CAR_CLE",
+  "gameday": "2026-09-27",
+  "home": "CLE",
+  "home_qb": "Deshaun Watson",
+  "injuries": [
+   1.57,
+   0.62
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": -0.09,
+  "model": 0.4974,
+  "model_base": 0.481,
+  "near": [],
+  "qb_delta": [
+   -0.022,
+   -0.05
+  ],
+  "result": [
+   18.0,
+   21.0
+  ],
+  "score": [
+   21.0,
+   20.9
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 41.94,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_CIN_PIT": {
+  "away": "CIN",
+  "away_qb": "Joe Burrow",
+  "backfill": true,
+  "book": 0.3836,
+  "flags": [],
+  "game_id": "2026_03_CIN_PIT",
+  "gameday": "2026-09-27",
+  "home": "PIT",
+  "home_qb": "Aaron Rodgers",
+  "injuries": [
+   0.89,
+   0.91
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": -0.88,
+  "model": 0.474,
+  "model_base": 0.5139,
+  "near": [],
+  "qb_delta": [
+   0.024,
+   -0.028
+  ],
+  "result": [
+   27.0,
+   30.0
+  ],
+  "score": [
+   22.2,
+   21.3
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 43.46,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_HOU_IND": {
+  "away": "HOU",
+  "away_qb": "C.J. Stroud",
+  "backfill": true,
+  "book": 0.4675,
+  "flags": [],
+  "game_id": "2026_03_HOU_IND",
+  "gameday": "2026-09-27",
+  "home": "IND",
+  "home_qb": "Daniel Jones",
+  "injuries": [
+   2.81,
+   0.72
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": 2.79,
+  "model": 0.5816,
+  "model_base": 0.5492,
+  "near": [],
+  "qb_delta": [
+   -0.011,
+   -0.008
+  ],
+  "result": [
+   17.0,
+   19.0
+  ],
+  "score": [
+   21.3,
+   24.0
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 45.31,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_KC_MIA": {
+  "away": "KC",
+  "away_qb": "Patrick Mahomes",
+  "backfill": true,
+  "book": 0.1777,
+  "flags": [],
+  "game_id": "2026_03_KC_MIA",
+  "gameday": "2026-09-27",
+  "home": "MIA",
+  "home_qb": "Malik Willis",
+  "injuries": [
+   1.66,
+   1.02
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": -7.09,
+  "model": 0.3,
+  "model_base": 0.3647,
+  "near": [],
+  "qb_delta": [
+   0.011,
+   -0.041
+  ],
+  "result": [
+   24.0,
+   10.0
+  ],
+  "score": [
+   25.2,
+   18.1
+  ],
+  "snapshot": null,
+  "spread": -10.0,
+  "total": 43.25,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_LAC_BUF": {
+  "away": "LAC",
+  "away_qb": "Justin Herbert",
+  "backfill": true,
+  "book": 0.7335,
+  "flags": [],
+  "game_id": "2026_03_LAC_BUF",
+  "gameday": "2026-09-27",
+  "home": "BUF",
+  "home_qb": "Josh Allen",
+  "injuries": [
+   2.99,
+   0.94
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": 11.94,
+  "model": 0.8115,
+  "model_base": 0.767,
+  "near": [],
+  "qb_delta": [
+   -0.009,
+   0.022
+  ],
+  "result": [
+   16.0,
+   24.0
+  ],
+  "score": [
+   17.8,
+   29.7
+  ],
+  "snapshot": null,
+  "spread": 7.0,
+  "total": 47.48,
+  "total_line": 50.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_LA_DEN": {
+  "away": "LA",
+  "away_qb": "Matthew Stafford",
+  "backfill": true,
+  "book": 0.5043,
+  "flags": [],
+  "game_id": "2026_03_LA_DEN",
+  "gameday": "2026-09-27",
+  "home": "DEN",
+  "home_qb": "Bo Nix",
+  "injuries": [
+   1.24,
+   0.26
+  ],
+  "kickoff": "2026-09-28T00:20:00+00:00",
+  "margin": -0.33,
+  "model": 0.4902,
+  "model_base": 0.4847,
+  "near": [],
+  "qb_delta": [
+   0.022,
+   -0.011
+  ],
+  "result": [
+   26.0,
+   30.0
+  ],
+  "score": [
+   22.3,
+   21.9
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 44.22,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_LV_NO": {
+  "away": "LV",
+  "away_qb": "Kirk Cousins",
+  "backfill": true,
+  "book": 0.6309,
+  "flags": [],
+  "game_id": "2026_03_LV_NO",
+  "gameday": "2026-09-27",
+  "home": "NO",
+  "home_qb": "Tyler Shough",
+  "injuries": [
+   0.94,
+   0.39
+  ],
+  "kickoff": "2026-09-27T20:25:00+00:00",
+  "margin": 5.92,
+  "model": 0.6693,
+  "model_base": 0.6599,
+  "near": [],
+  "qb_delta": [
+   -0.01,
+   -0.01
+  ],
+  "result": [
+   35.0,
+   27.0
+  ],
+  "score": [
+   19.6,
+   25.5
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 45.05,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_MIN_TB": {
+  "away": "MIN",
+  "away_qb": "Kyler Murray",
+  "backfill": true,
+  "book": 0.4957,
+  "flags": [],
+  "game_id": "2026_03_MIN_TB",
+  "gameday": "2026-09-27",
+  "home": "TB",
+  "home_qb": "Baker Mayfield",
+  "injuries": [
+   0.0,
+   1.49
+  ],
+  "kickoff": "2026-09-27T20:05:00+00:00",
+  "margin": -4.74,
+  "model": 0.3631,
+  "model_base": 0.4304,
+  "near": [],
+  "qb_delta": [
+   0.014,
+   -0.02
+  ],
+  "result": [
+   23.0,
+   16.0
+  ],
+  "score": [
+   22.0,
+   17.3
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 39.27,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_NE_JAX": {
+  "away": "NE",
+  "away_qb": "Drake Maye",
+  "backfill": true,
+  "book": 0.5934,
+  "flags": [],
+  "game_id": "2026_03_NE_JAX",
+  "gameday": "2026-09-27",
+  "home": "JAX",
+  "home_qb": "Trevor Lawrence",
+  "injuries": [
+   1.1,
+   0.13
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": 2.85,
+  "model": 0.5834,
+  "model_base": 0.5724,
+  "near": [],
+  "qb_delta": [
+   0.007,
+   -0.013
+  ],
+  "result": [
+   6.0,
+   35.0
+  ],
+  "score": [
+   20.9,
+   23.8
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 44.73,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_NYJ_DET": {
+  "away": "NYJ",
+  "away_qb": "Geno Smith",
+  "backfill": true,
+  "book": 0.7335,
+  "flags": [],
+  "game_id": "2026_03_NYJ_DET",
+  "gameday": "2026-09-27",
+  "home": "DET",
+  "home_qb": "Jared Goff",
+  "injuries": [
+   1.46,
+   1.46
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": 12.15,
+  "model": 0.8157,
+  "model_base": 0.7698,
+  "near": [],
+  "qb_delta": [
+   -0.005,
+   0.027
+  ],
+  "result": [
+   24.0,
+   31.0
+  ],
+  "score": [
+   18.5,
+   30.6
+  ],
+  "snapshot": null,
+  "spread": 7.0,
+  "total": 49.09,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_PHI_CHI": {
+  "away": "PHI",
+  "away_qb": "Jalen Hurts",
+  "backfill": true,
+  "book": 0.3631,
+  "flags": [],
+  "game_id": "2026_03_PHI_CHI",
+  "gameday": "2026-09-28",
+  "home": "CHI",
+  "home_qb": "Case Keenum",
+  "injuries": [
+   1.59,
+   0.78
+  ],
+  "kickoff": "2026-09-29T00:15:00+00:00",
+  "margin": 1.21,
+  "model": 0.5357,
+  "model_base": 0.6086,
+  "near": [],
+  "qb_delta": [
+   -0.004,
+   -0.131
+  ],
+  "result": [
+   7.0,
+   27.0
+  ],
+  "score": [
+   21.3,
+   22.5
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 43.86,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_SEA_WAS": {
+  "away": "SEA",
+  "away_qb": "Drew Lock",
+  "backfill": true,
+  "book": 0.2285,
+  "flags": [],
+  "game_id": "2026_03_SEA_WAS",
+  "gameday": "2026-09-27",
+  "home": "WAS",
+  "home_qb": "Jayden Daniels",
+  "injuries": [
+   1.67,
+   2.08
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": -5.33,
+  "model": 0.3468,
+  "model_base": 0.3246,
+  "near": [],
+  "qb_delta": [
+   -0.081,
+   -0.01
+  ],
+  "result": [
+   31.0,
+   33.0
+  ],
+  "score": [
+   25.7,
+   20.4
+  ],
+  "snapshot": null,
+  "spread": -8.5,
+  "total": 46.14,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_03_TEN_NYG": {
+  "away": "TEN",
+  "away_qb": "Cam Ward",
+  "backfill": true,
+  "book": 0.5427,
+  "flags": [],
+  "game_id": "2026_03_TEN_NYG",
+  "gameday": "2026-09-27",
+  "home": "NYG",
+  "home_qb": "Jameis Winston",
+  "injuries": [
+   0.21,
+   0.39
+  ],
+  "kickoff": "2026-09-27T17:00:00+00:00",
+  "margin": 5.36,
+  "model": 0.6542,
+  "model_base": 0.6668,
+  "near": [],
+  "qb_delta": [
+   -0.07,
+   -0.084
+  ],
+  "result": [
+   7.0,
+   12.0
+  ],
+  "score": [
+   18.7,
+   24.1
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 42.86,
+  "total_line": 37.5,
+  "venues": {},
+  "week": 3
+ },
+ "2026_04_ARI_NYG": {
+  "away": "ARI",
+  "away_qb": "Jacoby Brissett",
+  "backfill": true,
+  "book": 0.4486,
+  "flags": [],
+  "game_id": "2026_04_ARI_NYG",
+  "gameday": "2026-10-04",
+  "home": "NYG",
+  "home_qb": "Jameis Winston",
+  "injuries": [
+   0.1,
+   0.0
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": 0.27,
+  "model": 0.508,
+  "model_base": 0.5521,
+  "near": [],
+  "qb_delta": [
+   -0.026,
+   -0.086
+  ],
+  "result": [
+   24.0,
+   36.0
+  ],
+  "score": [
+   22.0,
+   22.3
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 44.31,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_ATL_NO": {
+  "away": "ATL",
+  "away_qb": "Michael Penix Jr.",
+  "backfill": true,
+  "book": 0.5174,
+  "flags": [],
+  "game_id": "2026_04_ATL_NO",
+  "gameday": "2026-10-05",
+  "home": "NO",
+  "home_qb": "Tyler Shough",
+  "injuries": [
+   0.24,
+   2.07
+  ],
+  "kickoff": "2026-10-06T00:15:00+00:00",
+  "margin": 2.45,
+  "model": 0.5719,
+  "model_base": 0.6201,
+  "near": [],
+  "qb_delta": [
+   -0.015,
+   -0.009
+  ],
+  "result": [
+   45.0,
+   24.0
+  ],
+  "score": [
+   20.9,
+   23.3
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 44.15,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_DAL_HOU": {
+  "away": "DAL",
+  "away_qb": "Dak Prescott",
+  "backfill": true,
+  "book": 0.583,
+  "flags": [],
+  "game_id": "2026_04_DAL_HOU",
+  "gameday": "2026-10-04",
+  "home": "HOU",
+  "home_qb": "C.J. Stroud",
+  "injuries": [
+   1.36,
+   1.87
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": 1.28,
+  "model": 0.5378,
+  "model_base": 0.5678,
+  "near": [],
+  "qb_delta": [
+   0.012,
+   -0.011
+  ],
+  "result": [
+   34.0,
+   30.0
+  ],
+  "score": [
+   24.3,
+   25.6
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 49.83,
+  "total_line": 48.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_DEN_SF": {
+  "away": "DEN",
+  "away_qb": "Bo Nix",
+  "backfill": true,
+  "book": 0.5996,
+  "flags": [],
+  "game_id": "2026_04_DEN_SF",
+  "gameday": "2026-10-04",
+  "home": "SF",
+  "home_qb": "Brock Purdy",
+  "injuries": [
+   0.36,
+   1.98
+  ],
+  "kickoff": "2026-10-04T20:25:00+00:00",
+  "margin": 5.11,
+  "model": 0.6474,
+  "model_base": 0.657,
+  "near": [],
+  "qb_delta": [
+   -0.01,
+   0.044
+  ],
+  "result": [
+   14.0,
+   24.0
+  ],
+  "score": [
+   21.9,
+   27.0
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 48.81,
+  "total_line": 48.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_DET_CAR": {
+  "away": "DET",
+  "away_qb": "Jared Goff",
+  "backfill": true,
+  "book": 0.3364,
+  "flags": [],
+  "game_id": "2026_04_DET_CAR",
+  "gameday": "2026-10-04",
+  "home": "CAR",
+  "home_qb": "Bryce Young",
+  "injuries": [
+   1.07,
+   1.79
+  ],
+  "kickoff": "2026-10-05T00:20:00+00:00",
+  "margin": -3.73,
+  "model": 0.3912,
+  "model_base": 0.461,
+  "near": [],
+  "qb_delta": [
+   0.027,
+   -0.021
+  ],
+  "result": [
+   26.0,
+   32.0
+  ],
+  "score": [
+   26.3,
+   22.6
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 48.92,
+  "total_line": 52.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_GB_TB": {
+  "away": "GB",
+  "away_qb": "Jordan Love",
+  "backfill": true,
+  "book": 0.417,
+  "flags": [],
+  "game_id": "2026_04_GB_TB",
+  "gameday": "2026-10-04",
+  "home": "TB",
+  "home_qb": "Jalon Daniels",
+  "injuries": [
+   2.07,
+   1.39
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": -1.77,
+  "model": 0.4479,
+  "model_base": 0.5553,
+  "near": [],
+  "qb_delta": [
+   0.009,
+   -0.117
+  ],
+  "result": [
+   17.0,
+   14.0
+  ],
+  "score": [
+   23.1,
+   21.3
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 44.43,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_IND_WAS": {
+  "away": "IND",
+  "away_qb": "Daniel Jones",
+  "backfill": true,
+  "book": 0.331,
+  "flags": [],
+  "game_id": "2026_04_IND_WAS",
+  "gameday": "2026-10-04",
+  "home": "WAS",
+  "home_qb": "Marcus Mariota",
+  "injuries": [
+   0.12,
+   1.59
+  ],
+  "kickoff": "2026-10-04T13:30:00+00:00",
+  "margin": -2.81,
+  "model": 0.4176,
+  "model_base": 0.4748,
+  "near": [],
+  "qb_delta": [
+   -0.011,
+   -0.029
+  ],
+  "result": [
+   30.0,
+   13.0
+  ],
+  "score": [
+   26.2,
+   23.4
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 49.62,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_JAX_CIN": {
+  "away": "JAX",
+  "away_qb": "Trevor Lawrence",
+  "backfill": true,
+  "book": 0.5721,
+  "flags": [],
+  "game_id": "2026_04_JAX_CIN",
+  "gameday": "2026-10-04",
+  "home": "CIN",
+  "home_qb": "Joe Burrow",
+  "injuries": [
+   0.15,
+   1.12
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": -2.75,
+  "model": 0.4194,
+  "model_base": 0.4099,
+  "near": [],
+  "qb_delta": [
+   -0.009,
+   0.031
+  ],
+  "result": [
+   22.0,
+   17.0
+  ],
+  "score": [
+   25.8,
+   23.1
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 48.92,
+  "total_line": 51.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_KC_LV": {
+  "away": "KC",
+  "away_qb": "Patrick Mahomes",
+  "backfill": true,
+  "book": 0.3364,
+  "flags": [],
+  "game_id": "2026_04_KC_LV",
+  "gameday": "2026-10-04",
+  "home": "LV",
+  "home_qb": "Kirk Cousins",
+  "injuries": [
+   0.93,
+   0.98
+  ],
+  "kickoff": "2026-10-04T20:25:00+00:00",
+  "margin": -3.14,
+  "model": 0.4081,
+  "model_base": 0.4233,
+  "near": [],
+  "qb_delta": [
+   0.015,
+   -0.005
+  ],
+  "result": [
+   30.0,
+   27.0
+  ],
+  "score": [
+   23.6,
+   20.5
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 44.13,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_LAC_SEA": {
+  "away": "LAC",
+  "away_qb": "Justin Herbert",
+  "backfill": true,
+  "book": 0.7441,
+  "flags": [],
+  "game_id": "2026_04_LAC_SEA",
+  "gameday": "2026-10-04",
+  "home": "SEA",
+  "home_qb": "Drew Lock",
+  "injuries": [
+   2.34,
+   0.96
+  ],
+  "kickoff": "2026-10-04T20:25:00+00:00",
+  "margin": 8.74,
+  "model": 0.7414,
+  "model_base": 0.7671,
+  "near": [],
+  "qb_delta": [
+   -0.012,
+   -0.084
+  ],
+  "result": [
+   23.0,
+   30.0
+  ],
+  "score": [
+   16.0,
+   24.8
+  ],
+  "snapshot": null,
+  "spread": 7.0,
+  "total": 40.81,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_LA_PHI": {
+  "away": "LA",
+  "away_qb": "Matthew Stafford",
+  "backfill": true,
+  "book": 0.3631,
+  "flags": [],
+  "game_id": "2026_04_LA_PHI",
+  "gameday": "2026-10-04",
+  "home": "PHI",
+  "home_qb": "Jalen Hurts",
+  "injuries": [
+   1.94,
+   4.02
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": -4.5,
+  "model": 0.3696,
+  "model_base": 0.4582,
+  "near": [],
+  "qb_delta": [
+   0.017,
+   -0.009
+  ],
+  "result": [
+   24.0,
+   20.0
+  ],
+  "score": [
+   24.7,
+   20.2
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 44.88,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_MIA_MIN": {
+  "away": "MIA",
+  "away_qb": "Malik Willis",
+  "backfill": true,
+  "book": 0.8082,
+  "flags": [],
+  "game_id": "2026_04_MIA_MIN",
+  "gameday": "2026-10-04",
+  "home": "MIN",
+  "home_qb": "Kyler Murray",
+  "injuries": [
+   1.23,
+   0.71
+  ],
+  "kickoff": "2026-10-04T20:05:00+00:00",
+  "margin": 11.59,
+  "model": 0.8047,
+  "model_base": 0.7713,
+  "near": [],
+  "qb_delta": [
+   -0.043,
+   -0.001
+  ],
+  "result": [
+   10.0,
+   15.0
+  ],
+  "score": [
+   15.1,
+   26.7
+  ],
+  "snapshot": null,
+  "spread": 10.0,
+  "total": 41.73,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_NE_BUF": {
+  "away": "NE",
+  "away_qb": "Drake Maye",
+  "backfill": true,
+  "book": 0.7441,
+  "flags": [],
+  "game_id": "2026_04_NE_BUF",
+  "gameday": "2026-10-04",
+  "home": "BUF",
+  "home_qb": "Josh Allen",
+  "injuries": [
+   2.18,
+   0.48
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": 7.46,
+  "model": 0.7098,
+  "model_base": 0.6648,
+  "near": [],
+  "qb_delta": [
+   0.001,
+   0.019
+  ],
+  "result": [
+   29.0,
+   26.0
+  ],
+  "score": [
+   20.7,
+   28.2
+  ],
+  "snapshot": null,
+  "spread": 7.0,
+  "total": 48.94,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_NYJ_CHI": {
+  "away": "NYJ",
+  "away_qb": "Geno Smith",
+  "backfill": true,
+  "book": 0.6309,
+  "flags": [],
+  "game_id": "2026_04_NYJ_CHI",
+  "gameday": "2026-10-04",
+  "home": "CHI",
+  "home_qb": "Case Keenum",
+  "injuries": [
+   3.34,
+   2.11
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": 11.14,
+  "model": 0.7954,
+  "model_base": 0.7892,
+  "near": [],
+  "qb_delta": [
+   0.005,
+   -0.086
+  ],
+  "result": [
+   12.0,
+   23.0
+  ],
+  "score": [
+   17.2,
+   28.3
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 45.56,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_PIT_CLE": {
+  "away": "PIT",
+  "away_qb": "Aaron Rodgers",
+  "backfill": true,
+  "book": 0.4279,
+  "flags": [],
+  "game_id": "2026_04_PIT_CLE",
+  "gameday": "2026-10-01",
+  "home": "CLE",
+  "home_qb": "Deshaun Watson",
+  "injuries": [
+   1.56,
+   1.58
+  ],
+  "kickoff": "2026-10-02T00:15:00+00:00",
+  "margin": 0.53,
+  "model": 0.5158,
+  "model_base": 0.4991,
+  "near": [],
+  "qb_delta": [
+   -0.023,
+   -0.035
+  ],
+  "result": [
+   24.0,
+   27.0
+  ],
+  "score": [
+   19.2,
+   19.7
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 38.91,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_04_TEN_BAL": {
+  "away": "TEN",
+  "away_qb": "Cam Ward",
+  "backfill": true,
+  "book": 0.8525,
+  "flags": [],
+  "game_id": "2026_04_TEN_BAL",
+  "gameday": "2026-10-04",
+  "home": "BAL",
+  "home_qb": "Lamar Jackson",
+  "injuries": [
+   0.22,
+   1.95
+  ],
+  "kickoff": "2026-10-04T17:00:00+00:00",
+  "margin": 13.65,
+  "model": 0.8439,
+  "model_base": 0.8143,
+  "near": [],
+  "qb_delta": [
+   -0.064,
+   0.032
+  ],
+  "result": [
+   18.0,
+   24.0
+  ],
+  "score": [
+   15.2,
+   28.8
+  ],
+  "snapshot": null,
+  "spread": 11.5,
+  "total": 43.97,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 4
+ },
+ "2026_05_BAL_ATL": {
+  "away": "BAL",
+  "away_qb": "Tyler Huntley",
+  "backfill": true,
+  "book": 0.6092,
+  "flags": [],
+  "game_id": "2026_05_BAL_ATL",
+  "gameday": "2026-10-11",
+  "home": "ATL",
+  "home_qb": "Michael Penix Jr.",
+  "injuries": [
+   1.76,
+   0.67
+  ],
+  "kickoff": "2026-10-12T00:20:00+00:00",
+  "margin": 2.87,
+  "model": 0.5842,
+  "model_base": 0.4693,
+  "near": [],
+  "qb_delta": [
+   -0.139,
+   -0.006
+  ],
+  "result": [
+   30.0,
+   23.0
+  ],
+  "score": [
+   21.1,
+   24.0
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 45.14,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_BUF_LA": {
+  "away": "BUF",
+  "away_qb": "Josh Allen",
+  "backfill": true,
+  "book": 0.6225,
+  "flags": [],
+  "game_id": "2026_05_BUF_LA",
+  "gameday": "2026-10-12",
+  "home": "LA",
+  "home_qb": "Matthew Stafford",
+  "injuries": [
+   1.12,
+   0.15
+  ],
+  "kickoff": "2026-10-13T00:15:00+00:00",
+  "margin": 2.85,
+  "model": 0.5836,
+  "model_base": 0.5468,
+  "near": [],
+  "qb_delta": [
+   0.017,
+   0.013
+  ],
+  "result": [
+   37.0,
+   34.0
+  ],
+  "score": [
+   25.1,
+   27.9
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 53.03,
+  "total_line": 55.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_CHI_GB": {
+  "away": "CHI",
+  "away_qb": "Tyson Bagent",
+  "backfill": true,
+  "book": 0.4675,
+  "flags": [],
+  "game_id": "2026_05_CHI_GB",
+  "gameday": "2026-10-11",
+  "home": "GB",
+  "home_qb": "Jordan Love",
+  "injuries": [
+   0.62,
+   1.71
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": -1.25,
+  "model": 0.463,
+  "model_base": 0.3972,
+  "near": [],
+  "qb_delta": [
+   -0.086,
+   0.009
+  ],
+  "result": [
+   7.0,
+   31.0
+  ],
+  "score": [
+   23.5,
+   22.3
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 45.78,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_CIN_MIA": {
+  "away": "CIN",
+  "away_qb": "Joe Burrow",
+  "backfill": true,
+  "book": 0.2522,
+  "flags": [],
+  "game_id": "2026_05_CIN_MIA",
+  "gameday": "2026-10-11",
+  "home": "MIA",
+  "home_qb": "Malik Willis",
+  "injuries": [
+   1.05,
+   1.05
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": -6.78,
+  "model": 0.3076,
+  "model_base": 0.3897,
+  "near": [],
+  "qb_delta": [
+   0.028,
+   -0.06
+  ],
+  "result": [
+   31.0,
+   24.0
+  ],
+  "score": [
+   26.7,
+   19.9
+  ],
+  "snapshot": null,
+  "spread": -7.0,
+  "total": 46.53,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_CLE_NYJ": {
+  "away": "CLE",
+  "away_qb": "Deshaun Watson",
+  "backfill": true,
+  "book": 0.5635,
+  "flags": [],
+  "game_id": "2026_05_CLE_NYJ",
+  "gameday": "2026-10-11",
+  "home": "NYJ",
+  "home_qb": "Geno Smith",
+  "injuries": [
+   1.57,
+   2.84
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": -1.54,
+  "model": 0.4546,
+  "model_base": 0.4869,
+  "near": [],
+  "qb_delta": [
+   -0.017,
+   0.001
+  ],
+  "result": [
+   12.0,
+   17.0
+  ],
+  "score": [
+   21.5,
+   19.9
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 41.37,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_DEN_LAC": {
+  "away": "DEN",
+  "away_qb": "Bo Nix",
+  "backfill": true,
+  "book": 0.3691,
+  "flags": [],
+  "game_id": "2026_05_DEN_LAC",
+  "gameday": "2026-10-11",
+  "home": "LAC",
+  "home_qb": "Justin Herbert",
+  "injuries": [
+   0.88,
+   4.94
+  ],
+  "kickoff": "2026-10-11T20:05:00+00:00",
+  "margin": -3.87,
+  "model": 0.387,
+  "model_base": 0.471,
+  "near": [],
+  "qb_delta": [
+   -0.009,
+   -0.014
+  ],
+  "result": [
+   23.0,
+   17.0
+  ],
+  "score": [
+   23.8,
+   19.9
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 43.7,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_DET_ARI": {
+  "away": "DET",
+  "away_qb": "Jared Goff",
+  "backfill": true,
+  "book": 0.3042,
+  "flags": [],
+  "game_id": "2026_05_DET_ARI",
+  "gameday": "2026-10-11",
+  "home": "ARI",
+  "home_qb": "Jacoby Brissett",
+  "injuries": [
+   3.58,
+   1.66
+  ],
+  "kickoff": "2026-10-11T20:25:00+00:00",
+  "margin": -3.79,
+  "model": 0.3894,
+  "model_base": 0.4109,
+  "near": [],
+  "qb_delta": [
+   0.024,
+   -0.032
+  ],
+  "result": [
+   45.0,
+   21.0
+  ],
+  "score": [
+   28.9,
+   25.1
+  ],
+  "snapshot": null,
+  "spread": -5.5,
+  "total": 53.98,
+  "total_line": 55.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_HOU_TEN": {
+  "away": "HOU",
+  "away_qb": "C.J. Stroud",
+  "backfill": true,
+  "book": 0.2742,
+  "flags": [],
+  "game_id": "2026_05_HOU_TEN",
+  "gameday": "2026-10-11",
+  "home": "TEN",
+  "home_qb": "Cam Ward",
+  "injuries": [
+   0.54,
+   1.14
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": -5.87,
+  "model": 0.3316,
+  "model_base": 0.3905,
+  "near": [],
+  "qb_delta": [
+   -0.005,
+   -0.058
+  ],
+  "result": [
+   26.0,
+   3.0
+  ],
+  "score": [
+   23.7,
+   17.9
+  ],
+  "snapshot": null,
+  "spread": -6.5,
+  "total": 41.63,
+  "total_line": 37.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_IND_PIT": {
+  "away": "IND",
+  "away_qb": "Daniel Jones",
+  "backfill": true,
+  "book": 0.5934,
+  "flags": [],
+  "game_id": "2026_05_IND_PIT",
+  "gameday": "2026-10-11",
+  "home": "PIT",
+  "home_qb": "Aaron Rodgers",
+  "injuries": [
+   2.0,
+   2.47
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": 1.2,
+  "model": 0.5354,
+  "model_base": 0.5416,
+  "near": [],
+  "qb_delta": [
+   -0.016,
+   -0.02
+  ],
+  "result": [
+   22.0,
+   34.0
+  ],
+  "score": [
+   22.9,
+   24.1
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 47.03,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_LV_NE": {
+  "away": "LV",
+  "away_qb": "Kirk Cousins",
+  "backfill": true,
+  "book": 0.6164,
+  "flags": [],
+  "game_id": "2026_05_LV_NE",
+  "gameday": "2026-10-11",
+  "home": "NE",
+  "home_qb": "Drake Maye",
+  "injuries": [
+   1.12,
+   3.59
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": 4.62,
+  "model": 0.634,
+  "model_base": 0.6776,
+  "near": [],
+  "qb_delta": [
+   0.005,
+   0.003
+  ],
+  "result": [
+   17.0,
+   45.0
+  ],
+  "score": [
+   20.8,
+   25.5
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 46.28,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_MIN_NO": {
+  "away": "MIN",
+  "away_qb": "Kyler Murray",
+  "backfill": true,
+  "book": 0.4365,
+  "flags": [],
+  "game_id": "2026_05_MIN_NO",
+  "gameday": "2026-10-11",
+  "home": "NO",
+  "home_qb": "Tyler Shough",
+  "injuries": [
+   1.41,
+   1.53
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": -2.68,
+  "model": 0.4212,
+  "model_base": 0.4536,
+  "near": [],
+  "qb_delta": [
+   0.001,
+   -0.008
+  ],
+  "result": [
+   23.0,
+   13.0
+  ],
+  "score": [
+   22.3,
+   19.6
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 41.88,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_NYG_WAS": {
+  "away": "NYG",
+  "away_qb": "Jameis Winston",
+  "backfill": true,
+  "book": 0.6164,
+  "flags": [],
+  "game_id": "2026_05_NYG_WAS",
+  "gameday": "2026-10-11",
+  "home": "WAS",
+  "home_qb": "Jayden Daniels",
+  "injuries": [
+   1.02,
+   2.79
+  ],
+  "kickoff": "2026-10-11T17:00:00+00:00",
+  "margin": 1.21,
+  "model": 0.5356,
+  "model_base": 0.5397,
+  "near": [],
+  "qb_delta": [
+   -0.072,
+   -0.001
+  ],
+  "result": [
+   27.0,
+   27.0
+  ],
+  "score": [
+   23.1,
+   24.3
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 47.41,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_PHI_JAX": {
+  "away": "PHI",
+  "away_qb": "Jalen Hurts",
+  "backfill": true,
+  "book": 0.76,
+  "flags": [],
+  "game_id": "2026_05_PHI_JAX",
+  "gameday": "2026-10-11",
+  "home": "JAX",
+  "home_qb": "Trevor Lawrence",
+  "injuries": [
+   3.24,
+   0.91
+  ],
+  "kickoff": "2026-10-11T13:30:00+00:00",
+  "margin": 9.38,
+  "model": 0.7567,
+  "model_base": 0.6877,
+  "near": [],
+  "qb_delta": [
+   -0.013,
+   -0.006
+  ],
+  "result": [
+   17.0,
+   19.0
+  ],
+  "score": [
+   17.1,
+   26.5
+  ],
+  "snapshot": null,
+  "spread": 7.5,
+  "total": 43.65,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_SF_SEA": {
+  "away": "SF",
+  "away_qb": "Brock Purdy",
+  "backfill": true,
+  "book": 0.5996,
+  "flags": [],
+  "game_id": "2026_05_SF_SEA",
+  "gameday": "2026-10-11",
+  "home": "SEA",
+  "home_qb": "Drew Lock",
+  "injuries": [
+   2.53,
+   0.62
+  ],
+  "kickoff": "2026-10-11T20:25:00+00:00",
+  "margin": 0.27,
+  "model": 0.508,
+  "model_base": 0.561,
+  "near": [],
+  "qb_delta": [
+   0.043,
+   -0.086
+  ],
+  "result": [
+   32.0,
+   29.0
+  ],
+  "score": [
+   24.7,
+   24.9
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 49.6,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_05_TB_DAL": {
+  "away": "TB",
+  "away_qb": "Jalon Daniels",
+  "backfill": true,
+  "book": 0.8082,
+  "flags": [],
+  "game_id": "2026_05_TB_DAL",
+  "gameday": "2026-10-08",
+  "home": "DAL",
+  "home_qb": "Dak Prescott",
+  "injuries": [
+   1.74,
+   1.56
+  ],
+  "kickoff": "2026-10-09T00:15:00+00:00",
+  "margin": 8.66,
+  "model": 0.7396,
+  "model_base": 0.6566,
+  "near": [],
+  "qb_delta": [
+   -0.114,
+   0.012
+  ],
+  "result": [
+   24.0,
+   16.0
+  ],
+  "score": [
+   22.0,
+   30.7
+  ],
+  "snapshot": null,
+  "spread": 9.5,
+  "total": 52.75,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 5
+ },
+ "2026_06_ARI_LA": {
+  "away": "ARI",
+  "away_qb": "Jacoby Brissett",
+  "backfill": true,
+  "book": 0.84,
+  "flags": [],
+  "game_id": "2026_06_ARI_LA",
+  "gameday": "2026-10-18",
+  "home": "LA",
+  "home_qb": "Matthew Stafford",
+  "injuries": [
+   1.87,
+   0.15
+  ],
+  "kickoff": "2026-10-18T20:05:00+00:00",
+  "margin": 13.18,
+  "model": 0.836,
+  "model_base": 0.7854,
+  "near": [],
+  "qb_delta": [
+   -0.027,
+   0.015
+  ],
+  "result": [
+   18.0,
+   16.0
+  ],
+  "score": [
+   19.7,
+   32.9
+  ],
+  "snapshot": null,
+  "spread": 12.5,
+  "total": 52.66,
+  "total_line": 51.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_BAL_CLE": {
+  "away": "BAL",
+  "away_qb": "Tyler Huntley",
+  "backfill": true,
+  "book": 0.3962,
+  "flags": [],
+  "game_id": "2026_06_BAL_CLE",
+  "gameday": "2026-10-18",
+  "home": "CLE",
+  "home_qb": "Deshaun Watson",
+  "injuries": [
+   1.86,
+   1.42
+  ],
+  "kickoff": "2026-10-18T17:00:00+00:00",
+  "margin": -2.73,
+  "model": 0.4198,
+  "model_base": 0.3584,
+  "near": [],
+  "qb_delta": [
+   -0.11,
+   -0.025
+  ],
+  "result": [
+   10.0,
+   13.0
+  ],
+  "score": [
+   23.0,
+   20.2
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 43.19,
+  "total_line": 39.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_BUF_LV": {
+  "away": "BUF",
+  "away_qb": "Josh Allen",
+  "backfill": true,
+  "book": 0.325,
+  "flags": [],
+  "game_id": "2026_06_BUF_LV",
+  "gameday": "2026-10-18",
+  "home": "LV",
+  "home_qb": "Kirk Cousins",
+  "injuries": [
+   0.37,
+   1.07
+  ],
+  "kickoff": "2026-10-18T20:25:00+00:00",
+  "margin": -7.19,
+  "model": 0.2969,
+  "model_base": 0.3258,
+  "near": [],
+  "qb_delta": [
+   0.019,
+   0.014
+  ],
+  "result": [
+   33.0,
+   30.0
+  ],
+  "score": [
+   30.7,
+   23.5
+  ],
+  "snapshot": null,
+  "spread": -5.5,
+  "total": 54.13,
+  "total_line": 53.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_CAR_PHI": {
+  "away": "CAR",
+  "away_qb": "Bryce Young",
+  "backfill": true,
+  "book": 0.4066,
+  "flags": [],
+  "game_id": "2026_06_CAR_PHI",
+  "gameday": "2026-10-18",
+  "home": "PHI",
+  "home_qb": "Tanner McKee",
+  "injuries": [
+   1.28,
+   3.73
+  ],
+  "kickoff": "2026-10-18T17:00:00+00:00",
+  "margin": -3.26,
+  "model": 0.4046,
+  "model_base": 0.5612,
+  "near": [],
+  "qb_delta": [
+   -0.013,
+   -0.109
+  ],
+  "result": [
+   25.0,
+   14.0
+  ],
+  "score": [
+   23.0,
+   19.8
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 42.8,
+  "total_line": 39.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_CHI_ATL": {
+  "away": "CHI",
+  "away_qb": "Caleb Williams",
+  "backfill": true,
+  "book": 0.4826,
+  "flags": [],
+  "game_id": "2026_06_CHI_ATL",
+  "gameday": "2026-10-18",
+  "home": "ATL",
+  "home_qb": "Michael Penix Jr.",
+  "injuries": [
+   2.04,
+   0.7
+  ],
+  "kickoff": "2026-10-18T17:00:00+00:00",
+  "margin": 1.97,
+  "model": 0.558,
+  "model_base": 0.5157,
+  "near": [],
+  "qb_delta": [
+   0.013,
+   -0.001
+  ],
+  "result": [
+   31.0,
+   23.0
+  ],
+  "score": [
+   23.2,
+   25.2
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 48.44,
+  "total_line": 51.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_DAL_GB": {
+  "away": "DAL",
+  "away_qb": "Dak Prescott",
+  "backfill": true,
+  "book": 0.4892,
+  "flags": [],
+  "game_id": "2026_06_DAL_GB",
+  "gameday": "2026-10-18",
+  "home": "GB",
+  "home_qb": "Jordan Love",
+  "injuries": [
+   0.91,
+   1.67
+  ],
+  "kickoff": "2026-10-19T00:20:00+00:00",
+  "margin": 2.16,
+  "model": 0.5637,
+  "model_base": 0.5917,
+  "near": [],
+  "qb_delta": [
+   0.009,
+   0.014
+  ],
+  "result": [
+   13.0,
+   23.0
+  ],
+  "score": [
+   25.0,
+   27.2
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 52.22,
+  "total_line": 53.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_HOU_JAX": {
+  "away": "HOU",
+  "away_qb": "C.J. Stroud",
+  "backfill": true,
+  "book": 0.5635,
+  "flags": [],
+  "game_id": "2026_06_HOU_JAX",
+  "gameday": "2026-10-18",
+  "home": "JAX",
+  "home_qb": "Trevor Lawrence",
+  "injuries": [
+   1.56,
+   0.58
+  ],
+  "kickoff": "2026-10-18T13:30:00+00:00",
+  "margin": 6.16,
+  "model": 0.6762,
+  "model_base": 0.6451,
+  "near": [],
+  "qb_delta": [
+   -0.001,
+   -0.002
+  ],
+  "result": [
+   34.0,
+   31.0
+  ],
+  "score": [
+   19.4,
+   25.6
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 44.95,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_LAC_KC": {
+  "away": "LAC",
+  "away_qb": "Justin Herbert",
+  "backfill": true,
+  "book": 0.7867,
+  "flags": [],
+  "game_id": "2026_06_LAC_KC",
+  "gameday": "2026-10-18",
+  "home": "KC",
+  "home_qb": "Patrick Mahomes",
+  "injuries": [
+   4.06,
+   1.67
+  ],
+  "kickoff": "2026-10-18T20:25:00+00:00",
+  "margin": 9.6,
+  "model": 0.7615,
+  "model_base": 0.7077,
+  "near": [],
+  "qb_delta": [
+   -0.016,
+   0.014
+  ],
+  "result": [
+   6.0,
+   22.0
+  ],
+  "score": [
+   16.3,
+   25.9
+  ],
+  "snapshot": null,
+  "spread": 7.5,
+  "total": 42.28,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_NO_NYG": {
+  "away": "NO",
+  "away_qb": "Tyler Shough",
+  "backfill": true,
+  "book": 0.5043,
+  "flags": [],
+  "game_id": "2026_06_NO_NYG",
+  "gameday": "2026-10-18",
+  "home": "NYG",
+  "home_qb": "Jameis Winston",
+  "injuries": [
+   1.54,
+   2.28
+  ],
+  "kickoff": "2026-10-18T17:00:00+00:00",
+  "margin": 1.89,
+  "model": 0.5557,
+  "model_base": 0.5852,
+  "near": [],
+  "qb_delta": [
+   -0.012,
+   -0.045
+  ],
+  "result": [
+   34.0,
+   27.0
+  ],
+  "score": [
+   21.8,
+   23.7
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 45.56,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_NYJ_NE": {
+  "away": "NYJ",
+  "away_qb": "Geno Smith",
+  "backfill": true,
+  "book": 0.7441,
+  "flags": [],
+  "game_id": "2026_06_NYJ_NE",
+  "gameday": "2026-10-18",
+  "home": "NE",
+  "home_qb": "Drake Maye",
+  "injuries": [
+   2.87,
+   1.55
+  ],
+  "kickoff": "2026-10-18T17:00:00+00:00",
+  "margin": 13.32,
+  "model": 0.8386,
+  "model_base": 0.7951,
+  "near": [],
+  "qb_delta": [
+   -0.004,
+   0.012
+  ],
+  "result": [
+   19.0,
+   26.0
+  ],
+  "score": [
+   16.0,
+   29.4
+  ],
+  "snapshot": null,
+  "spread": 7.5,
+  "total": 45.39,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_PIT_TB": {
+  "away": "PIT",
+  "away_qb": "Aaron Rodgers",
+  "backfill": true,
+  "book": 0.4365,
+  "flags": [],
+  "game_id": "2026_06_PIT_TB",
+  "gameday": "2026-10-18",
+  "home": "TB",
+  "home_qb": "Jalon Daniels",
+  "injuries": [
+   1.89,
+   2.09
+  ],
+  "kickoff": "2026-10-18T17:00:00+00:00",
+  "margin": -2.01,
+  "model": 0.4407,
+  "model_base": 0.4901,
+  "near": [],
+  "qb_delta": [
+   -0.017,
+   -0.084
+  ],
+  "result": [
+   26.0,
+   19.0
+  ],
+  "score": [
+   23.4,
+   21.4
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 44.72,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_SEA_DEN": {
+  "away": "SEA",
+  "away_qb": "Drew Lock",
+  "backfill": true,
+  "book": 0.417,
+  "flags": [],
+  "game_id": "2026_06_SEA_DEN",
+  "gameday": "2026-10-15",
+  "home": "DEN",
+  "home_qb": "Bo Nix",
+  "injuries": [
+   1.39,
+   1.06
+  ],
+  "kickoff": "2026-10-16T00:15:00+00:00",
+  "margin": 2.12,
+  "model": 0.5624,
+  "model_base": 0.4793,
+  "near": [],
+  "qb_delta": [
+   -0.078,
+   -0.01
+  ],
+  "result": [
+   14.0,
+   17.0
+  ],
+  "score": [
+   20.0,
+   22.2
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 42.19,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_TEN_IND": {
+  "away": "TEN",
+  "away_qb": "Cam Ward",
+  "backfill": true,
+  "book": 0.718,
+  "flags": [],
+  "game_id": "2026_06_TEN_IND",
+  "gameday": "2026-10-18",
+  "home": "IND",
+  "home_qb": "Daniel Jones",
+  "injuries": [
+   1.42,
+   1.01
+  ],
+  "kickoff": "2026-10-18T17:00:00+00:00",
+  "margin": 10.06,
+  "model": 0.7725,
+  "model_base": 0.7518,
+  "near": [],
+  "qb_delta": [
+   -0.056,
+   -0.014
+  ],
+  "result": [
+   26.0,
+   20.0
+  ],
+  "score": [
+   17.4,
+   27.4
+  ],
+  "snapshot": null,
+  "spread": 6.5,
+  "total": 44.81,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_06_WAS_SF": {
+  "away": "WAS",
+  "away_qb": "Jayden Daniels",
+  "backfill": true,
+  "book": 0.7659,
+  "flags": [],
+  "game_id": "2026_06_WAS_SF",
+  "gameday": "2026-10-19",
+  "home": "SF",
+  "home_qb": "Brock Purdy",
+  "injuries": [
+   1.84,
+   2.65
+  ],
+  "kickoff": "2026-10-20T00:15:00+00:00",
+  "margin": 11.11,
+  "model": 0.7952,
+  "model_base": 0.7902,
+  "near": [],
+  "qb_delta": [
+   -0.004,
+   0.038
+  ],
+  "result": [
+   17.0,
+   23.0
+  ],
+  "score": [
+   20.8,
+   31.9
+  ],
+  "snapshot": null,
+  "spread": 7.5,
+  "total": 52.72,
+  "total_line": 51.5,
+  "venues": {},
+  "week": 6
+ },
+ "2026_07_CIN_BAL": {
+  "away": "CIN",
+  "away_qb": "Joe Burrow",
+  "backfill": true,
+  "book": 0.4066,
+  "flags": [],
+  "game_id": "2026_07_CIN_BAL",
+  "gameday": "2026-10-25",
+  "home": "BAL",
+  "home_qb": "Tyler Huntley",
+  "injuries": [
+   0.0,
+   1.71
+  ],
+  "kickoff": "2026-10-25T17:00:00+00:00",
+  "margin": -0.61,
+  "model": 0.482,
+  "model_base": 0.6201,
+  "near": [],
+  "qb_delta": [
+   0.033,
+   -0.093
+  ],
+  "result": [
+   35.0,
+   13.0
+  ],
+  "score": [
+   25.1,
+   24.4
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 49.5,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_CLE_TEN": {
+  "away": "CLE",
+  "away_qb": "Deshaun Watson",
+  "backfill": true,
+  "book": 0.4573,
+  "flags": [],
+  "game_id": "2026_07_CLE_TEN",
+  "gameday": "2026-10-25",
+  "home": "TEN",
+  "home_qb": "Cam Ward",
+  "injuries": [
+   1.08,
+   0.36
+  ],
+  "kickoff": "2026-10-25T17:00:00+00:00",
+  "margin": -2.0,
+  "model": 0.441,
+  "model_base": 0.4507,
+  "near": [],
+  "qb_delta": [
+   -0.027,
+   -0.054
+  ],
+  "result": [
+   27.0,
+   24.0
+  ],
+  "score": [
+   19.9,
+   17.9
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 37.78,
+  "total_line": 36.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_DAL_PHI": {
+  "away": "DAL",
+  "away_qb": "Dak Prescott",
+  "backfill": true,
+  "book": 0.3364,
+  "flags": [],
+  "game_id": "2026_07_DAL_PHI",
+  "gameday": "2026-10-26",
+  "home": "PHI",
+  "home_qb": "Jalen Hurts",
+  "injuries": [
+   0.88,
+   3.1
+  ],
+  "kickoff": "2026-10-27T00:15:00+00:00",
+  "margin": -0.68,
+  "model": 0.4799,
+  "model_base": 0.578,
+  "near": [],
+  "qb_delta": [
+   0.005,
+   -0.0
+  ],
+  "result": [
+   38.0,
+   21.0
+  ],
+  "score": [
+   23.0,
+   22.4
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 45.41,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_DEN_ARI": {
+  "away": "DEN",
+  "away_qb": "Bo Nix",
+  "backfill": true,
+  "book": 0.331,
+  "flags": [],
+  "game_id": "2026_07_DEN_ARI",
+  "gameday": "2026-10-25",
+  "home": "ARI",
+  "home_qb": "Jacoby Brissett",
+  "injuries": [
+   1.7,
+   3.06
+  ],
+  "kickoff": "2026-10-25T20:05:00+00:00",
+  "margin": -4.44,
+  "model": 0.3709,
+  "model_base": 0.4041,
+  "near": [],
+  "qb_delta": [
+   -0.011,
+   -0.025
+  ],
+  "result": [
+   30.0,
+   16.0
+  ],
+  "score": [
+   26.1,
+   21.7
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 47.74,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_GB_DET": {
+  "away": "GB",
+  "away_qb": "Jordan Love",
+  "backfill": true,
+  "book": 0.6309,
+  "flags": [],
+  "game_id": "2026_07_GB_DET",
+  "gameday": "2026-10-25",
+  "home": "DET",
+  "home_qb": "Jared Goff",
+  "injuries": [
+   1.12,
+   0.28
+  ],
+  "kickoff": "2026-10-25T20:25:00+00:00",
+  "margin": 6.88,
+  "model": 0.695,
+  "model_base": 0.6606,
+  "near": [],
+  "qb_delta": [
+   0.012,
+   0.026
+  ],
+  "result": [
+   17.0,
+   20.0
+  ],
+  "score": [
+   22.3,
+   29.1
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 51.39,
+  "total_line": 55.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_IND_MIN": {
+  "away": "IND",
+  "away_qb": "Daniel Jones",
+  "backfill": true,
+  "book": 0.7335,
+  "flags": [],
+  "game_id": "2026_07_IND_MIN",
+  "gameday": "2026-10-25",
+  "home": "MIN",
+  "home_qb": "Kyler Murray",
+  "injuries": [
+   2.17,
+   0.07
+  ],
+  "kickoff": "2026-10-25T17:00:00+00:00",
+  "margin": 8.93,
+  "model": 0.746,
+  "model_base": 0.6729,
+  "near": [],
+  "qb_delta": [
+   -0.014,
+   0.009
+  ],
+  "result": [
+   10.0,
+   16.0
+  ],
+  "score": [
+   17.4,
+   26.4
+  ],
+  "snapshot": null,
+  "spread": 6.5,
+  "total": 43.77,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_KC_SEA": {
+  "away": "KC",
+  "away_qb": "Patrick Mahomes",
+  "backfill": true,
+  "book": 0.5934,
+  "flags": [],
+  "game_id": "2026_07_KC_SEA",
+  "gameday": "2026-10-25",
+  "home": "SEA",
+  "home_qb": "Sam Darnold",
+  "injuries": [
+   1.71,
+   1.66
+  ],
+  "kickoff": "2026-10-26T00:20:00+00:00",
+  "margin": 1.42,
+  "model": 0.542,
+  "model_base": 0.5706,
+  "near": [],
+  "qb_delta": [
+   0.013,
+   -0.003
+  ],
+  "result": [
+   3.0,
+   20.0
+  ],
+  "score": [
+   20.2,
+   21.6
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 41.85,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_LA_LV": {
+  "away": "LA",
+  "away_qb": "Matthew Stafford",
+  "backfill": true,
+  "book": 0.3836,
+  "flags": [],
+  "game_id": "2026_07_LA_LV",
+  "gameday": "2026-10-25",
+  "home": "LV",
+  "home_qb": "Kirk Cousins",
+  "injuries": [
+   0.28,
+   0.71
+  ],
+  "kickoff": "2026-10-25T20:25:00+00:00",
+  "margin": -3.8,
+  "model": 0.389,
+  "model_base": 0.4076,
+  "near": [],
+  "qb_delta": [
+   0.013,
+   0.018
+  ],
+  "result": [
+   35.0,
+   21.0
+  ],
+  "score": [
+   26.8,
+   23.0
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 49.83,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_MIA_NYJ": {
+  "away": "MIA",
+  "away_qb": "Malik Willis",
+  "backfill": true,
+  "book": 0.6575,
+  "flags": [],
+  "game_id": "2026_07_MIA_NYJ",
+  "gameday": "2026-10-25",
+  "home": "NYJ",
+  "home_qb": "Geno Smith",
+  "injuries": [
+   0.08,
+   1.16
+  ],
+  "kickoff": "2026-10-25T17:00:00+00:00",
+  "margin": 4.03,
+  "model": 0.6175,
+  "model_base": 0.5978,
+  "near": [],
+  "qb_delta": [
+   -0.066,
+   -0.0
+  ],
+  "result": [
+   28.0,
+   25.0
+  ],
+  "score": [
+   19.0,
+   23.1
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 42.09,
+  "total_line": 39.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_NE_CHI": {
+  "away": "NE",
+  "away_qb": "Drake Maye",
+  "backfill": true,
+  "book": 0.583,
+  "flags": [],
+  "game_id": "2026_07_NE_CHI",
+  "gameday": "2026-10-22",
+  "home": "CHI",
+  "home_qb": "Caleb Williams",
+  "injuries": [
+   3.36,
+   1.32
+  ],
+  "kickoff": "2026-10-23T00:15:00+00:00",
+  "margin": -0.33,
+  "model": 0.4902,
+  "model_base": 0.493,
+  "near": [],
+  "qb_delta": [
+   0.014,
+   0.018
+  ],
+  "result": [
+   24.0,
+   30.0
+  ],
+  "score": [
+   23.6,
+   23.3
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 46.96,
+  "total_line": 50.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_NYG_HOU": {
+  "away": "NYG",
+  "away_qb": "J.J. McCarthy",
+  "backfill": true,
+  "book": 0.8043,
+  "flags": [],
+  "game_id": "2026_07_NYG_HOU",
+  "gameday": "2026-10-25",
+  "home": "HOU",
+  "home_qb": "C.J. Stroud",
+  "injuries": [
+   3.56,
+   2.41
+  ],
+  "kickoff": "2026-10-25T17:00:00+00:00",
+  "margin": 10.01,
+  "model": 0.7715,
+  "model_base": 0.6953,
+  "near": [],
+  "qb_delta": [
+   -0.091,
+   0.003
+  ],
+  "result": [
+   27.0,
+   21.0
+  ],
+  "score": [
+   19.2,
+   29.2
+  ],
+  "snapshot": null,
+  "spread": 10.0,
+  "total": 48.4,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_PIT_NO": {
+  "away": "PIT",
+  "away_qb": "Aaron Rodgers",
+  "backfill": true,
+  "book": 0.4066,
+  "flags": [],
+  "game_id": "2026_07_PIT_NO",
+  "gameday": "2026-10-25",
+  "home": "NO",
+  "home_qb": "Tyler Shough",
+  "injuries": [
+   0.38,
+   0.23
+  ],
+  "kickoff": "2026-10-25T13:30:00+00:00",
+  "margin": -2.27,
+  "model": 0.4332,
+  "model_base": 0.4177,
+  "near": [],
+  "qb_delta": [
+   -0.017,
+   -0.01
+  ],
+  "result": [
+   16.0,
+   10.0
+  ],
+  "score": [
+   24.6,
+   22.3
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 46.92,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_SF_ATL": {
+  "away": "SF",
+  "away_qb": "Brock Purdy",
+  "backfill": true,
+  "book": 0.417,
+  "flags": [],
+  "game_id": "2026_07_SF_ATL",
+  "gameday": "2026-10-25",
+  "home": "ATL",
+  "home_qb": "Michael Penix Jr.",
+  "injuries": [
+   3.11,
+   3.41
+  ],
+  "kickoff": "2026-10-25T17:00:00+00:00",
+  "margin": -4.55,
+  "model": 0.3677,
+  "model_base": 0.371,
+  "near": [],
+  "qb_delta": [
+   0.035,
+   -0.009
+  ],
+  "result": [
+   20.0,
+   29.0
+  ],
+  "score": [
+   27.0,
+   22.4
+  ],
+  "snapshot": null,
+  "spread": -2.5,
+  "total": 49.44,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_07_TB_CAR": {
+  "away": "TB",
+  "away_qb": "Baker Mayfield",
+  "backfill": true,
+  "book": 0.5996,
+  "flags": [],
+  "game_id": "2026_07_TB_CAR",
+  "gameday": "2026-10-25",
+  "home": "CAR",
+  "home_qb": "Bryce Young",
+  "injuries": [
+   2.83,
+   0.95
+  ],
+  "kickoff": "2026-10-25T17:00:00+00:00",
+  "margin": 6.46,
+  "model": 0.6841,
+  "model_base": 0.6571,
+  "near": [],
+  "qb_delta": [
+   0.006,
+   -0.011
+  ],
+  "result": [
+   43.0,
+   13.0
+  ],
+  "score": [
+   18.8,
+   25.3
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 44.15,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 7
+ },
+ "2026_08_ARI_DAL": {
+  "away": "ARI",
+  "away_qb": "Jacoby Brissett",
+  "backfill": true,
+  "book": 0.7409,
+  "flags": [],
+  "game_id": "2026_08_ARI_DAL",
+  "gameday": "2026-11-01",
+  "home": "DAL",
+  "home_qb": "Dak Prescott",
+  "injuries": [
+   1.87,
+   1.15
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": 7.04,
+  "model": 0.6996,
+  "model_base": 0.6897,
+  "near": [],
+  "qb_delta": [
+   -0.024,
+   0.007
+  ],
+  "result": [
+   33.0,
+   30.0
+  ],
+  "score": [
+   23.1,
+   30.1
+  ],
+  "snapshot": null,
+  "spread": 7.0,
+  "total": 53.26,
+  "total_line": 54.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_ATL_TB": {
+  "away": "ATL",
+  "away_qb": "Michael Penix Jr.",
+  "backfill": true,
+  "book": 0.5427,
+  "flags": [],
+  "game_id": "2026_08_ATL_TB",
+  "gameday": "2026-11-01",
+  "home": "TB",
+  "home_qb": "Baker Mayfield",
+  "injuries": [
+   0.89,
+   1.01
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": 1.81,
+  "model": 0.5534,
+  "model_base": 0.5619,
+  "near": [],
+  "qb_delta": [
+   -0.0,
+   0.008
+  ],
+  "result": [
+   0.0,
+   16.0
+  ],
+  "score": [
+   20.5,
+   22.3
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 42.82,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_BAL_BUF": {
+  "away": "BAL",
+  "away_qb": "Lamar Jackson",
+  "backfill": true,
+  "book": 0.5934,
+  "flags": [],
+  "game_id": "2026_08_BAL_BUF",
+  "gameday": "2026-11-01",
+  "home": "BUF",
+  "home_qb": "Josh Allen",
+  "injuries": [
+   1.73,
+   0.87
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": 4.8,
+  "model": 0.6391,
+  "model_base": 0.6769,
+  "near": [],
+  "qb_delta": [
+   0.054,
+   0.019
+  ],
+  "result": [
+   10.0,
+   36.0
+  ],
+  "score": [
+   23.6,
+   28.4
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 51.98,
+  "total_line": 54.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_CAR_GB": {
+  "away": "CAR",
+  "away_qb": "Bryce Young",
+  "backfill": true,
+  "book": 0.6309,
+  "flags": [],
+  "game_id": "2026_08_CAR_GB",
+  "gameday": "2026-10-29",
+  "home": "GB",
+  "home_qb": "Jordan Love",
+  "injuries": [
+   2.52,
+   3.16
+  ],
+  "kickoff": "2026-10-30T00:15:00+00:00",
+  "margin": 4.61,
+  "model": 0.6339,
+  "model_base": 0.6234,
+  "near": [],
+  "qb_delta": [
+   -0.015,
+   0.011
+  ],
+  "result": [
+   19.0,
+   27.0
+  ],
+  "score": [
+   19.6,
+   24.2
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 43.87,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_CHI_SEA": {
+  "away": "CHI",
+  "away_qb": "Caleb Williams",
+  "backfill": true,
+  "book": 0.5996,
+  "flags": [],
+  "game_id": "2026_08_CHI_SEA",
+  "gameday": "2026-11-02",
+  "home": "SEA",
+  "home_qb": "Sam Darnold",
+  "injuries": [
+   0.6,
+   2.12
+  ],
+  "kickoff": "2026-11-03T01:15:00+00:00",
+  "margin": 3.22,
+  "model": 0.5945,
+  "model_base": 0.6314,
+  "near": [],
+  "qb_delta": [
+   0.021,
+   -0.0
+  ],
+  "result": [
+   34.0,
+   17.0
+  ],
+  "score": [
+   20.0,
+   23.3
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 43.31,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_CLE_PIT": {
+  "away": "CLE",
+  "away_qb": "Deshaun Watson",
+  "backfill": true,
+  "book": 0.6369,
+  "flags": [],
+  "game_id": "2026_08_CLE_PIT",
+  "gameday": "2026-11-01",
+  "home": "PIT",
+  "home_qb": "Aaron Rodgers",
+  "injuries": [
+   0.28,
+   0.09
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": 5.3,
+  "model": 0.6532,
+  "model_base": 0.6505,
+  "near": [],
+  "qb_delta": [
+   -0.019,
+   -0.016
+  ],
+  "result": [
+   6.0,
+   27.0
+  ],
+  "score": [
+   17.0,
+   22.3
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 39.36,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_IND_JAX": {
+  "away": "IND",
+  "away_qb": "Daniel Jones",
+  "backfill": true,
+  "book": 0.7958,
+  "flags": [],
+  "game_id": "2026_08_IND_JAX",
+  "gameday": "2026-11-01",
+  "home": "JAX",
+  "home_qb": "Trevor Lawrence",
+  "injuries": [
+   0.82,
+   0.98
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": 10.0,
+  "model": 0.7709,
+  "model_base": 0.7652,
+  "near": [],
+  "qb_delta": [
+   -0.016,
+   0.0
+  ],
+  "result": [
+   7.0,
+   42.0
+  ],
+  "score": [
+   19.2,
+   29.2
+  ],
+  "snapshot": null,
+  "spread": 10.0,
+  "total": 48.36,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_KC_DEN": {
+  "away": "KC",
+  "away_qb": "Patrick Mahomes",
+  "backfill": true,
+  "book": 0.5043,
+  "flags": [],
+  "game_id": "2026_08_KC_DEN",
+  "gameday": "2026-11-01",
+  "home": "DEN",
+  "home_qb": "Bo Nix",
+  "injuries": [
+   0.54,
+   1.81
+  ],
+  "kickoff": "2026-11-01T21:25:00+00:00",
+  "margin": 0.46,
+  "model": 0.5137,
+  "model_base": 0.5639,
+  "near": [],
+  "qb_delta": [
+   0.009,
+   -0.01
+  ],
+  "result": [
+   24.0,
+   28.0
+  ],
+  "score": [
+   21.0,
+   21.5
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 42.5,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_LAC_LA": {
+  "away": "LAC",
+  "away_qb": "Justin Herbert",
+  "backfill": true,
+  "book": 0.7095,
+  "flags": [],
+  "game_id": "2026_08_LAC_LA",
+  "gameday": "2026-11-01",
+  "home": "LA",
+  "home_qb": "Matthew Stafford",
+  "injuries": [
+   2.21,
+   0.44
+  ],
+  "kickoff": "2026-11-01T21:05:00+00:00",
+  "margin": 10.65,
+  "model": 0.7853,
+  "model_base": 0.7473,
+  "near": [],
+  "qb_delta": [
+   -0.019,
+   0.012
+  ],
+  "result": [
+   9.0,
+   24.0
+  ],
+  "score": [
+   17.4,
+   28.1
+  ],
+  "snapshot": null,
+  "spread": 6.5,
+  "total": 45.49,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_LV_NYJ": {
+  "away": "LV",
+  "away_qb": "Kirk Cousins",
+  "backfill": true,
+  "book": 0.5325,
+  "flags": [],
+  "game_id": "2026_08_LV_NYJ",
+  "gameday": "2026-11-01",
+  "home": "NYJ",
+  "home_qb": "Geno Smith",
+  "injuries": [
+   0.36,
+   1.78
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": -0.47,
+  "model": 0.4861,
+  "model_base": 0.5335,
+  "near": [],
+  "qb_delta": [
+   0.011,
+   0.005
+  ],
+  "result": [
+   38.0,
+   33.0
+  ],
+  "score": [
+   23.8,
+   23.4
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 47.17,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_MIN_DET": {
+  "away": "MIN",
+  "away_qb": "Kyler Murray",
+  "backfill": true,
+  "book": 0.6038,
+  "flags": [],
+  "game_id": "2026_08_MIN_DET",
+  "gameday": "2026-11-01",
+  "home": "DET",
+  "home_qb": "Jared Goff",
+  "injuries": [
+   0.0,
+   0.99
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": 3.24,
+  "model": 0.5948,
+  "model_base": 0.5983,
+  "near": [],
+  "qb_delta": [
+   0.005,
+   0.025
+  ],
+  "result": [
+   15.0,
+   19.0
+  ],
+  "score": [
+   21.7,
+   24.9
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 46.6,
+  "total_line": 46.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_NE_MIA": {
+  "away": "NE",
+  "away_qb": "Drake Maye",
+  "backfill": true,
+  "book": 0.2559,
+  "flags": [],
+  "game_id": "2026_08_NE_MIA",
+  "gameday": "2026-11-01",
+  "home": "MIA",
+  "home_qb": "Malik Willis",
+  "injuries": [
+   0.44,
+   1.1
+  ],
+  "kickoff": "2026-11-01T21:25:00+00:00",
+  "margin": -7.71,
+  "model": 0.2837,
+  "model_base": 0.3166,
+  "near": [],
+  "qb_delta": [
+   0.015,
+   -0.046
+  ],
+  "result": [
+   24.0,
+   19.0
+  ],
+  "score": [
+   26.8,
+   19.0
+  ],
+  "snapshot": null,
+  "spread": -7.0,
+  "total": 45.79,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_PHI_WAS": {
+  "away": "PHI",
+  "away_qb": "Tanner McKee",
+  "backfill": true,
+  "book": 0.705,
+  "flags": [],
+  "game_id": "2026_08_PHI_WAS",
+  "gameday": "2026-11-01",
+  "home": "WAS",
+  "home_qb": "Jayden Daniels",
+  "injuries": [
+   2.89,
+   1.54
+  ],
+  "kickoff": "2026-11-02T01:20:00+00:00",
+  "margin": 6.83,
+  "model": 0.6938,
+  "model_base": 0.5551,
+  "near": [],
+  "qb_delta": [
+   -0.097,
+   -0.0
+  ],
+  "result": [
+   10.0,
+   27.0
+  ],
+  "score": [
+   18.5,
+   25.3
+  ],
+  "snapshot": null,
+  "spread": 6.0,
+  "total": 43.87,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_08_TEN_CIN": {
+  "away": "TEN",
+  "away_qb": "Cam Ward",
+  "backfill": true,
+  "book": 0.863,
+  "flags": [],
+  "game_id": "2026_08_TEN_CIN",
+  "gameday": "2026-11-01",
+  "home": "CIN",
+  "home_qb": "Joe Burrow",
+  "injuries": [
+   1.44,
+   0.67
+  ],
+  "kickoff": "2026-11-01T18:00:00+00:00",
+  "margin": 15.4,
+  "model": 0.8734,
+  "model_base": 0.8071,
+  "near": [],
+  "qb_delta": [
+   -0.048,
+   0.038
+  ],
+  "result": [
+   36.0,
+   43.0
+  ],
+  "score": [
+   15.8,
+   31.2
+  ],
+  "snapshot": null,
+  "spread": 13.5,
+  "total": 46.95,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 8
+ },
+ "2026_09_ARI_SEA": {
+  "away": "ARI",
+  "away_qb": "Gardner Minshew",
+  "backfill": true,
+  "book": 0.7867,
+  "flags": [],
+  "game_id": "2026_09_ARI_SEA",
+  "gameday": "2026-11-08",
+  "home": "SEA",
+  "home_qb": "Drew Lock",
+  "injuries": [
+   1.69,
+   3.81
+  ],
+  "kickoff": "2026-11-08T21:25:00+00:00",
+  "margin": 6.14,
+  "model": 0.676,
+  "model_base": 0.7467,
+  "near": [],
+  "qb_delta": [
+   -0.05,
+   -0.079
+  ],
+  "result": [
+   3.0,
+   17.0
+  ],
+  "score": [
+   18.3,
+   24.4
+  ],
+  "snapshot": null,
+  "spread": 8.5,
+  "total": 42.7,
+  "total_line": 39.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_BUF_MIN": {
+  "away": "BUF",
+  "away_qb": "Josh Allen",
+  "backfill": true,
+  "book": 0.3775,
+  "flags": [],
+  "game_id": "2026_09_BUF_MIN",
+  "gameday": "2026-11-09",
+  "home": "MIN",
+  "home_qb": "Carson Wentz",
+  "injuries": [
+   0.76,
+   0.83
+  ],
+  "kickoff": "2026-11-10T01:15:00+00:00",
+  "margin": -4.55,
+  "model": 0.3678,
+  "model_base": 0.4217,
+  "near": [],
+  "qb_delta": [
+   0.019,
+   -0.032
+  ],
+  "result": [
+   23.0,
+   6.0
+  ],
+  "score": [
+   24.9,
+   20.4
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 45.35,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_CIN_ATL": {
+  "away": "CIN",
+  "away_qb": "Joe Burrow",
+  "backfill": true,
+  "book": 0.3836,
+  "flags": [],
+  "game_id": "2026_09_CIN_ATL",
+  "gameday": "2026-11-08",
+  "home": "ATL",
+  "home_qb": "Michael Penix Jr.",
+  "injuries": [
+   0.69,
+   1.61
+  ],
+  "kickoff": "2026-11-08T14:30:00+00:00",
+  "margin": -6.72,
+  "model": 0.3087,
+  "model_base": 0.3725,
+  "near": [],
+  "qb_delta": [
+   0.04,
+   -0.018
+  ],
+  "result": [
+   34.0,
+   17.0
+  ],
+  "score": [
+   28.3,
+   21.6
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 49.83,
+  "total_line": 52.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_CLE_NO": {
+  "away": "CLE",
+  "away_qb": "Shedeur Sanders",
+  "backfill": true,
+  "book": 0.6636,
+  "flags": [],
+  "game_id": "2026_09_CLE_NO",
+  "gameday": "2026-11-08",
+  "home": "NO",
+  "home_qb": "Tyler Shough",
+  "injuries": [
+   0.62,
+   0.58
+  ],
+  "kickoff": "2026-11-08T18:00:00+00:00",
+  "margin": 5.75,
+  "model": 0.6654,
+  "model_base": 0.5971,
+  "near": [],
+  "qb_delta": [
+   -0.094,
+   -0.005
+  ],
+  "result": [
+   22.0,
+   23.0
+  ],
+  "score": [
+   18.9,
+   24.7
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 43.65,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_DAL_IND": {
+  "away": "DAL",
+  "away_qb": "Dak Prescott",
+  "backfill": true,
+  "book": 0.3425,
+  "flags": [],
+  "game_id": "2026_09_DAL_IND",
+  "gameday": "2026-11-08",
+  "home": "IND",
+  "home_qb": "Daniel Jones",
+  "injuries": [
+   1.07,
+   2.62
+  ],
+  "kickoff": "2026-11-08T18:00:00+00:00",
+  "margin": -1.88,
+  "model": 0.4445,
+  "model_base": 0.4821,
+  "near": [],
+  "qb_delta": [
+   0.006,
+   -0.019
+  ],
+  "result": [
+   27.0,
+   23.0
+  ],
+  "score": [
+   26.1,
+   24.3
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 50.39,
+  "total_line": 51.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_DEN_CAR": {
+  "away": "DEN",
+  "away_qb": "Bo Nix",
+  "backfill": true,
+  "book": 0.417,
+  "flags": [],
+  "game_id": "2026_09_DEN_CAR",
+  "gameday": "2026-11-08",
+  "home": "CAR",
+  "home_qb": "Bryce Young",
+  "injuries": [
+   2.43,
+   3.36
+  ],
+  "kickoff": "2026-11-08T18:00:00+00:00",
+  "margin": -3.23,
+  "model": 0.4052,
+  "model_base": 0.4169,
+  "near": [],
+  "qb_delta": [
+   -0.008,
+   -0.015
+  ],
+  "result": [
+   26.0,
+   21.0
+  ],
+  "score": [
+   24.7,
+   21.5
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 46.22,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_DET_MIA": {
+  "away": "DET",
+  "away_qb": "Jared Goff",
+  "backfill": true,
+  "book": 0.2779,
+  "flags": [],
+  "game_id": "2026_09_DET_MIA",
+  "gameday": "2026-11-08",
+  "home": "MIA",
+  "home_qb": "Malik Willis",
+  "injuries": [
+   4.15,
+   0.07
+  ],
+  "kickoff": "2026-11-08T18:00:00+00:00",
+  "margin": -3.9,
+  "model": 0.3861,
+  "model_base": 0.3447,
+  "near": [],
+  "qb_delta": [
+   0.022,
+   -0.035
+  ],
+  "result": [
+   19.0,
+   9.0
+  ],
+  "score": [
+   27.2,
+   23.3
+  ],
+  "snapshot": null,
+  "spread": -6.5,
+  "total": 50.57,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_GB_NE": {
+  "away": "GB",
+  "away_qb": "Jordan Love",
+  "backfill": true,
+  "book": 0.6225,
+  "flags": [],
+  "game_id": "2026_09_GB_NE",
+  "gameday": "2026-11-08",
+  "home": "NE",
+  "home_qb": "Drake Maye",
+  "injuries": [
+   4.03,
+   2.03
+  ],
+  "kickoff": "2026-11-08T21:25:00+00:00",
+  "margin": 5.64,
+  "model": 0.6626,
+  "model_base": 0.6561,
+  "near": [],
+  "qb_delta": [
+   0.012,
+   0.017
+  ],
+  "result": [
+   45.0,
+   27.0
+  ],
+  "score": [
+   19.4,
+   25.0
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 44.45,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_HOU_LAC": {
+  "away": "HOU",
+  "away_qb": "C.J. Stroud",
+  "backfill": true,
+  "book": 0.331,
+  "flags": [],
+  "game_id": "2026_09_HOU_LAC",
+  "gameday": "2026-11-08",
+  "home": "LAC",
+  "home_qb": "Justin Herbert",
+  "injuries": [
+   1.32,
+   1.74
+  ],
+  "kickoff": "2026-11-08T21:05:00+00:00",
+  "margin": -3.55,
+  "model": 0.3962,
+  "model_base": 0.4163,
+  "near": [],
+  "qb_delta": [
+   0.003,
+   -0.021
+  ],
+  "result": [
+   44.0,
+   22.0
+  ],
+  "score": [
+   23.1,
+   19.5
+  ],
+  "snapshot": null,
+  "spread": -5.5,
+  "total": 42.59,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_JAX_BAL": {
+  "away": "JAX",
+  "away_qb": "Trevor Lawrence",
+  "backfill": true,
+  "book": 0.2133,
+  "flags": [],
+  "game_id": "2026_09_JAX_BAL",
+  "gameday": "2026-11-05",
+  "home": "BAL",
+  "home_qb": "Joe Fagnano",
+  "injuries": [
+   0.19,
+   0.96
+  ],
+  "kickoff": "2026-11-06T01:15:00+00:00",
+  "margin": -10.99,
+  "model": 0.2072,
+  "model_base": 0.3188,
+  "near": [],
+  "qb_delta": [
+   0.003,
+   -0.168
+  ],
+  "result": [
+   33.0,
+   10.0
+  ],
+  "score": [
+   28.9,
+   17.9
+  ],
+  "snapshot": null,
+  "spread": -8.5,
+  "total": 46.77,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_LA_WAS": {
+  "away": "LA",
+  "away_qb": "Matthew Stafford",
+  "backfill": true,
+  "book": 0.3364,
+  "flags": [],
+  "game_id": "2026_09_LA_WAS",
+  "gameday": "2026-11-08",
+  "home": "WAS",
+  "home_qb": "Jayden Daniels",
+  "injuries": [
+   1.58,
+   1.03
+  ],
+  "kickoff": "2026-11-08T18:00:00+00:00",
+  "margin": -4.12,
+  "model": 0.3799,
+  "model_base": 0.3886,
+  "near": [],
+  "qb_delta": [
+   0.011,
+   0.002
+  ],
+  "result": [
+   20.0,
+   13.0
+  ],
+  "score": [
+   25.8,
+   21.7
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 47.53,
+  "total_line": 48.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_LV_SF": {
+  "away": "LV",
+  "away_qb": "Kirk Cousins",
+  "backfill": true,
+  "book": 0.7715,
+  "flags": [],
+  "game_id": "2026_09_LV_SF",
+  "gameday": "2026-11-08",
+  "home": "SF",
+  "home_qb": "Brock Purdy",
+  "injuries": [
+   0.45,
+   1.64
+  ],
+  "kickoff": "2026-11-08T21:25:00+00:00",
+  "margin": 7.95,
+  "model": 0.7225,
+  "model_base": 0.7647,
+  "near": [],
+  "qb_delta": [
+   0.017,
+   0.031
+  ],
+  "result": [
+   17.0,
+   38.0
+  ],
+  "score": [
+   21.7,
+   29.6
+  ],
+  "snapshot": null,
+  "spread": 8.5,
+  "total": 51.3,
+  "total_line": 51.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_NYG_PHI": {
+  "away": "NYG",
+  "away_qb": "J.J. McCarthy",
+  "backfill": true,
+  "book": 0.4066,
+  "flags": [],
+  "game_id": "2026_09_NYG_PHI",
+  "gameday": "2026-11-08",
+  "home": "PHI",
+  "home_qb": "Joe Milton III",
+  "injuries": [
+   0.44,
+   3.14
+  ],
+  "kickoff": "2026-11-08T18:00:00+00:00",
+  "margin": -4.6,
+  "model": 0.3664,
+  "model_base": 0.4891,
+  "near": [],
+  "qb_delta": [
+   -0.068,
+   -0.092
+  ],
+  "result": [
+   19.0,
+   11.0
+  ],
+  "score": [
+   22.6,
+   18.0
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 40.68,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_NYJ_KC": {
+  "away": "NYJ",
+  "away_qb": "Geno Smith",
+  "backfill": true,
+  "book": 0.8043,
+  "flags": [],
+  "game_id": "2026_09_NYJ_KC",
+  "gameday": "2026-11-08",
+  "home": "KC",
+  "home_qb": "Patrick Mahomes",
+  "injuries": [
+   3.27,
+   1.46
+  ],
+  "kickoff": "2026-11-08T18:00:00+00:00",
+  "margin": 11.34,
+  "model": 0.8001,
+  "model_base": 0.7508,
+  "near": [],
+  "qb_delta": [
+   0.01,
+   0.011
+  ],
+  "result": [
+   12.0,
+   35.0
+  ],
+  "score": [
+   18.2,
+   29.5
+  ],
+  "snapshot": null,
+  "spread": 9.5,
+  "total": 47.65,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_09_TB_CHI": {
+  "away": "TB",
+  "away_qb": "Baker Mayfield",
+  "backfill": true,
+  "book": 0.7136,
+  "flags": [],
+  "game_id": "2026_09_TB_CHI",
+  "gameday": "2026-11-08",
+  "home": "CHI",
+  "home_qb": "Caleb Williams",
+  "injuries": [
+   0.66,
+   0.28
+  ],
+  "kickoff": "2026-11-09T01:20:00+00:00",
+  "margin": 6.87,
+  "model": 0.6952,
+  "model_base": 0.6704,
+  "near": [],
+  "qb_delta": [
+   0.005,
+   0.023
+  ],
+  "result": [
+   24.0,
+   27.0
+  ],
+  "score": [
+   18.1,
+   25.0
+  ],
+  "snapshot": null,
+  "spread": 6.5,
+  "total": 43.16,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 9
+ },
+ "2026_10_BUF_NYJ": {
+  "away": "BUF",
+  "away_qb": "Josh Allen",
+  "backfill": true,
+  "book": 0.2042,
+  "flags": [],
+  "game_id": "2026_10_BUF_NYJ",
+  "gameday": "2026-11-15",
+  "home": "NYJ",
+  "home_qb": "Geno Smith",
+  "injuries": [
+   0.89,
+   1.58
+  ],
+  "kickoff": "2026-11-15T18:00:00+00:00",
+  "margin": -12.24,
+  "model": 0.1816,
+  "model_base": 0.214,
+  "near": [],
+  "qb_delta": [
+   0.017,
+   0.006
+  ],
+  "result": [
+   31.0,
+   12.0
+  ],
+  "score": [
+   30.5,
+   18.3
+  ],
+  "snapshot": null,
+  "spread": -8.5,
+  "total": 48.75,
+  "total_line": 50.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_CAR_NO": {
+  "away": "CAR",
+  "away_qb": "Bryce Young",
+  "backfill": true,
+  "book": 0.5,
+  "flags": [],
+  "game_id": "2026_10_CAR_NO",
+  "gameday": "2026-11-15",
+  "home": "NO",
+  "home_qb": "Tyler Shough",
+  "injuries": [
+   1.48,
+   2.7
+  ],
+  "kickoff": "2026-11-15T18:00:00+00:00",
+  "margin": 2.47,
+  "model": 0.5727,
+  "model_base": 0.5593,
+  "near": [],
+  "qb_delta": [
+   -0.012,
+   -0.004
+  ],
+  "result": [
+   20.0,
+   17.0
+  ],
+  "score": [
+   22.9,
+   25.4
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 48.25,
+  "total_line": 48.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_HOU_CLE": {
+  "away": "HOU",
+  "away_qb": "C.J. Stroud",
+  "backfill": true,
+  "book": 0.3631,
+  "flags": [],
+  "game_id": "2026_10_HOU_CLE",
+  "gameday": "2026-11-15",
+  "home": "CLE",
+  "home_qb": "Deshaun Watson",
+  "injuries": [
+   3.53,
+   1.26
+  ],
+  "kickoff": "2026-11-15T18:00:00+00:00",
+  "margin": -3.23,
+  "model": 0.4051,
+  "model_base": 0.3747,
+  "near": [],
+  "qb_delta": [
+   0.009,
+   -0.014
+  ],
+  "result": [
+   24.0,
+   27.0
+  ],
+  "score": [
+   23.0,
+   19.8
+  ],
+  "snapshot": null,
+  "spread": -4.5,
+  "total": 42.82,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_JAX_TEN": {
+  "away": "JAX",
+  "away_qb": "Trevor Lawrence",
+  "backfill": true,
+  "book": 0.1684,
+  "flags": [],
+  "game_id": "2026_10_JAX_TEN",
+  "gameday": "2026-11-15",
+  "home": "TEN",
+  "home_qb": "Cam Ward",
+  "injuries": [
+   1.89,
+   3.58
+  ],
+  "kickoff": "2026-11-15T18:00:00+00:00",
+  "margin": -14.95,
+  "model": 0.1337,
+  "model_base": 0.1821,
+  "near": [],
+  "qb_delta": [
+   0.005,
+   -0.04
+  ],
+  "result": [
+   40.0,
+   23.0
+  ],
+  "score": [
+   30.8,
+   15.8
+  ],
+  "snapshot": null,
+  "spread": -10.5,
+  "total": 46.56,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_KC_ATL": {
+  "away": "KC",
+  "away_qb": "Patrick Mahomes",
+  "backfill": true,
+  "book": 0.3908,
+  "flags": [],
+  "game_id": "2026_10_KC_ATL",
+  "gameday": "2026-11-15",
+  "home": "ATL",
+  "home_qb": "Michael Penix Jr.",
+  "injuries": [
+   1.78,
+   0.99
+  ],
+  "kickoff": "2026-11-15T18:00:00+00:00",
+  "margin": -4.57,
+  "model": 0.3672,
+  "model_base": 0.3894,
+  "near": [],
+  "qb_delta": [
+   0.012,
+   -0.017
+  ],
+  "result": [
+   35.0,
+   13.0
+  ],
+  "score": [
+   24.8,
+   20.2
+  ],
+  "snapshot": null,
+  "spread": -3.0,
+  "total": 44.96,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_LAC_BAL": {
+  "away": "LAC",
+  "away_qb": "Justin Herbert",
+  "backfill": true,
+  "book": 0.6636,
+  "flags": [],
+  "game_id": "2026_10_LAC_BAL",
+  "gameday": "2026-11-16",
+  "home": "BAL",
+  "home_qb": "Tyler Huntley",
+  "injuries": [
+   1.07,
+   0.81
+  ],
+  "kickoff": "2026-11-17T01:15:00+00:00",
+  "margin": 4.31,
+  "model": 0.6256,
+  "model_base": 0.6547,
+  "near": [],
+  "qb_delta": [
+   -0.019,
+   -0.073
+  ],
+  "result": [
+   23.0,
+   20.0
+  ],
+  "score": [
+   18.5,
+   22.8
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 41.27,
+  "total_line": 39.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_LA_ARI": {
+  "away": "LA",
+  "away_qb": "Matthew Stafford",
+  "backfill": true,
+  "book": 0.1881,
+  "flags": [],
+  "game_id": "2026_10_LA_ARI",
+  "gameday": "2026-11-15",
+  "home": "ARI",
+  "home_qb": "Gardner Minshew",
+  "injuries": [
+   1.67,
+   2.72
+  ],
+  "kickoff": "2026-11-15T21:05:00+00:00",
+  "margin": -7.78,
+  "model": 0.2813,
+  "model_base": 0.3185,
+  "near": [],
+  "qb_delta": [
+   0.01,
+   -0.054
+  ],
+  "result": [
+   34.0,
+   6.0
+  ],
+  "score": [
+   26.3,
+   18.5
+  ],
+  "snapshot": null,
+  "spread": -10.0,
+  "total": 44.73,
+  "total_line": 38.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_MIA_IND": {
+  "away": "MIA",
+  "away_qb": "Kyle McCord",
+  "backfill": true,
+  "book": 0.6636,
+  "flags": [],
+  "game_id": "2026_10_MIA_IND",
+  "gameday": "2026-11-15",
+  "home": "IND",
+  "home_qb": "Daniel Jones",
+  "injuries": [
+   1.72,
+   3.11
+  ],
+  "kickoff": "2026-11-15T18:00:00+00:00",
+  "margin": 3.98,
+  "model": 0.6163,
+  "model_base": 0.5873,
+  "near": [],
+  "qb_delta": [
+   -0.109,
+   -0.019
+  ],
+  "result": [
+   22.0,
+   24.0
+  ],
+  "score": [
+   20.1,
+   24.0
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 44.09,
+  "total_line": 37.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_MIN_GB": {
+  "away": "MIN",
+  "away_qb": "Kirk Cousins",
+  "backfill": true,
+  "book": 0.5721,
+  "flags": [],
+  "game_id": "2026_10_MIN_GB",
+  "gameday": "2026-11-15",
+  "home": "GB",
+  "home_qb": "Jordan Love",
+  "injuries": [
+   3.23,
+   3.63
+  ],
+  "kickoff": "2026-11-15T18:00:00+00:00",
+  "margin": 4.38,
+  "model": 0.6275,
+  "model_base": 0.6403,
+  "near": [],
+  "qb_delta": [
+   0.078,
+   0.016
+  ],
+  "result": [
+   30.0,
+   10.0
+  ],
+  "score": [
+   16.8,
+   21.1
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 37.92,
+  "total_line": 42.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_NE_DET": {
+  "away": "NE",
+  "away_qb": "Drake Maye",
+  "backfill": true,
+  "book": 0.5721,
+  "flags": [],
+  "game_id": "2026_10_NE_DET",
+  "gameday": "2026-11-15",
+  "home": "DET",
+  "home_qb": "Jared Goff",
+  "injuries": [
+   2.49,
+   2.63
+  ],
+  "kickoff": "2026-11-15T14:30:00+00:00",
+  "margin": 0.5,
+  "model": 0.5148,
+  "model_base": 0.5027,
+  "near": [],
+  "qb_delta": [
+   0.015,
+   0.02
+  ],
+  "result": [
+   10.0,
+   35.0
+  ],
+  "score": [
+   26.9,
+   27.4
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 54.39,
+  "total_line": 50.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_PIT_CIN": {
+  "away": "PIT",
+  "away_qb": "Aaron Rodgers",
+  "backfill": true,
+  "book": 0.6575,
+  "flags": [],
+  "game_id": "2026_10_PIT_CIN",
+  "gameday": "2026-11-15",
+  "home": "CIN",
+  "home_qb": "Joe Burrow",
+  "injuries": [
+   0.06,
+   1.55
+  ],
+  "kickoff": "2026-11-16T01:20:00+00:00",
+  "margin": 3.91,
+  "model": 0.6142,
+  "model_base": 0.6113,
+  "near": [],
+  "qb_delta": [
+   -0.015,
+   0.043
+  ],
+  "result": [
+   18.0,
+   38.0
+  ],
+  "score": [
+   22.6,
+   26.5
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 49.1,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_SEA_LV": {
+  "away": "SEA",
+  "away_qb": "Sam Darnold",
+  "backfill": true,
+  "book": 0.282,
+  "flags": [],
+  "game_id": "2026_10_SEA_LV",
+  "gameday": "2026-11-15",
+  "home": "LV",
+  "home_qb": "Fernando Mendoza",
+  "injuries": [
+   2.69,
+   0.12
+  ],
+  "kickoff": "2026-11-15T21:05:00+00:00",
+  "margin": -7.46,
+  "model": 0.2894,
+  "model_base": 0.3639,
+  "near": [],
+  "qb_delta": [
+   -0.001,
+   -0.142
+  ],
+  "result": [
+   21.0,
+   13.0
+  ],
+  "score": [
+   26.6,
+   19.2
+  ],
+  "snapshot": null,
+  "spread": -6.5,
+  "total": 45.8,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_SF_DAL": {
+  "away": "SF",
+  "away_qb": "Brock Purdy",
+  "backfill": true,
+  "book": 0.3553,
+  "flags": [],
+  "game_id": "2026_10_SF_DAL",
+  "gameday": "2026-11-15",
+  "home": "DAL",
+  "home_qb": "Dak Prescott",
+  "injuries": [
+   1.3,
+   2.5
+  ],
+  "kickoff": "2026-11-15T21:25:00+00:00",
+  "margin": -6.07,
+  "model": 0.3259,
+  "model_base": 0.3834,
+  "near": [],
+  "qb_delta": [
+   0.031,
+   0.008
+  ],
+  "result": [
+   46.0,
+   40.0
+  ],
+  "score": [
+   30.9,
+   24.9
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 55.81,
+  "total_line": 55.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_10_WAS_NYG": {
+  "away": "WAS",
+  "away_qb": "Jayden Daniels",
+  "backfill": true,
+  "book": 0.5261,
+  "flags": [],
+  "game_id": "2026_10_WAS_NYG",
+  "gameday": "2026-11-12",
+  "home": "NYG",
+  "home_qb": "J.J. McCarthy",
+  "injuries": [
+   1.04,
+   0.01
+  ],
+  "kickoff": "2026-11-13T01:15:00+00:00",
+  "margin": 1.96,
+  "model": 0.5578,
+  "model_base": 0.5987,
+  "near": [],
+  "qb_delta": [
+   0.0,
+   -0.067
+  ],
+  "result": [
+   24.0,
+   21.0
+  ],
+  "score": [
+   20.7,
+   22.7
+  ],
+  "snapshot": null,
+  "spread": 1.5,
+  "total": 43.43,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 10
+ },
+ "2026_11_ARI_KC": {
+  "away": "ARI",
+  "away_qb": "Josh Johnson",
+  "backfill": true,
+  "book": 0.8989,
+  "flags": [],
+  "game_id": "2026_11_ARI_KC",
+  "gameday": "2026-11-22",
+  "home": "KC",
+  "home_qb": "Patrick Mahomes",
+  "injuries": [
+   1.26,
+   2.62
+  ],
+  "kickoff": "2026-11-22T18:00:00+00:00",
+  "margin": 14.86,
+  "model": 0.8655,
+  "model_base": 0.8398,
+  "near": [],
+  "qb_delta": [
+   -0.095,
+   0.013
+  ],
+  "result": [
+   7.0,
+   34.0
+  ],
+  "score": [
+   14.4,
+   29.3
+  ],
+  "snapshot": null,
+  "spread": 15.5,
+  "total": 43.69,
+  "total_line": 40.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_BAL_CAR": {
+  "away": "BAL",
+  "away_qb": "Jacoby Brissett",
+  "backfill": true,
+  "book": 0.5617,
+  "flags": [],
+  "game_id": "2026_11_BAL_CAR",
+  "gameday": "2026-11-22",
+  "home": "CAR",
+  "home_qb": "Bryce Young",
+  "injuries": [
+   2.31,
+   1.26
+  ],
+  "kickoff": "2026-11-22T18:00:00+00:00",
+  "margin": 4.08,
+  "model": 0.6192,
+  "model_base": 0.5765,
+  "near": [],
+  "qb_delta": [
+   -0.049,
+   -0.013
+  ],
+  "result": [
+   33.0,
+   35.0
+  ],
+  "score": [
+   21.4,
+   25.5
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 46.82,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_CIN_WAS": {
+  "away": "CIN",
+  "away_qb": "Joe Burrow",
+  "backfill": true,
+  "book": 0.2843,
+  "flags": [],
+  "game_id": "2026_11_CIN_WAS",
+  "gameday": "2026-11-23",
+  "home": "WAS",
+  "home_qb": "Jayden Daniels",
+  "injuries": [
+   2.33,
+   0.43
+  ],
+  "kickoff": "2026-11-24T01:15:00+00:00",
+  "margin": -4.67,
+  "model": 0.3644,
+  "model_base": 0.3645,
+  "near": [],
+  "qb_delta": [
+   0.045,
+   0.003
+  ],
+  "result": [
+   20.0,
+   22.0
+  ],
+  "score": [
+   27.9,
+   23.2
+  ],
+  "snapshot": null,
+  "spread": -6.0,
+  "total": 51.04,
+  "total_line": 54.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_IND_HOU": {
+  "away": "IND",
+  "away_qb": "Daniel Jones",
+  "backfill": true,
+  "book": 0.8481,
+  "flags": [],
+  "game_id": "2026_11_IND_HOU",
+  "gameday": "2026-11-19",
+  "home": "HOU",
+  "home_qb": "C.J. Stroud",
+  "injuries": [
+   3.54,
+   1.86
+  ],
+  "kickoff": "2026-11-20T01:15:00+00:00",
+  "margin": 9.21,
+  "model": 0.7532,
+  "model_base": 0.7493,
+  "near": [],
+  "qb_delta": [
+   -0.022,
+   0.007
+  ],
+  "result": [
+   3.0,
+   26.0
+  ],
+  "score": [
+   18.4,
+   27.6
+  ],
+  "snapshot": null,
+  "spread": 12.5,
+  "total": 46.0,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_JAX_NYG": {
+  "away": "JAX",
+  "away_qb": "Trevor Lawrence",
+  "backfill": true,
+  "book": 0.3051,
+  "flags": [],
+  "game_id": "2026_11_JAX_NYG",
+  "gameday": "2026-11-22",
+  "home": "NYG",
+  "home_qb": "J.J. McCarthy",
+  "injuries": [
+   1.14,
+   0.0
+  ],
+  "kickoff": "2026-11-22T21:25:00+00:00",
+  "margin": -9.55,
+  "model": 0.2391,
+  "model_base": 0.2656,
+  "near": [],
+  "qb_delta": [
+   0.007,
+   -0.052
+  ],
+  "result": [
+   18.0,
+   23.0
+  ],
+  "score": [
+   27.8,
+   18.2
+  ],
+  "snapshot": null,
+  "spread": -6.0,
+  "total": 46.04,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_LV_DEN": {
+  "away": "LV",
+  "away_qb": "Fernando Mendoza",
+  "backfill": true,
+  "book": 0.8326,
+  "flags": [],
+  "game_id": "2026_11_LV_DEN",
+  "gameday": "2026-11-22",
+  "home": "DEN",
+  "home_qb": "Bo Nix",
+  "injuries": [
+   0.58,
+   0.14
+  ],
+  "kickoff": "2026-11-22T21:25:00+00:00",
+  "margin": 13.03,
+  "model": 0.8334,
+  "model_base": 0.7434,
+  "near": [],
+  "qb_delta": [
+   -0.158,
+   -0.007
+  ],
+  "result": [
+   24.0,
+   38.0
+  ],
+  "score": [
+   16.2,
+   29.3
+  ],
+  "snapshot": null,
+  "spread": 11.5,
+  "total": 45.5,
+  "total_line": 41.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_MIA_BUF": {
+  "away": "MIA",
+  "away_qb": "Kyle McCord",
+  "backfill": true,
+  "book": 0.911,
+  "flags": [],
+  "game_id": "2026_11_MIA_BUF",
+  "gameday": "2026-11-22",
+  "home": "BUF",
+  "home_qb": "Josh Allen",
+  "injuries": [
+   1.08,
+   2.13
+  ],
+  "kickoff": "2026-11-22T18:00:00+00:00",
+  "margin": 17.24,
+  "model": 0.8998,
+  "model_base": 0.8685,
+  "near": [],
+  "qb_delta": [
+   -0.136,
+   0.015
+  ],
+  "result": [
+   9.0,
+   26.0
+  ],
+  "score": [
+   15.3,
+   32.5
+  ],
+  "snapshot": null,
+  "spread": 16.5,
+  "total": 47.78,
+  "total_line": 45.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_MIN_SF": {
+  "away": "MIN",
+  "away_qb": "Kirk Cousins",
+  "backfill": true,
+  "book": 0.644,
+  "flags": [],
+  "game_id": "2026_11_MIN_SF",
+  "gameday": "2026-11-22",
+  "home": "SF",
+  "home_qb": "Brock Purdy",
+  "injuries": [
+   1.05,
+   0.49
+  ],
+  "kickoff": "2026-11-23T01:20:00+00:00",
+  "margin": 4.71,
+  "model": 0.6368,
+  "model_base": 0.6335,
+  "near": [],
+  "qb_delta": [
+   0.076,
+   0.036
+  ],
+  "result": [
+   10.0,
+   35.0
+  ],
+  "score": [
+   19.3,
+   24.0
+  ],
+  "snapshot": null,
+  "spread": 4.5,
+  "total": 43.29,
+  "total_line": 44.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_NO_CHI": {
+  "away": "NO",
+  "away_qb": "Tyler Shough",
+  "backfill": true,
+  "book": 0.8365,
+  "flags": [],
+  "game_id": "2026_11_NO_CHI",
+  "gameday": "2026-11-22",
+  "home": "CHI",
+  "home_qb": "Caleb Williams",
+  "injuries": [
+   4.41,
+   0.58
+  ],
+  "kickoff": "2026-11-22T18:00:00+00:00",
+  "margin": 10.76,
+  "model": 0.7878,
+  "model_base": 0.75,
+  "near": [],
+  "qb_delta": [
+   -0.006,
+   0.021
+  ],
+  "result": [
+   13.0,
+   21.0
+  ],
+  "score": [
+   17.9,
+   28.7
+  ],
+  "snapshot": null,
+  "spread": 11.5,
+  "total": 46.61,
+  "total_line": 47.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_NYJ_LAC": {
+  "away": "NYJ",
+  "away_qb": "Geno Smith",
+  "backfill": true,
+  "book": 0.6188,
+  "flags": [],
+  "game_id": "2026_11_NYJ_LAC",
+  "gameday": "2026-11-22",
+  "home": "LAC",
+  "home_qb": "Justin Herbert",
+  "injuries": [
+   1.95,
+   1.65
+  ],
+  "kickoff": "2026-11-22T21:05:00+00:00",
+  "margin": 4.04,
+  "model": 0.6181,
+  "model_base": 0.6119,
+  "near": [],
+  "qb_delta": [
+   0.01,
+   -0.02
+  ],
+  "result": [
+   27.0,
+   24.0
+  ],
+  "score": [
+   20.1,
+   24.2
+  ],
+  "snapshot": null,
+  "spread": 3.0,
+  "total": 44.33,
+  "total_line": 43.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_PIT_PHI": {
+  "away": "PIT",
+  "away_qb": "Aaron Rodgers",
+  "backfill": true,
+  "book": 0.3639,
+  "flags": [],
+  "game_id": "2026_11_PIT_PHI",
+  "gameday": "2026-11-22",
+  "home": "PHI",
+  "home_qb": "Joe Milton III",
+  "injuries": [
+   0.47,
+   2.07
+  ],
+  "kickoff": "2026-11-22T18:00:00+00:00",
+  "margin": -8.24,
+  "model": 0.2705,
+  "model_base": 0.4026,
+  "near": [],
+  "qb_delta": [
+   -0.013,
+   -0.125
+  ],
+  "result": [
+   16.0,
+   19.0
+  ],
+  "score": [
+   23.3,
+   15.1
+  ],
+  "snapshot": null,
+  "spread": -3.5,
+  "total": 38.38,
+  "total_line": 37.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_TB_DET": {
+  "away": "TB",
+  "away_qb": "Baker Mayfield",
+  "backfill": true,
+  "book": 0.6616,
+  "flags": [],
+  "game_id": "2026_11_TB_DET",
+  "gameday": "2026-11-22",
+  "home": "DET",
+  "home_qb": "Jared Goff",
+  "injuries": [
+   0.97,
+   0.97
+  ],
+  "kickoff": "2026-11-22T18:00:00+00:00",
+  "margin": 7.05,
+  "model": 0.6995,
+  "model_base": 0.6799,
+  "near": [],
+  "qb_delta": [
+   0.002,
+   0.019
+  ],
+  "result": [
+   21.0,
+   31.0
+  ],
+  "score": [
+   20.0,
+   27.1
+  ],
+  "snapshot": null,
+  "spread": 3.5,
+  "total": 47.07,
+  "total_line": 48.5,
+  "venues": {},
+  "week": 11
+ },
+ "2026_11_TEN_DAL": {
+  "away": "TEN",
+  "away_qb": "Cam Ward",
+  "backfill": true,
+  "book": 0.7521,
+  "flags": [],
+  "game_id": "2026_11_TEN_DAL",
+  "gameday": "2026-11-22",
+  "home": "DAL",
+  "home_qb": "Dak Prescott",
+  "injuries": [
+   1.12,
+   3.34
+  ],
+  "kickoff": "2026-11-22T18:00:00+00:00",
+  "margin": 6.4,
+  "model": 0.6829,
+  "model_base": 0.7024,
+  "near": [],
+  "qb_delta": [
+   -0.039,
+   0.007
+  ],
+  "result": [
+   30.0,
+   51.0
+  ],
+  "score": [
+   23.7,
+   30.1
+  ],
+  "snapshot": null,
+  "spread": 7.5,
+  "total": 53.79,
+  "total_line": 55.5,
+  "venues": {},
+  "week": 11
+ },
  "2026_12_ATL_MIN": {
   "away": "ATL",
   "away_qb": "Michael Penix Jr.",
@@ -20,6 +6214,10 @@
   "qb_delta": [
    -0.025,
    0.069
+  ],
+  "result": [
+   14.0,
+   28.0
   ],
   "score": [
    15.5,
@@ -73,6 +6271,10 @@
    -0.04,
    0.008
   ],
+  "result": [
+   23.0,
+   26.0
+  ],
   "score": [
    19.6,
    27.3
@@ -106,7 +6308,7 @@
  "2026_12_CAR_TB": {
   "away": "CAR",
   "away_qb": "Bryce Young",
-  "book": 0.6047,
+  "book": 0.6112,
   "flags": [],
   "game_id": "2026_12_CAR_TB",
   "gameday": "2026-11-30",
@@ -129,30 +6331,68 @@
    19.6,
    24.8
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
+  "snapshot": "2026-11-30T01:34+00:00",
   "spread": 3.0,
   "total": 44.37,
   "total_line": 43.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.4,
-    "away_ask_size": 945294.12,
-    "away_bid": 0.39,
-    "home_ask": 0.61,
-    "home_ask_size": 481833.45,
-    "home_bid": 0.6,
+    "away_ask": 0.39,
+    "away_ask_size": 4785695.08,
+    "away_bid": 0.38,
+    "home_ask": 0.62,
+    "home_ask_size": 1060778.18,
+    "home_bid": 0.61,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.4,
-    "away_ask_size": 34148.81,
-    "away_bid": 0.39,
-    "home_ask": 0.61,
-    "home_ask_size": 2243.49,
-    "home_bid": 0.6,
+    "away_ask": 0.39,
+    "away_ask_size": 282251.54,
+    "away_bid": 0.38,
+    "home_ask": 0.62,
+    "home_ask_size": 26537.61,
+    "home_bid": 0.61,
     "url": "https://polymarket.com/event/nfl-car-tb-2026-12-01"
    }
   },
+  "week": 12
+ },
+ "2026_12_CHI_DET": {
+  "away": "CHI",
+  "away_qb": "Caleb Williams",
+  "backfill": true,
+  "book": 0.4834,
+  "flags": [],
+  "game_id": "2026_12_CHI_DET",
+  "gameday": "2026-11-26",
+  "home": "DET",
+  "home_qb": "Jared Goff",
+  "injuries": [
+   1.09,
+   0.97
+  ],
+  "kickoff": "2026-11-26T18:00:00+00:00",
+  "margin": 4.11,
+  "model": 0.6199,
+  "model_base": 0.6166,
+  "near": [],
+  "qb_delta": [
+   0.019,
+   0.019
+  ],
+  "result": [
+   39.0,
+   35.0
+  ],
+  "score": [
+   24.4,
+   28.5
+  ],
+  "snapshot": null,
+  "spread": -1.5,
+  "total": 52.92,
+  "total_line": 56.5,
+  "venues": {},
   "week": 12
  },
  "2026_12_DEN_PIT": {
@@ -209,6 +6449,44 @@
     "url": "https://polymarket.com/event/nfl-den-pit-2026-11-27"
    }
   },
+  "week": 12
+ },
+ "2026_12_GB_LA": {
+  "away": "GB",
+  "away_qb": "Jordan Love",
+  "backfill": true,
+  "book": 0.5553,
+  "flags": [],
+  "game_id": "2026_12_GB_LA",
+  "gameday": "2026-11-25",
+  "home": "LA",
+  "home_qb": "Matthew Stafford",
+  "injuries": [
+   0.74,
+   2.28
+  ],
+  "kickoff": "2026-11-26T01:00:00+00:00",
+  "margin": 6.24,
+  "model": 0.6783,
+  "model_base": 0.6923,
+  "near": [],
+  "qb_delta": [
+   0.013,
+   0.011
+  ],
+  "result": [
+   13.0,
+   26.0
+  ],
+  "score": [
+   20.2,
+   26.4
+  ],
+  "snapshot": null,
+  "spread": 2.5,
+  "total": 46.57,
+  "total_line": 43.5,
+  "venues": {},
   "week": 12
  },
  "2026_12_KC_BUF": {
@@ -341,6 +6619,10 @@
    -0.237,
    -0.119
   ],
+  "result": [
+   35.0,
+   10.0
+  ],
   "score": [
    22.8,
    23.2
@@ -392,6 +6674,10 @@
   "qb_delta": [
    -0.006,
    0.044
+  ],
+  "result": [
+   9.0,
+   19.0
   ],
   "score": [
    19.1,
@@ -445,6 +6731,10 @@
    -0.05,
    -0.104
   ],
+  "result": [
+   34.0,
+   30.0
+  ],
   "score": [
    24.3,
    18.3
@@ -497,6 +6787,10 @@
    0.016,
    -0.15
   ],
+  "result": [
+   23.0,
+   12.0
+  ],
   "score": [
    22.7,
    20.7
@@ -527,6 +6821,44 @@
   },
   "week": 12
  },
+ "2026_12_PHI_DAL": {
+  "away": "PHI",
+  "away_qb": "Joe Milton III",
+  "backfill": true,
+  "book": 0.7868,
+  "flags": [],
+  "game_id": "2026_12_PHI_DAL",
+  "gameday": "2026-11-26",
+  "home": "DAL",
+  "home_qb": "Dak Prescott",
+  "injuries": [
+   0.67,
+   2.34
+  ],
+  "kickoff": "2026-11-26T21:30:00+00:00",
+  "margin": 9.49,
+  "model": 0.7597,
+  "model_base": 0.709,
+  "near": [],
+  "qb_delta": [
+   -0.123,
+   0.01
+  ],
+  "result": [
+   39.0,
+   38.0
+  ],
+  "score": [
+   20.0,
+   29.5
+  ],
+  "snapshot": null,
+  "spread": 8.5,
+  "total": 49.44,
+  "total_line": 49.5,
+  "venues": {},
+  "week": 12
+ },
  "2026_12_SEA_SF": {
   "away": "SEA",
   "away_qb": "Sam Darnold",
@@ -548,6 +6880,10 @@
   "qb_delta": [
    -0.002,
    -0.115
+  ],
+  "result": [
+   17.0,
+   20.0
   ],
   "score": [
    21.4,
@@ -601,6 +6937,10 @@
    -0.036,
    0.004
   ],
+  "result": [
+   20.0,
+   37.0
+  ],
   "score": [
    16.0,
    32.0
@@ -653,6 +6993,10 @@
    0.004,
    -0.091
   ],
+  "result": [
+   27.0,
+   17.0
+  ],
   "score": [
    25.6,
    19.7
@@ -686,7 +7030,7 @@
  "2026_13_BUF_NE": {
   "away": "BUF",
   "away_qb": "Josh Allen",
-  "book": null,
+  "book": 0.1777,
   "flags": [],
   "game_id": "2026_13_BUF_NE",
   "gameday": "2026-12-06",
@@ -697,8 +7041,8 @@
    0.0
   ],
   "kickoff": "2026-12-06T21:25:00+00:00",
-  "margin": -10.34,
-  "model": 0.2216,
+  "margin": -10.33,
+  "model": 0.2217,
   "model_base": 0.3783,
   "near": [],
   "qb_delta": [
@@ -709,27 +7053,27 @@
    28.5,
    18.2
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -10.5,
   "total": 46.66,
-  "total_line": null,
+  "total_line": 44.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.88,
-    "away_ask_size": 67468.08,
-    "away_bid": 0.86,
-    "home_ask": 0.14,
-    "home_ask_size": 74.51,
-    "home_bid": 0.13,
+    "away_ask": 0.84,
+    "away_ask_size": 75207.49,
+    "away_bid": 0.83,
+    "home_ask": 0.17,
+    "home_ask_size": 4896.38,
+    "home_bid": 0.16,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.88,
-    "away_ask_size": 364.0,
-    "away_bid": 0.84,
-    "home_ask": 0.16,
-    "home_ask_size": 742.31,
-    "home_bid": 0.12,
+    "away_ask": 0.83,
+    "away_ask_size": 125.0,
+    "away_bid": 0.82,
+    "home_ask": 0.18,
+    "home_ask_size": 508.0,
+    "home_bid": 0.17,
     "url": "https://polymarket.com/event/nfl-buf-ne-2026-12-06"
    }
   },
@@ -738,7 +7082,7 @@
  "2026_13_CAR_MIN": {
   "away": "CAR",
   "away_qb": "Bryce Young",
-  "book": null,
+  "book": 0.6861,
   "flags": [],
   "game_id": "2026_13_CAR_MIN",
   "gameday": "2026-12-06",
@@ -749,39 +7093,39 @@
    0.0
   ],
   "kickoff": "2026-12-06T21:25:00+00:00",
-  "margin": 6.58,
-  "model": 0.6871,
-  "model_base": 0.6308,
+  "margin": 6.93,
+  "model": 0.6966,
+  "model_base": 0.6449,
   "near": [],
   "qb_delta": [
-   -0.012,
-   0.068
+   -0.011,
+   0.063
   ],
   "score": [
    17.7,
-   24.3
+   24.6
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 42.03,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": 5.5,
+  "total": 42.34,
+  "total_line": 43.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.32,
-    "away_ask_size": 6.35,
+    "away_ask_size": 58066.57,
     "away_bid": 0.3,
-    "home_ask": 0.71,
-    "home_ask_size": 424.96,
-    "home_bid": 0.67,
+    "home_ask": 0.7,
+    "home_ask_size": 553.68,
+    "home_bid": 0.69,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.34,
-    "away_ask_size": 20.0,
-    "away_bid": 0.27,
-    "home_ask": 0.73,
-    "home_ask_size": 238.0,
-    "home_bid": 0.66,
+    "away_ask": 0.32,
+    "away_ask_size": 193.0,
+    "away_bid": 0.3,
+    "home_ask": 0.7,
+    "home_ask_size": 47.18,
+    "home_bid": 0.68,
     "url": "https://polymarket.com/event/nfl-car-min-2026-12-06"
    }
   },
@@ -790,7 +7134,7 @@
  "2026_13_CIN_CLE": {
   "away": "CIN",
   "away_qb": "Joe Burrow",
-  "book": null,
+  "book": 0.3123,
   "flags": [],
   "game_id": "2026_13_CIN_CLE",
   "gameday": "2026-12-06",
@@ -801,39 +7145,39 @@
    0.0
   ],
   "kickoff": "2026-12-06T18:00:00+00:00",
-  "margin": -6.19,
-  "model": 0.3232,
-  "model_base": 0.3633,
+  "margin": -5.95,
+  "model": 0.3293,
+  "model_base": 0.3686,
   "near": [],
   "qb_delta": [
-   0.044,
+   0.043,
    -0.013
   ],
   "score": [
-   26.3,
-   20.1
+   25.7,
+   19.8
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 46.44,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -5.5,
+  "total": 45.5,
+  "total_line": 45.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.7,
-    "away_ask_size": 36.57,
+    "away_ask": 0.69,
+    "away_ask_size": 18.97,
     "away_bid": 0.68,
     "home_ask": 0.32,
-    "home_ask_size": 244.0,
-    "home_bid": 0.3,
+    "home_ask_size": 529.07,
+    "home_bid": 0.31,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.73,
-    "away_ask_size": 92.0,
+    "away_ask": 0.69,
+    "away_ask_size": 125.0,
     "away_bid": 0.66,
     "home_ask": 0.34,
-    "home_ask_size": 70.0,
-    "home_bid": 0.27,
+    "home_ask_size": 135.0,
+    "home_bid": 0.31,
     "url": "https://polymarket.com/event/nfl-cin-cle-2026-12-06"
    }
   },
@@ -842,7 +7186,7 @@
  "2026_13_DAL_SEA": {
   "away": "DAL",
   "away_qb": "Dak Prescott",
-  "book": null,
+  "book": 0.7155,
   "flags": [],
   "game_id": "2026_13_DAL_SEA",
   "gameday": "2026-12-07",
@@ -858,34 +7202,34 @@
   "model_base": 0.6368,
   "near": [],
   "qb_delta": [
-   0.011,
+   0.012,
    -0.002
   ],
   "score": [
    22.7,
    27.1
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 49.78,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": 6.5,
+  "total": 49.77,
+  "total_line": 51.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.31,
-    "away_ask_size": 2.21,
-    "away_bid": 0.29,
-    "home_ask": 0.71,
-    "home_ask_size": 19.0,
-    "home_bid": 0.69,
+    "away_ask": 0.27,
+    "away_ask_size": 28.87,
+    "away_bid": 0.26,
+    "home_ask": 0.74,
+    "home_ask_size": 3597.89,
+    "home_bid": 0.73,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.33,
-    "away_ask_size": 210.0,
-    "away_bid": 0.27,
-    "home_ask": 0.73,
-    "home_ask_size": 418.5,
-    "home_bid": 0.67,
+    "away_ask": 0.29,
+    "away_ask_size": 3560.0,
+    "away_bid": 0.26,
+    "home_ask": 0.74,
+    "home_ask_size": 5.0,
+    "home_bid": 0.71,
     "url": "https://polymarket.com/event/nfl-dal-sea-2026-12-08"
    }
   },
@@ -894,7 +7238,7 @@
  "2026_13_DET_ATL": {
   "away": "DET",
   "away_qb": "Jared Goff",
-  "book": null,
+  "book": 0.3359,
   "flags": [],
   "game_id": "2026_13_DET_ATL",
   "gameday": "2026-12-06",
@@ -905,39 +7249,39 @@
    0.0
   ],
   "kickoff": "2026-12-06T18:00:00+00:00",
-  "margin": -7.18,
-  "model": 0.2972,
-  "model_base": 0.3258,
+  "margin": -7.55,
+  "model": 0.2874,
+  "model_base": 0.3174,
   "near": [],
   "qb_delta": [
    0.018,
-   -0.024
+   -0.027
   ],
   "score": [
-   27.1,
-   19.9
+   27.3,
+   19.8
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 46.96,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -4.5,
+  "total": 47.15,
+  "total_line": 51.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.69,
-    "away_ask_size": 1723.26,
-    "away_bid": 0.68,
+    "away_ask": 0.68,
+    "away_ask_size": 1320.67,
+    "away_bid": 0.67,
     "home_ask": 0.33,
-    "home_ask_size": 133.57,
-    "home_bid": 0.31,
+    "home_ask_size": 81131.73,
+    "home_bid": 0.32,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.69,
-    "away_ask_size": 267.0,
-    "away_bid": 0.65,
-    "home_ask": 0.35,
-    "home_ask_size": 487.0,
-    "home_bid": 0.31,
+    "away_ask": 0.68,
+    "away_ask_size": 23.0,
+    "away_bid": 0.67,
+    "home_ask": 0.33,
+    "home_ask_size": 452.35,
+    "home_bid": 0.32,
     "url": "https://polymarket.com/event/nfl-det-atl-2026-12-06"
    }
   },
@@ -946,7 +7290,7 @@
  "2026_13_GB_NO": {
   "away": "GB",
   "away_qb": "Jordan Love",
-  "book": null,
+  "book": 0.2994,
   "flags": [],
   "game_id": "2026_13_GB_NO",
   "gameday": "2026-12-06",
@@ -957,39 +7301,39 @@
    0.0
   ],
   "kickoff": "2026-12-06T18:00:00+00:00",
-  "margin": -2.07,
-  "model": 0.4391,
-  "model_base": 0.453,
+  "margin": -2.44,
+  "model": 0.428,
+  "model_base": 0.4413,
   "near": [],
   "qb_delta": [
    0.012,
-   -0.006
+   -0.005
   ],
   "score": [
-   24.2,
-   22.1
+   23.9,
+   21.4
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 46.25,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -6.5,
+  "total": 45.3,
+  "total_line": 45.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.69,
-    "away_ask_size": 329.89,
-    "away_bid": 0.67,
-    "home_ask": 0.32,
-    "home_ask_size": 99.0,
-    "home_bid": 0.31,
+    "away_ask": 0.73,
+    "away_ask_size": 61075.31,
+    "away_bid": 0.72,
+    "home_ask": 0.29,
+    "home_ask_size": 81845.95,
+    "home_bid": 0.27,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.71,
-    "away_ask_size": 976.0,
-    "away_bid": 0.65,
-    "home_ask": 0.35,
-    "home_ask_size": 65.0,
-    "home_bid": 0.29,
+    "away_ask": 0.73,
+    "away_ask_size": 872.15,
+    "away_bid": 0.71,
+    "home_ask": 0.29,
+    "home_ask_size": 464.84,
+    "home_bid": 0.27,
     "url": "https://polymarket.com/event/nfl-gb-no-2026-12-06"
    }
   },
@@ -998,7 +7342,7 @@
  "2026_13_HOU_PIT": {
   "away": "HOU",
   "away_qb": "C.J. Stroud",
-  "book": null,
+  "book": 0.404,
   "flags": [],
   "game_id": "2026_13_HOU_PIT",
   "gameday": "2026-12-06",
@@ -1009,39 +7353,39 @@
    0.0
   ],
   "kickoff": "2026-12-07T01:20:00+00:00",
-  "margin": -1.7,
-  "model": 0.4499,
-  "model_base": 0.5198,
+  "margin": -1.25,
+  "model": 0.4631,
+  "model_base": 0.533,
   "near": [],
   "qb_delta": [
    0.009,
    -0.081
   ],
   "score": [
-   22.2,
-   20.5
+   22.0,
+   20.7
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 42.72,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -3.0,
+  "total": 42.69,
+  "total_line": 41.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.64,
-    "away_ask_size": 22.76,
-    "away_bid": 0.63,
-    "home_ask": 0.38,
-    "home_ask_size": 2.17,
-    "home_bid": 0.37,
+    "away_ask": 0.59,
+    "away_ask_size": 537.39,
+    "away_bid": 0.58,
+    "home_ask": 0.43,
+    "home_ask_size": 70782.26,
+    "home_bid": 0.42,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.66,
-    "away_ask_size": 300.0,
-    "away_bid": 0.61,
-    "home_ask": 0.39,
-    "home_ask_size": 141.0,
-    "home_bid": 0.34,
+    "away_ask": 0.61,
+    "away_ask_size": 1666.0,
+    "away_bid": 0.59,
+    "home_ask": 0.41,
+    "home_ask_size": 3399.05,
+    "home_bid": 0.39,
     "url": "https://polymarket.com/event/nfl-hou-pit-2026-12-07"
    }
   },
@@ -1050,7 +7394,7 @@
  "2026_13_JAX_CHI": {
   "away": "JAX",
   "away_qb": "Trevor Lawrence",
-  "book": null,
+  "book": 0.6318,
   "flags": [],
   "game_id": "2026_13_JAX_CHI",
   "gameday": "2026-12-06",
@@ -1061,39 +7405,39 @@
    0.0
   ],
   "kickoff": "2026-12-06T18:00:00+00:00",
-  "margin": -1.41,
-  "model": 0.4584,
-  "model_base": 0.4458,
+  "margin": -1.38,
+  "model": 0.4591,
+  "model_base": 0.4472,
   "near": [],
   "qb_delta": [
    0.005,
    0.021
   ],
   "score": [
-   24.6,
-   23.2
+   24.7,
+   23.3
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 47.78,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": 3.5,
+  "total": 47.97,
+  "total_line": 49.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.39,
-    "away_ask_size": 224.18,
-    "away_bid": 0.38,
-    "home_ask": 0.62,
-    "home_ask_size": 1375.33,
-    "home_bid": 0.61,
+    "away_ask": 0.37,
+    "away_ask_size": 78482.17,
+    "away_bid": 0.35,
+    "home_ask": 0.65,
+    "home_ask_size": 8224.05,
+    "home_bid": 0.64,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.38,
-    "away_ask_size": 20.0,
-    "away_bid": 0.37,
-    "home_ask": 0.63,
-    "home_ask_size": 20.0,
-    "home_bid": 0.62,
+    "away_ask": 0.36,
+    "away_ask_size": 196.63,
+    "away_bid": 0.35,
+    "home_ask": 0.65,
+    "home_ask_size": 50.0,
+    "home_bid": 0.64,
     "url": "https://polymarket.com/event/nfl-jax-chi-2026-12-06"
    }
   },
@@ -1102,7 +7446,7 @@
  "2026_13_KC_LA": {
   "away": "KC",
   "away_qb": "Patrick Mahomes",
-  "book": 0.478,
+  "book": 0.4802,
   "flags": [],
   "game_id": "2026_13_KC_LA",
   "gameday": "2026-12-03",
@@ -1125,27 +7469,27 @@
    22.0,
    24.1
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
+  "snapshot": "2026-11-30T01:34+00:00",
   "spread": -1.5,
-  "total": 46.04,
+  "total": 46.03,
   "total_line": 43.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.55,
-    "away_ask_size": 216222.88,
+    "away_ask": 0.54,
+    "away_ask_size": 2054.92,
     "away_bid": 0.53,
     "home_ask": 0.47,
-    "home_ask_size": 161610.44,
+    "home_ask_size": 223232.45,
     "home_bid": 0.46,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.55,
-    "away_ask_size": 466.0,
-    "away_bid": 0.54,
-    "home_ask": 0.46,
-    "home_ask_size": 13.0,
-    "home_bid": 0.45,
+    "away_ask": 0.54,
+    "away_ask_size": 50.94,
+    "away_bid": 0.53,
+    "home_ask": 0.47,
+    "home_ask_size": 14608.49,
+    "home_bid": 0.46,
     "url": "https://polymarket.com/event/nfl-kc-la-2026-12-04"
    }
   },
@@ -1154,7 +7498,7 @@
  "2026_13_LAC_TB": {
   "away": "LAC",
   "away_qb": "DJ Uiagalelei (Justin Herbert out)",
-  "book": null,
+  "book": 0.7331,
   "flags": [],
   "game_id": "2026_13_LAC_TB",
   "gameday": "2026-12-06",
@@ -1166,38 +7510,38 @@
   ],
   "kickoff": "2026-12-06T18:00:00+00:00",
   "margin": 10.16,
-  "model": 0.7742,
+  "model": 0.7741,
   "model_base": 0.7035,
   "near": [],
   "qb_delta": [
-   -0.113,
+   -0.112,
    0.005
   ],
   "score": [
    14.4,
    24.5
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 38.91,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": 6.5,
+  "total": 38.9,
+  "total_line": 40.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.29,
-    "away_ask_size": 8.62,
-    "away_bid": 0.28,
-    "home_ask": 0.7,
-    "home_ask_size": 693.0,
-    "home_bid": 0.69,
+    "away_ask": 0.27,
+    "away_ask_size": 58876.8,
+    "away_bid": 0.25,
+    "home_ask": 0.75,
+    "home_ask_size": 83.9,
+    "home_bid": 0.74,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.31,
-    "away_ask_size": 410.05,
+    "away_ask": 0.26,
+    "away_ask_size": 125.0,
     "away_bid": 0.25,
     "home_ask": 0.75,
-    "home_ask_size": 10.0,
-    "home_bid": 0.69,
+    "home_ask_size": 5.0,
+    "home_bid": 0.74,
     "url": "https://polymarket.com/event/nfl-lac-tb-2026-12-06"
    }
   },
@@ -1206,7 +7550,7 @@
  "2026_13_MIA_DEN": {
   "away": "MIA",
   "away_qb": "Kyle McCord",
-  "book": null,
+  "book": 0.8829,
   "flags": [],
   "game_id": "2026_13_MIA_DEN",
   "gameday": "2026-12-06",
@@ -1217,39 +7561,39 @@
    0.0
   ],
   "kickoff": "2026-12-06T21:05:00+00:00",
-  "margin": 12.16,
-  "model": 0.8166,
-  "model_base": 0.7431,
+  "margin": 13.11,
+  "model": 0.8351,
+  "model_base": 0.7699,
   "near": [],
   "qb_delta": [
-   -0.147,
+   -0.141,
    -0.009
   ],
   "score": [
-   13.7,
-   25.9
+   13.0,
+   26.1
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 39.63,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": 14.5,
+  "total": 39.02,
+  "total_line": 38.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.13,
-    "away_ask_size": 72.9,
-    "away_bid": 0.1,
-    "home_ask": 0.9,
-    "home_ask_size": 336.92,
-    "home_bid": 0.87,
+    "away_ask": 0.11,
+    "away_ask_size": 80666.22,
+    "away_bid": 0.09,
+    "home_ask": 0.91,
+    "home_ask_size": 68116.4,
+    "home_bid": 0.9,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.14,
-    "away_ask_size": 460.0,
-    "away_bid": 0.09,
-    "home_ask": 0.91,
-    "home_ask_size": 457.0,
-    "home_bid": 0.86,
+    "away_ask": 0.11,
+    "away_ask_size": 399.0,
+    "away_bid": 0.1,
+    "home_ask": 0.9,
+    "home_ask_size": 5.0,
+    "home_bid": 0.89,
     "url": "https://polymarket.com/event/nfl-mia-den-2026-12-06"
    }
   },
@@ -1258,7 +7602,7 @@
  "2026_13_PHI_ARI": {
   "away": "PHI",
   "away_qb": "Joe Milton III",
-  "book": null,
+  "book": 0.3669,
   "flags": [],
   "game_id": "2026_13_PHI_ARI",
   "gameday": "2026-12-06",
@@ -1269,38 +7613,38 @@
    0.0
   ],
   "kickoff": "2026-12-06T21:05:00+00:00",
-  "margin": 0.6,
-  "model": 0.5177,
+  "margin": 0.64,
+  "model": 0.5189,
   "model_base": 0.46,
   "near": [],
   "qb_delta": [
    -0.081,
-   -0.008
+   -0.006
   ],
   "score": [
    20.3,
    20.9
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -3.5,
   "total": 41.16,
-  "total_line": null,
+  "total_line": 38.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.63,
-    "away_ask_size": 113.14,
-    "away_bid": 0.6,
-    "home_ask": 0.4,
-    "home_ask_size": 53.0,
-    "home_bid": 0.37,
+    "away_ask": 0.64,
+    "away_ask_size": 81464.14,
+    "away_bid": 0.63,
+    "home_ask": 0.38,
+    "home_ask_size": 81493.79,
+    "home_bid": 0.36,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.64,
-    "away_ask_size": 5.0,
-    "away_bid": 0.59,
-    "home_ask": 0.41,
-    "home_ask_size": 20.0,
+    "away_ask_size": 456.0,
+    "away_bid": 0.62,
+    "home_ask": 0.38,
+    "home_ask_size": 452.0,
     "home_bid": 0.36,
     "url": "https://polymarket.com/event/nfl-phi-ari-2026-12-06"
    }
@@ -1310,7 +7654,7 @@
  "2026_13_SF_NYG": {
   "away": "SF",
   "away_qb": "Mac Jones (Brock Purdy out)",
-  "book": null,
+  "book": 0.2994,
   "flags": [],
   "game_id": "2026_13_SF_NYG",
   "gameday": "2026-12-06",
@@ -1321,38 +7665,38 @@
    0.0
   ],
   "kickoff": "2026-12-06T18:00:00+00:00",
-  "margin": -4.83,
-  "model": 0.3601,
-  "model_base": 0.3149,
+  "margin": -4.23,
+  "model": 0.3768,
+  "model_base": 0.3222,
   "near": [],
   "qb_delta": [
    -0.113,
-   -0.049
+   -0.037
   ],
   "score": [
-   26.6,
-   21.8
+   26.7,
+   22.5
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 48.41,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -6.0,
+  "total": 49.26,
+  "total_line": 45.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.68,
-    "away_ask_size": 71.84,
-    "away_bid": 0.66,
-    "home_ask": 0.32,
-    "home_ask_size": 14.74,
-    "home_bid": 0.31,
+    "away_ask": 0.71,
+    "away_ask_size": 1569.96,
+    "away_bid": 0.7,
+    "home_ask": 0.3,
+    "home_ask_size": 6556.13,
+    "home_bid": 0.29,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.71,
-    "away_ask_size": 367.0,
-    "away_bid": 0.65,
-    "home_ask": 0.35,
-    "home_ask_size": 59.0,
+    "away_ask_size": 137.0,
+    "away_bid": 0.7,
+    "home_ask": 0.3,
+    "home_ask_size": 5.0,
     "home_bid": 0.29,
     "url": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06"
    }
@@ -1362,7 +7706,7 @@
  "2026_13_WAS_TEN": {
   "away": "WAS",
   "away_qb": "Jayden Daniels",
-  "book": null,
+  "book": 0.2876,
   "flags": [],
   "game_id": "2026_13_WAS_TEN",
   "gameday": "2026-12-06",
@@ -1373,39 +7717,39 @@
    0.0
   ],
   "kickoff": "2026-12-06T18:00:00+00:00",
-  "margin": -3.67,
-  "model": 0.3928,
-  "model_base": 0.4224,
+  "margin": -3.38,
+  "model": 0.401,
+  "model_base": 0.4287,
   "near": [],
   "qb_delta": [
    0.004,
-   -0.035
+   -0.032
   ],
   "score": [
    24.8,
-   21.2
+   21.5
   ],
-  "snapshot": "2026-11-29T19:02+00:00",
-  "spread": null,
-  "total": 46.0,
-  "total_line": null,
+  "snapshot": "2026-11-30T01:34+00:00",
+  "spread": -6.0,
+  "total": 46.29,
+  "total_line": 48.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.69,
-    "away_ask_size": 858.08,
-    "away_bid": 0.67,
-    "home_ask": 0.32,
-    "home_ask_size": 21.51,
-    "home_bid": 0.3,
+    "away_ask": 0.72,
+    "away_ask_size": 80381.29,
+    "away_bid": 0.71,
+    "home_ask": 0.3,
+    "home_ask_size": 83658.18,
+    "home_bid": 0.28,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.71,
-    "away_ask_size": 68.0,
-    "away_bid": 0.65,
-    "home_ask": 0.35,
-    "home_ask_size": 71.51,
-    "home_bid": 0.29,
+    "away_ask": 0.72,
+    "away_ask_size": 440.16,
+    "away_bid": 0.7,
+    "home_ask": 0.3,
+    "home_ask_size": 460.0,
+    "home_bid": 0.28,
     "url": "https://polymarket.com/event/nfl-was-ten-2026-12-06"
    }
   },
