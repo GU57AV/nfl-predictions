@@ -1,6 +1,6 @@
 # 2026 week 12
 
-_Updated 2026-11-30 01:34 UTC._
+_Updated 2026-11-30 23:57 UTC._
 
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
@@ -18,8 +18,8 @@ _Updated 2026-11-30 01:34 UTC._
 | Sun 29 Nov 4:05 PM ET | NE @ **LAC** | 51% | 38% | 38% | 38% | NE 23 – LAC 23 | LAC by 0.4 / NE by 3.0 | 46.0 / 36.5 | Tommy DeVito (Drake Maye out) / DJ Uiagalelei | **NE 35 – LAC 10** |
 | Sun 29 Nov 4:25 PM ET | SEA @ **SF** | 60% | 48% | 48% | 46% | SEA 21 – SF 25 | SF by 3.3 / SEA by 1.5 | 46.1 / 40.5 | Sam Darnold / Mac Jones | **SEA 17 – SF 20** |
 | Sun 29 Nov 4:25 PM ET | WAS @ **ARI** | 33% | 27% | 28% | 26% | WAS 26 – ARI 20 | WAS by 5.8 / WAS by 6.5 | 45.3 / 42.5 | Jayden Daniels / Josh Johnson | **WAS 27 – ARI 17** |
-| Sun 29 Nov 8:20 PM ET | LV @ **CLE** | 72% | 69% | 70% | 70% | LV 18 – CLE 26 | CLE by 7.8 / CLE by 6.0 | 44.5 / 37.5 | Fernando Mendoza / Deshaun Watson | in progress |
-| Mon 30 Nov 8:15 PM ET | CAR @ **TB** | 65% | 61% | 62% | 62% | CAR 20 – TB 25 | TB by 5.2 / TB by 3.0 | 44.4 / 43.5 | Bryce Young / Baker Mayfield |  |
+| Sun 29 Nov 8:20 PM ET | LV @ **CLE** | 72% | 69% | 70% | 70% | LV 18 – CLE 26 | CLE by 7.8 / CLE by 6.0 | 44.5 / 37.5 | Fernando Mendoza / Deshaun Watson | **LV 16 – CLE 13** |
+| Mon 30 Nov 8:15 PM ET | CAR @ **TB** | 65% | 63% | 64% | 64% | CAR 20 – TB 25 | TB by 5.2 / TB by 3.5 | 44.4 / 43.5 | Bryce Young / Baker Mayfield |  |
 
 **Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
 
