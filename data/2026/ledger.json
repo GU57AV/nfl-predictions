@@ -7038,7 +7038,7 @@
  "2026_13_BUF_NE": {
   "away": "BUF",
   "away_qb": "Josh Allen",
-  "book": 0.193,
+  "book": 0.1911,
   "flags": [],
   "game_id": "2026_13_BUF_NE",
   "gameday": "2026-12-06",
@@ -7061,27 +7061,27 @@
    27.4,
    19.4
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
-  "spread": -9.5,
+  "snapshot": "2026-12-04T19:38+00:00",
+  "spread": -8.5,
   "total": 46.82,
-  "total_line": 42.5,
+  "total_line": 44.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.82,
-    "away_ask_size": 693661.56,
-    "away_bid": 0.81,
-    "home_ask": 0.19,
-    "home_ask_size": 355925.33,
-    "home_bid": 0.18,
+    "away_ask": 0.81,
+    "away_ask_size": 3348758.77,
+    "away_bid": 0.8,
+    "home_ask": 0.2,
+    "home_ask_size": 598316.56,
+    "home_bid": 0.19,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.82,
-    "away_ask_size": 9645.97,
-    "away_bid": 0.81,
-    "home_ask": 0.19,
-    "home_ask_size": 19812.46,
-    "home_bid": 0.18,
+    "away_ask": 0.81,
+    "away_ask_size": 603333.17,
+    "away_bid": 0.8,
+    "home_ask": 0.2,
+    "home_ask_size": 18249.01,
+    "home_bid": 0.19,
     "url": "https://polymarket.com/event/nfl-buf-ne-2026-12-06"
    }
   },
@@ -7090,7 +7090,7 @@
  "2026_13_CAR_MIN": {
   "away": "CAR",
   "away_qb": "Bryce Young",
-  "book": 0.7338,
+  "book": 0.7292,
   "flags": [],
   "game_id": "2026_13_CAR_MIN",
   "gameday": "2026-12-06",
@@ -7113,26 +7113,26 @@
    19.0,
    24.2
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 7.0,
   "total": 43.17,
   "total_line": 44.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.27,
-    "away_ask_size": 710445.57,
+    "away_ask_size": 1075188.62,
     "away_bid": 0.26,
     "home_ask": 0.74,
-    "home_ask_size": 6497.84,
+    "home_ask_size": 427588.38,
     "home_bid": 0.73,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.27,
-    "away_ask_size": 20153.5,
+    "away_ask_size": 61224.32,
     "away_bid": 0.26,
     "home_ask": 0.74,
-    "home_ask_size": 1158.78,
+    "home_ask_size": 2030.75,
     "home_bid": 0.73,
     "url": "https://polymarket.com/event/nfl-car-min-2026-12-06"
    }
@@ -7142,7 +7142,7 @@
  "2026_13_CIN_CLE": {
   "away": "CIN",
   "away_qb": "Joe Burrow",
-  "book": 0.2606,
+  "book": 0.2471,
   "flags": [],
   "game_id": "2026_13_CIN_CLE",
   "gameday": "2026-12-06",
@@ -7165,27 +7165,27 @@
    26.4,
    18.3
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -7.0,
   "total": 44.72,
-  "total_line": 42.5,
+  "total_line": 41.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.76,
-    "away_ask_size": 886255.51,
+    "away_ask_size": 142194.86,
     "away_bid": 0.75,
-    "home_ask": 0.26,
-    "home_ask_size": 344379.38,
-    "home_bid": 0.25,
+    "home_ask": 0.25,
+    "home_ask_size": 1372936.5,
+    "home_bid": 0.24,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.75,
-    "away_ask_size": 1003.18,
-    "away_bid": 0.74,
-    "home_ask": 0.26,
-    "home_ask_size": 17641.21,
-    "home_bid": 0.25,
+    "away_ask": 0.76,
+    "away_ask_size": 275.24,
+    "away_bid": 0.75,
+    "home_ask": 0.25,
+    "home_ask_size": 76668.87,
+    "home_bid": 0.24,
     "url": "https://polymarket.com/event/nfl-cin-cle-2026-12-06"
    }
   },
@@ -7194,7 +7194,7 @@
  "2026_13_DAL_SEA": {
   "away": "DAL",
   "away_qb": "Dak Prescott",
-  "book": 0.714,
+  "book": 0.7165,
   "flags": [],
   "game_id": "2026_13_DAL_SEA",
   "gameday": "2026-12-07",
@@ -7217,26 +7217,26 @@
    22.4,
    26.8
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 6.5,
   "total": 49.12,
   "total_line": 51.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.28,
-    "away_ask_size": 184.71,
+    "away_ask": 0.29,
+    "away_ask_size": 1448106.77,
     "away_bid": 0.27,
-    "home_ask": 0.73,
-    "home_ask_size": 382576.54,
-    "home_bid": 0.72,
+    "home_ask": 0.72,
+    "home_ask_size": 174674.81,
+    "home_bid": 0.71,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.28,
-    "away_ask_size": 1020.79,
+    "away_ask_size": 6198.41,
     "away_bid": 0.27,
     "home_ask": 0.73,
-    "home_ask_size": 18419.73,
+    "home_ask_size": 23034.02,
     "home_bid": 0.72,
     "url": "https://polymarket.com/event/nfl-dal-sea-2026-12-08"
    }
@@ -7246,7 +7246,7 @@
  "2026_13_DET_ATL": {
   "away": "DET",
   "away_qb": "Jared Goff",
-  "book": 0.321,
+  "book": 0.2709,
   "flags": [],
   "game_id": "2026_13_DET_ATL",
   "gameday": "2026-12-06",
@@ -7269,27 +7269,27 @@
    27.3,
    19.8
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
-  "spread": -4.5,
+  "snapshot": "2026-12-04T19:38+00:00",
+  "spread": -6.5,
   "total": 47.09,
-  "total_line": 54.5,
+  "total_line": 53.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.7,
-    "away_ask_size": 460430.83,
-    "away_bid": 0.69,
-    "home_ask": 0.31,
-    "home_ask_size": 5728.94,
-    "home_bid": 0.3,
+    "away_ask": 0.75,
+    "away_ask_size": 656018.03,
+    "away_bid": 0.74,
+    "home_ask": 0.26,
+    "home_ask_size": 1114820.31,
+    "home_bid": 0.25,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.69,
-    "away_ask_size": 5099.99,
-    "away_bid": 0.68,
-    "home_ask": 0.32,
-    "home_ask_size": 32453.1,
-    "home_bid": 0.31,
+    "away_ask": 0.74,
+    "away_ask_size": 3850.0,
+    "away_bid": 0.73,
+    "home_ask": 0.27,
+    "home_ask_size": 23305.32,
+    "home_bid": 0.26,
     "url": "https://polymarket.com/event/nfl-det-atl-2026-12-06"
    }
   },
@@ -7298,7 +7298,7 @@
  "2026_13_GB_NO": {
   "away": "GB",
   "away_qb": "Jordan Love",
-  "book": 0.2931,
+  "book": 0.2985,
   "flags": [],
   "game_id": "2026_13_GB_NO",
   "gameday": "2026-12-06",
@@ -7321,26 +7321,26 @@
    25.0,
    19.8
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -5.5,
   "total": 44.79,
   "total_line": 43.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.73,
-    "away_ask_size": 189072.38,
+    "away_ask_size": 1058013.08,
     "away_bid": 0.72,
     "home_ask": 0.28,
-    "home_ask_size": 341989.18,
+    "home_ask_size": 656983.13,
     "home_bid": 0.27,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.73,
-    "away_ask_size": 114193.4,
+    "away_ask_size": 124306.8,
     "away_bid": 0.72,
     "home_ask": 0.28,
-    "home_ask_size": 409.0,
+    "home_ask_size": 6032.67,
     "home_bid": 0.27,
     "url": "https://polymarket.com/event/nfl-gb-no-2026-12-06"
    }
@@ -7350,7 +7350,7 @@
  "2026_13_HOU_PIT": {
   "away": "HOU",
   "away_qb": "C.J. Stroud",
-  "book": 0.4501,
+  "book": 0.4474,
   "flags": [],
   "game_id": "2026_13_HOU_PIT",
   "gameday": "2026-12-06",
@@ -7373,26 +7373,26 @@
    21.9,
    20.7
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -2.5,
   "total": 42.63,
-  "total_line": 38.5,
+  "total_line": 37.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.56,
-    "away_ask_size": 391379.52,
-    "away_bid": 0.55,
-    "home_ask": 0.45,
-    "home_ask_size": 348346.98,
-    "home_bid": 0.44,
+    "away_ask": 0.55,
+    "away_ask_size": 1878351.14,
+    "away_bid": 0.54,
+    "home_ask": 0.46,
+    "home_ask_size": 103021.39,
+    "home_bid": 0.45,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.55,
-    "away_ask_size": 289.03,
+    "away_ask_size": 105152.57,
     "away_bid": 0.54,
     "home_ask": 0.46,
-    "home_ask_size": 20546.16,
+    "home_ask_size": 29186.18,
     "home_bid": 0.45,
     "url": "https://polymarket.com/event/nfl-hou-pit-2026-12-07"
    }
@@ -7402,7 +7402,7 @@
  "2026_13_JAX_CHI": {
   "away": "JAX",
   "away_qb": "Trevor Lawrence",
-  "book": 0.5863,
+  "book": 0.5996,
   "flags": [],
   "game_id": "2026_13_JAX_CHI",
   "gameday": "2026-12-06",
@@ -7425,27 +7425,27 @@
    24.6,
    23.3
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 3.0,
   "total": 47.91,
-  "total_line": 45.5,
+  "total_line": 44.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.41,
-    "away_ask_size": 697854.3,
-    "away_bid": 0.4,
+    "away_ask": 0.4,
+    "away_ask_size": 1049201.34,
+    "away_bid": 0.39,
     "home_ask": 0.61,
-    "home_ask_size": 218280.27,
+    "home_ask_size": 1024372.35,
     "home_bid": 0.6,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.41,
-    "away_ask_size": 54040.83,
-    "away_bid": 0.4,
-    "home_ask": 0.6,
-    "home_ask_size": 759.89,
-    "home_bid": 0.59,
+    "away_ask": 0.4,
+    "away_ask_size": 51969.54,
+    "away_bid": 0.39,
+    "home_ask": 0.61,
+    "home_ask_size": 6904.75,
+    "home_bid": 0.6,
     "url": "https://polymarket.com/event/nfl-jax-chi-2026-12-06"
    }
   },
@@ -7472,6 +7472,10 @@
   "qb_delta": [
    0.016,
    0.01
+  ],
+  "result": [
+   17.0,
+   10.0
   ],
   "score": [
    20.9,
@@ -7506,7 +7510,7 @@
  "2026_13_LAC_TB": {
   "away": "LAC",
   "away_qb": "DJ Uiagalelei",
-  "book": 0.726,
+  "book": 0.7229,
   "flags": [],
   "game_id": "2026_13_LAC_TB",
   "gameday": "2026-12-06",
@@ -7529,27 +7533,27 @@
    14.0,
    24.8
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
-  "spread": 6.5,
+  "snapshot": "2026-12-04T19:38+00:00",
+  "spread": 6.0,
   "total": 38.81,
-  "total_line": 40.5,
+  "total_line": 41.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.27,
-    "away_ask_size": 370011.38,
-    "away_bid": 0.26,
-    "home_ask": 0.74,
-    "home_ask_size": 194784.06,
-    "home_bid": 0.73,
+    "away_ask": 0.28,
+    "away_ask_size": 702331.57,
+    "away_bid": 0.27,
+    "home_ask": 0.73,
+    "home_ask_size": 429175.81,
+    "home_bid": 0.72,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.27,
-    "away_ask_size": 360.79,
-    "away_bid": 0.26,
-    "home_ask": 0.74,
-    "home_ask_size": 23177.58,
-    "home_bid": 0.73,
+    "away_ask": 0.28,
+    "away_ask_size": 11281.92,
+    "away_bid": 0.27,
+    "home_ask": 0.73,
+    "home_ask_size": 18151.89,
+    "home_bid": 0.72,
     "url": "https://polymarket.com/event/nfl-lac-tb-2026-12-06"
    }
   },
@@ -7558,7 +7562,7 @@
  "2026_13_MIA_DEN": {
   "away": "MIA",
   "away_qb": "Kyle McCord",
-  "book": 0.8933,
+  "book": 0.901,
   "flags": [],
   "game_id": "2026_13_MIA_DEN",
   "gameday": "2026-12-06",
@@ -7581,26 +7585,26 @@
    12.9,
    26.0
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 16.5,
   "total": 38.96,
   "total_line": 36.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.09,
-    "away_ask_size": 443393.57,
+    "away_ask_size": 1577193.75,
     "away_bid": 0.08,
     "home_ask": 0.92,
-    "home_ask_size": 220352.95,
+    "home_ask_size": 858433.4,
     "home_bid": 0.91,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.09,
-    "away_ask_size": 20477.52,
+    "away_ask_size": 19751.36,
     "away_bid": 0.08,
     "home_ask": 0.92,
-    "home_ask_size": 2473.41,
+    "home_ask_size": 5987.56,
     "home_bid": 0.91,
     "url": "https://polymarket.com/event/nfl-mia-den-2026-12-06"
    }
@@ -7610,50 +7614,50 @@
  "2026_13_PHI_ARI": {
   "away": "PHI",
   "away_qb": "Joe Milton III",
-  "book": 0.3384,
+  "book": 0.347,
   "flags": [],
   "game_id": "2026_13_PHI_ARI",
   "gameday": "2026-12-06",
   "home": "ARI",
-  "home_qb": "Jacoby Brissett (Carson Beck out)",
+  "home_qb": "Kedon Slovis",
   "injuries": [
    0.0,
    0.0
   ],
   "kickoff": "2026-12-06T21:05:00+00:00",
-  "margin": 0.31,
-  "model": 0.5091,
+  "margin": -2.27,
+  "model": 0.4329,
   "model_base": 0.4463,
   "near": [],
   "qb_delta": [
    -0.081,
-   -0.001
+   -0.098
   ],
   "score": [
-   20.1,
-   20.4
+   21.2,
+   19.0
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -4.5,
-  "total": 40.59,
-  "total_line": 38.5,
+  "total": 40.18,
+  "total_line": 37.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.68,
-    "away_ask_size": 159754.89,
+    "away_ask": 0.67,
+    "away_ask_size": 470799.34,
     "away_bid": 0.66,
     "home_ask": 0.34,
-    "home_ask_size": 908052.9,
+    "home_ask_size": 1081809.89,
     "home_bid": 0.33,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.68,
-    "away_ask_size": 18262.36,
-    "away_bid": 0.67,
-    "home_ask": 0.33,
-    "home_ask_size": 100.0,
-    "home_bid": 0.32,
+    "away_ask": 0.67,
+    "away_ask_size": 148223.76,
+    "away_bid": 0.66,
+    "home_ask": 0.34,
+    "home_ask_size": 11566.49,
+    "home_bid": 0.33,
     "url": "https://polymarket.com/event/nfl-phi-ari-2026-12-06"
    }
   },
@@ -7662,7 +7666,7 @@
  "2026_13_SF_NYG": {
   "away": "SF",
   "away_qb": "Mac Jones (Brock Purdy out)",
-  "book": 0.2818,
+  "book": 0.2655,
   "flags": [],
   "game_id": "2026_13_SF_NYG",
   "gameday": "2026-12-06",
@@ -7685,27 +7689,27 @@
    26.3,
    22.3
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
-  "spread": -6.5,
+  "snapshot": "2026-12-04T19:38+00:00",
+  "spread": -7.0,
   "total": 48.62,
   "total_line": 46.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.73,
-    "away_ask_size": 202631.75,
-    "away_bid": 0.72,
+    "away_ask": 0.74,
+    "away_ask_size": 530174.21,
+    "away_bid": 0.73,
     "home_ask": 0.28,
-    "home_ask_size": 39.8,
+    "home_ask_size": 1542568.06,
     "home_bid": 0.27,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.72,
-    "away_ask_size": 1793.62,
-    "away_bid": 0.71,
-    "home_ask": 0.29,
-    "home_ask_size": 18960.28,
-    "home_bid": 0.28,
+    "away_ask": 0.74,
+    "away_ask_size": 5958.55,
+    "away_bid": 0.73,
+    "home_ask": 0.27,
+    "home_ask_size": 12794.55,
+    "home_bid": 0.26,
     "url": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06"
    }
   },
@@ -7714,7 +7718,7 @@
  "2026_13_WAS_TEN": {
   "away": "WAS",
   "away_qb": "Jayden Daniels",
-  "book": 0.3496,
+  "book": 0.3572,
   "flags": [],
   "game_id": "2026_13_WAS_TEN",
   "gameday": "2026-12-06",
@@ -7737,27 +7741,27 @@
    24.7,
    21.1
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -3.5,
   "total": 45.79,
-  "total_line": 44.5,
+  "total_line": 43.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.67,
-    "away_ask_size": 156448.79,
-    "away_bid": 0.66,
-    "home_ask": 0.34,
-    "home_ask_size": 50.0,
-    "home_bid": 0.33,
+    "away_ask": 0.66,
+    "away_ask_size": 501133.45,
+    "away_bid": 0.65,
+    "home_ask": 0.35,
+    "home_ask_size": 748139.55,
+    "home_bid": 0.34,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.67,
-    "away_ask_size": 21198.52,
-    "away_bid": 0.66,
-    "home_ask": 0.34,
-    "home_ask_size": 1094.42,
-    "home_bid": 0.33,
+    "away_ask": 0.66,
+    "away_ask_size": 31976.64,
+    "away_bid": 0.65,
+    "home_ask": 0.35,
+    "home_ask_size": 64537.06,
+    "home_bid": 0.34,
     "url": "https://polymarket.com/event/nfl-was-ten-2026-12-06"
    }
   },
@@ -7766,7 +7770,7 @@
  "2026_14_ATL_CLE": {
   "away": "ATL",
   "away_qb": "Michael Penix Jr.",
-  "book": 0.5154,
+  "book": 0.5132,
   "flags": [],
   "game_id": "2026_14_ATL_CLE",
   "gameday": "2026-12-13",
@@ -7787,29 +7791,29 @@
   ],
   "score": [
    18.8,
-   20.0
+   19.9
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 1.5,
-  "total": 38.77,
+  "total": 38.71,
   "total_line": 40.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.49,
-    "away_ask_size": 82.0,
-    "away_bid": 0.46,
+    "away_ask_size": 10.0,
+    "away_bid": 0.47,
     "home_ask": 0.54,
-    "home_ask_size": 242.0,
+    "home_ask_size": 1.0,
     "home_bid": 0.51,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.5,
+    "away_ask": 0.49,
     "away_ask_size": 5.0,
-    "away_bid": 0.44,
-    "home_ask": 0.56,
-    "home_ask_size": 5.0,
-    "home_bid": 0.5,
+    "away_bid": 0.45,
+    "home_ask": 0.55,
+    "home_ask_size": 11.0,
+    "home_bid": 0.51,
     "url": "https://polymarket.com/event/nfl-atl-cle-2026-12-13"
    }
   },
@@ -7818,7 +7822,7 @@
  "2026_14_BUF_GB": {
   "away": "BUF",
   "away_qb": "Josh Allen",
-  "book": 0.421,
+  "book": 0.4217,
   "flags": [],
   "game_id": "2026_14_BUF_GB",
   "gameday": "2026-12-13",
@@ -7841,27 +7845,27 @@
    25.0,
    21.0
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -3.0,
-  "total": 46.0,
+  "total": 45.94,
   "total_line": 46.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.59,
-    "away_ask_size": 20.0,
+    "away_ask": 0.6,
+    "away_ask_size": 2.0,
     "away_bid": 0.58,
-    "home_ask": 0.42,
-    "home_ask_size": 34.0,
+    "home_ask": 0.41,
+    "home_ask_size": 16.0,
     "home_bid": 0.4,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.62,
+    "away_ask": 0.64,
     "away_ask_size": 20.0,
-    "away_bid": 0.58,
-    "home_ask": 0.42,
-    "home_ask_size": 5.0,
-    "home_bid": 0.38,
+    "away_bid": 0.6,
+    "home_ask": 0.4,
+    "home_ask_size": 92.46,
+    "home_bid": 0.36,
     "url": "https://polymarket.com/event/nfl-buf-gb-2026-12-14"
    }
   },
@@ -7884,37 +7888,35 @@
   "margin": -12.73,
   "model": 0.1727,
   "model_base": 0.2574,
-  "near": [
-   "CHI@MIA: MIA on kalshi at 0.08 is +2.4c before tax, +0.6c after"
-  ],
+  "near": [],
   "qb_delta": [
    0.021,
    -0.141
   ],
   "score": [
    27.7,
-   15.0
+   14.9
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -15.5,
-  "total": 42.66,
+  "total": 42.61,
   "total_line": 44.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.92,
-    "away_ask_size": 54.87,
+    "away_ask": 0.93,
+    "away_ask_size": 44014.54,
     "away_bid": 0.91,
-    "home_ask": 0.08,
-    "home_ask_size": 35.58,
-    "home_bid": 0.07,
+    "home_ask": 0.1,
+    "home_ask_size": 3969.0,
+    "home_bid": 0.08,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.92,
-    "away_ask_size": 32.82,
-    "away_bid": 0.9,
-    "home_ask": 0.1,
-    "home_ask_size": 40.0,
+    "away_ask_size": 20.0,
+    "away_bid": 0.88,
+    "home_ask": 0.12,
+    "home_ask_size": 5.0,
     "home_bid": 0.08,
     "url": "https://polymarket.com/event/nfl-chi-mia-2026-12-13"
    }
@@ -7947,27 +7949,27 @@
    23.0,
    20.2
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -3.5,
-  "total": 43.25,
+  "total": 43.19,
   "total_line": 42.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.63,
-    "away_ask_size": 234.32,
-    "away_bid": 0.6,
-    "home_ask": 0.4,
-    "home_ask_size": 209.29,
-    "home_bid": 0.38,
+    "away_ask_size": 19.0,
+    "away_bid": 0.59,
+    "home_ask": 0.39,
+    "home_ask_size": 16.17,
+    "home_bid": 0.37,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.66,
-    "away_ask_size": 202.0,
-    "away_bid": 0.6,
-    "home_ask": 0.4,
+    "away_ask": 0.64,
+    "away_ask_size": 370.0,
+    "away_bid": 0.61,
+    "home_ask": 0.39,
     "home_ask_size": 5.0,
-    "home_bid": 0.34,
+    "home_bid": 0.36,
     "url": "https://polymarket.com/event/nfl-den-nyj-2026-12-13"
    }
   },
@@ -7976,7 +7978,7 @@
  "2026_14_HOU_WAS": {
   "away": "HOU",
   "away_qb": "C.J. Stroud",
-  "book": 0.444,
+  "book": 0.4447,
   "flags": [],
   "game_id": "2026_14_HOU_WAS",
   "gameday": "2026-12-13",
@@ -7996,30 +7998,30 @@
    0.003
   ],
   "score": [
-   23.3,
+   23.2,
    21.4
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": -2.5,
-  "total": 44.7,
+  "total": 44.64,
   "total_line": 46.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.56,
-    "away_ask_size": 299.34,
-    "away_bid": 0.54,
-    "home_ask": 0.45,
-    "home_ask_size": 1.0,
-    "home_bid": 0.44,
+    "away_ask_size": 3764.0,
+    "away_bid": 0.55,
+    "home_ask": 0.49,
+    "home_ask_size": 997.0,
+    "home_bid": 0.45,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.57,
-    "away_ask_size": 121.0,
+    "away_ask": 0.56,
+    "away_ask_size": 5.0,
     "away_bid": 0.52,
     "home_ask": 0.48,
     "home_ask_size": 5.0,
-    "home_bid": 0.43,
+    "home_bid": 0.44,
     "url": "https://polymarket.com/event/nfl-hou-was-2026-12-13"
    }
   },
@@ -8051,23 +8053,23 @@
    17.8,
    21.9
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 3.5,
-  "total": 39.73,
+  "total": 39.67,
   "total_line": 42.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.38,
-    "away_ask_size": 1924.48,
+    "away_ask": 0.37,
+    "away_ask_size": 10.0,
     "away_bid": 0.36,
-    "home_ask": 0.65,
-    "home_ask_size": 83.0,
-    "home_bid": 0.61,
+    "home_ask": 0.66,
+    "home_ask_size": 10.0,
+    "home_bid": 0.62,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.39,
-    "away_ask_size": 240.0,
+    "away_ask_size": 40.0,
     "away_bid": 0.32,
     "home_ask": 0.68,
     "home_ask_size": 40.0,
@@ -8080,7 +8082,7 @@
  "2026_14_KC_CIN": {
   "away": "KC",
   "away_qb": "Patrick Mahomes",
-  "book": 0.5316,
+  "book": 0.4978,
   "flags": [],
   "game_id": "2026_14_KC_CIN",
   "gameday": "2026-12-13",
@@ -8091,39 +8093,39 @@
    0.0
   ],
   "kickoff": "2026-12-13T18:00:00+00:00",
-  "margin": 0.78,
-  "model": 0.5231,
-  "model_base": 0.5018,
+  "margin": 0.31,
+  "model": 0.5092,
+  "model_base": 0.488,
   "near": [],
   "qb_delta": [
    0.016,
    0.043
   ],
   "score": [
-   23.6,
-   24.4
+   23.7,
+   24.0
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
-  "spread": 1.5,
-  "total": 48.08,
-  "total_line": 49.5,
+  "snapshot": "2026-12-04T19:38+00:00",
+  "spread": -1.5,
+  "total": 47.68,
+  "total_line": 48.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.49,
-    "away_ask_size": 165.85,
-    "away_bid": 0.47,
-    "home_ask": 0.53,
-    "home_ask_size": 9.9,
-    "home_bid": 0.52,
+    "away_ask": 0.5,
+    "away_ask_size": 198.0,
+    "away_bid": 0.48,
+    "home_ask": 0.52,
+    "home_ask_size": 42.95,
+    "home_bid": 0.5,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.52,
-    "away_ask_size": 287.3,
-    "away_bid": 0.47,
-    "home_ask": 0.53,
+    "away_ask": 0.53,
+    "away_ask_size": 260.0,
+    "away_bid": 0.48,
+    "home_ask": 0.52,
     "home_ask_size": 40.0,
-    "home_bid": 0.48,
+    "home_bid": 0.47,
     "url": "https://polymarket.com/event/nfl-kc-cin-2026-12-13"
    }
   },
@@ -8132,7 +8134,7 @@
  "2026_14_LAC_LV": {
   "away": "LAC",
   "away_qb": "DJ Uiagalelei",
-  "book": 0.6012,
+  "book": 0.5965,
   "flags": [],
   "game_id": "2026_14_LAC_LV",
   "gameday": "2026-12-13",
@@ -8155,27 +8157,27 @@
    20.2,
    24.9
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 3.0,
-  "total": 45.07,
+  "total": 45.01,
   "total_line": 42.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.39,
-    "away_ask_size": 351.0,
+    "away_ask": 0.38,
+    "away_ask_size": 19.0,
     "away_bid": 0.37,
-    "home_ask": 0.64,
-    "home_ask_size": 155.88,
+    "home_ask": 0.65,
+    "home_ask_size": 447.58,
     "home_bid": 0.63,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.39,
-    "away_ask_size": 5.0,
+    "away_ask": 0.4,
+    "away_ask_size": 20.0,
     "away_bid": 0.34,
     "home_ask": 0.66,
-    "home_ask_size": 100.0,
-    "home_bid": 0.61,
+    "home_ask_size": 390.0,
+    "home_bid": 0.6,
     "url": "https://polymarket.com/event/nfl-lac-lv-2026-12-13"
    }
   },
@@ -8184,7 +8186,7 @@
  "2026_14_LA_SF": {
   "away": "LA",
   "away_qb": "Matthew Stafford",
-  "book": 0.6174,
+  "book": 0.6515,
   "flags": [],
   "game_id": "2026_14_LA_SF",
   "gameday": "2026-12-13",
@@ -8195,39 +8197,39 @@
    0.0
   ],
   "kickoff": "2026-12-13T21:25:00+00:00",
-  "margin": 0.79,
-  "model": 0.5234,
-  "model_base": 0.6114,
+  "margin": 1.68,
+  "model": 0.5495,
+  "model_base": 0.6348,
   "near": [],
   "qb_delta": [
-   0.01,
+   0.009,
    -0.104
   ],
   "score": [
-   24.0,
-   24.8
+   23.2,
+   24.9
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 3.5,
-  "total": 48.84,
+  "total": 48.11,
   "total_line": 46.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.37,
-    "away_ask_size": 210.13,
-    "away_bid": 0.35,
-    "home_ask": 0.64,
-    "home_ask_size": 15.82,
-    "home_bid": 0.63,
+    "away_ask": 0.35,
+    "away_ask_size": 16.0,
+    "away_bid": 0.34,
+    "home_ask": 0.67,
+    "home_ask_size": 424.56,
+    "home_bid": 0.65,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.39,
-    "away_ask_size": 140.0,
-    "away_bid": 0.33,
-    "home_ask": 0.67,
-    "home_ask_size": 243.0,
-    "home_bid": 0.61,
+    "away_ask": 0.37,
+    "away_ask_size": 5.0,
+    "away_bid": 0.31,
+    "home_ask": 0.69,
+    "home_ask_size": 5.0,
+    "home_bid": 0.63,
     "url": "https://polymarket.com/event/nfl-la-sf-2026-12-13"
    }
   },
@@ -8236,7 +8238,7 @@
  "2026_14_MIN_NE": {
   "away": "MIN",
   "away_qb": "Kirk Cousins",
-  "book": 0.2827,
+  "book": 0.2896,
   "flags": [],
   "game_id": "2026_14_MIN_NE",
   "gameday": "2026-12-10",
@@ -8257,28 +8259,28 @@
   ],
   "score": [
    21.6,
-   17.9
+   17.8
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
-  "spread": -6.5,
-  "total": 39.46,
+  "snapshot": "2026-12-04T19:38+00:00",
+  "spread": -6.0,
+  "total": 39.4,
   "total_line": 39.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.73,
-    "away_ask_size": 173.47,
+    "away_ask_size": 1052.26,
     "away_bid": 0.72,
     "home_ask": 0.29,
-    "home_ask_size": 153.15,
+    "home_ask_size": 60037.73,
     "home_bid": 0.28,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
     "away_ask": 0.73,
-    "away_ask_size": 40.0,
-    "away_bid": 0.7,
-    "home_ask": 0.3,
-    "home_ask_size": 173.0,
+    "away_ask_size": 47.18,
+    "away_bid": 0.71,
+    "home_ask": 0.29,
+    "home_ask_size": 72.77,
     "home_bid": 0.27,
     "url": "https://polymarket.com/event/nfl-min-ne-2026-12-11"
    }
@@ -8288,7 +8290,7 @@
  "2026_14_NO_CAR": {
   "away": "NO",
   "away_qb": "Spencer Rattler",
-  "book": 0.7173,
+  "book": 0.7197,
   "flags": [],
   "game_id": "2026_14_NO_CAR",
   "gameday": "2026-12-13",
@@ -8309,29 +8311,29 @@
   ],
   "score": [
    18.3,
-   26.5
+   26.4
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 6.5,
-  "total": 44.81,
+  "total": 44.75,
   "total_line": 44.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.29,
-    "away_ask_size": 282.0,
+    "away_ask_size": 1.0,
     "away_bid": 0.27,
     "home_ask": 0.73,
-    "home_ask_size": 2.0,
-    "home_bid": 0.71,
+    "home_ask_size": 12.0,
+    "home_bid": 0.69,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.3,
-    "away_ask_size": 234.0,
-    "away_bid": 0.25,
-    "home_ask": 0.75,
-    "home_ask_size": 40.0,
-    "home_bid": 0.7,
+    "away_ask": 0.31,
+    "away_ask_size": 35.0,
+    "away_bid": 0.23,
+    "home_ask": 0.77,
+    "home_ask_size": 74.0,
+    "home_bid": 0.69,
     "url": "https://polymarket.com/event/nfl-no-car-2026-12-13"
    }
   },
@@ -8340,7 +8342,7 @@
  "2026_14_NYG_SEA": {
   "away": "NYG",
   "away_qb": "J.J. McCarthy",
-  "book": 0.7353,
+  "book": 0.7331,
   "flags": [],
   "game_id": "2026_14_NYG_SEA",
   "gameday": "2026-12-13",
@@ -8363,27 +8365,27 @@
    16.8,
    23.7
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 7.0,
-  "total": 40.54,
+  "total": 40.48,
   "total_line": 41.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.26,
-    "away_ask_size": 96.75,
+    "away_ask": 0.28,
+    "away_ask_size": 1.0,
     "away_bid": 0.25,
-    "home_ask": 0.76,
-    "home_ask_size": 3891.0,
-    "home_bid": 0.74,
+    "home_ask": 0.75,
+    "home_ask_size": 27.78,
+    "home_bid": 0.72,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.27,
-    "away_ask_size": 22.0,
-    "away_bid": 0.23,
-    "home_ask": 0.77,
+    "away_ask": 0.28,
+    "away_ask_size": 20.0,
+    "away_bid": 0.24,
+    "home_ask": 0.76,
     "home_ask_size": 5.0,
-    "home_bid": 0.73,
+    "home_bid": 0.72,
     "url": "https://polymarket.com/event/nfl-nyg-sea-2026-12-13"
    }
   },
@@ -8392,7 +8394,7 @@
  "2026_14_PIT_JAX": {
   "away": "PIT",
   "away_qb": "Mason Rudolph",
-  "book": 0.7337,
+  "book": 0.733,
   "flags": [],
   "game_id": "2026_14_PIT_JAX",
   "gameday": "2026-12-14",
@@ -8412,30 +8414,30 @@
    0.006
   ],
   "score": [
-   16.5,
+   16.4,
    27.3
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 7.0,
-  "total": 43.76,
+  "total": 43.7,
   "total_line": 42.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.29,
-    "away_ask_size": 167.15,
-    "away_bid": 0.26,
-    "home_ask": 0.74,
-    "home_ask_size": 256.0,
+    "away_ask": 0.28,
+    "away_ask_size": 164.27,
+    "away_bid": 0.27,
+    "home_ask": 0.73,
+    "home_ask_size": 10.0,
     "home_bid": 0.71,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.3,
+    "away_ask": 0.32,
     "away_ask_size": 5.0,
-    "away_bid": 0.25,
-    "home_ask": 0.75,
+    "away_bid": 0.24,
+    "home_ask": 0.76,
     "home_ask_size": 5.0,
-    "home_bid": 0.7,
+    "home_bid": 0.68,
     "url": "https://polymarket.com/event/nfl-pit-jax-2026-12-15"
    }
   },
@@ -8467,27 +8469,27 @@
    21.0,
    21.7
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 1.5,
-  "total": 42.76,
+  "total": 42.7,
   "total_line": 43.5,
   "venues": {
    "kalshi": {
     "away_ask": 0.46,
-    "away_ask_size": 133.91,
-    "away_bid": 0.44,
-    "home_ask": 0.57,
-    "home_ask_size": 1287.0,
-    "home_bid": 0.54,
+    "away_ask_size": 1702.0,
+    "away_bid": 0.43,
+    "home_ask": 0.56,
+    "home_ask_size": 11.0,
+    "home_bid": 0.55,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.49,
-    "away_ask_size": 202.0,
-    "away_bid": 0.41,
-    "home_ask": 0.59,
-    "home_ask_size": 40.0,
-    "home_bid": 0.51,
+    "away_ask": 0.45,
+    "away_ask_size": 5.0,
+    "away_bid": 0.4,
+    "home_ask": 0.6,
+    "home_ask_size": 82.0,
+    "home_bid": 0.55,
     "url": "https://polymarket.com/event/nfl-tb-bal-2026-12-13"
    }
   },
@@ -8496,7 +8498,7 @@
  "2026_14_TEN_DET": {
   "away": "TEN",
   "away_qb": "Cam Ward",
-  "book": 0.8567,
+  "book": 0.8566,
   "flags": [],
   "game_id": "2026_14_TEN_DET",
   "gameday": "2026-12-13",
@@ -8517,29 +8519,29 @@
   ],
   "score": [
    19.2,
-   33.4
+   33.3
   ],
-  "snapshot": "2026-12-03T13:10+00:00",
+  "snapshot": "2026-12-04T19:38+00:00",
   "spread": 12.5,
-  "total": 52.6,
+  "total": 52.54,
   "total_line": 55.5,
   "venues": {
    "kalshi": {
-    "away_ask": 0.14,
-    "away_ask_size": 16.93,
-    "away_bid": 0.13,
+    "away_ask": 0.15,
+    "away_ask_size": 37.0,
+    "away_bid": 0.14,
     "home_ask": 0.86,
-    "home_ask_size": 9954.52,
+    "home_ask_size": 4410.05,
     "home_bid": 0.85,
     "url": "https://kalshi.com/markets/kxnflgame"
    },
    "polymarket": {
-    "away_ask": 0.18,
-    "away_ask_size": 1001.9,
+    "away_ask": 0.17,
+    "away_ask_size": 370.0,
     "away_bid": 0.13,
     "home_ask": 0.87,
-    "home_ask_size": 316.83,
-    "home_bid": 0.82,
+    "home_ask_size": 366.83,
+    "home_bid": 0.83,
     "url": "https://polymarket.com/event/nfl-ten-det-2026-12-13"
    }
   },
