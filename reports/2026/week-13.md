@@ -1,23 +1,23 @@
 # 2026 week 13
 
-_Updated 2026-12-05 19:09 UTC._
+_Updated 2026-12-06 19:06 UTC._
 
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
 | Thu 03 Dec 8:15 PM ET | KC @ **LA** | 59% | 48% | 48% | 46% | KC 21 – LA 24 | LA by 3.2 / KC by 1.5 | 45.0 / 42.5 | Patrick Mahomes / Matthew Stafford | **KC 17 – LA 10** |
-| Sun 06 Dec 1:00 PM ET | CIN @ **CLE** | 26% | 26% | 24% | 24% | CIN 27 – CLE 18 | CIN by 8.9 / CIN by 7.0 | 45.1 / 40.5 | Joe Burrow / Shedeur Sanders |  |
-| Sun 06 Dec 1:00 PM ET | DET @ **ATL** | 26% | 27% | 26% | 26% | DET 28 – ATL 20 | DET by 8.7 / DET by 6.5 | 47.9 / 53.5 | Jared Goff / Michael Penix Jr. |  |
-| Sun 06 Dec 1:00 PM ET | GB @ **NO** | 38% | 30% | 28% | 28% | GB 25 – NO 20 | GB by 4.2 / GB by 5.5 | 45.2 / 43.5 | Jordan Love / Spencer Rattler |  |
-| Sun 06 Dec 1:00 PM ET | JAX @ **CHI** | 54% | 59% | 60% | 60% | JAX 24 – CHI 25 | CHI by 1.4 / CHI by 3.0 | 48.5 / 43.5 | Trevor Lawrence / Caleb Williams |  |
-| Sun 06 Dec 1:00 PM ET | LAC @ **TB** | 76% | 72% | 72% | 72% | LAC 15 – TB 25 | TB by 9.6 / TB by 6.0 | 39.8 / 41.5 | Justin Herbert / Baker Mayfield |  |
-| Sun 06 Dec 1:00 PM ET | SF @ **NYG** | 27% | 28% | 28% | 28% | SF 29 – NYG 21 | SF by 8.4 / SF by 6.5 | 49.6 / 46.5 | Brock Purdy / J.J. McCarthy |  |
-| Sun 06 Dec 1:00 PM ET | WAS @ **TEN** | 41% | 36% | 34% | 34% | WAS 24 – TEN 21 | WAS by 2.9 / WAS by 3.5 | 45.7 / 42.5 | Jayden Daniels / Cam Ward |  |
-| Sun 06 Dec 4:05 PM ET | MIA @ **DEN** | 84% | 90% | 92% | 92% | MIA 12 – DEN 26 | DEN by 13.5 / DEN by 16.5 | 38.6 / 36.5 | Kyle McCord / Bo Nix |  |
-| Sun 06 Dec 4:05 PM ET | PHI @ **ARI** | 47% | 37% | 36% | 36% | PHI 21 – ARI 20 | PHI by 1.1 / PHI by 3.5 | 41.0 / 37.5 | Joe Milton III / Kedon Slovis |  |
-| Sun 06 Dec 4:25 PM ET | BUF @ **NE** | 25% | 20% | 20% | 20% | BUF 29 – NE 20 | BUF by 9.2 / BUF by 8.5 | 48.2 / 44.5 | Josh Allen / Tommy DeVito |  |
-| Sun 06 Dec 4:25 PM ET | CAR @ **MIN** | 61% | 74% | 74% | 74% | CAR 20 – MIN 24 | MIN by 3.6 / MIN by 7.0 | 43.5 / 44.5 | Bryce Young / Kirk Cousins |  |
-| Sun 06 Dec 8:20 PM ET | HOU @ **PIT** | 52% | 45% | 46% | 46% | HOU 21 – PIT 22 | PIT by 0.6 / HOU by 1.5 | 43.4 / 36.5 | C.J. Stroud / Mason Rudolph |  |
-| Mon 07 Dec 8:15 PM ET | DAL @ **SEA** | 63% | 74% | 72% | 72% | DAL 22 – SEA 27 | SEA by 4.4 / SEA by 7.0 | 49.1 / 51.5 | Dak Prescott / Sam Darnold |  |
+| Sun 06 Dec 1:00 PM ET | CIN @ **CLE** | 26% | 26% | 24% | 24% | CIN 27 – CLE 18 | CIN by 8.9 / CIN by 7.0 | 45.1 / 40.5 | Joe Burrow / Shedeur Sanders | in progress |
+| Sun 06 Dec 1:00 PM ET | DET @ **ATL** | 26% | 27% | 26% | 26% | DET 28 – ATL 20 | DET by 8.7 / DET by 6.5 | 47.9 / 53.5 | Jared Goff / Michael Penix Jr. | in progress |
+| Sun 06 Dec 1:00 PM ET | GB @ **NO** | 38% | 30% | 28% | 28% | GB 25 – NO 20 | GB by 4.2 / GB by 5.5 | 45.2 / 43.5 | Jordan Love / Spencer Rattler | in progress |
+| Sun 06 Dec 1:00 PM ET | JAX @ **CHI** | 54% | 59% | 60% | 60% | JAX 24 – CHI 25 | CHI by 1.4 / CHI by 3.0 | 48.5 / 43.5 | Trevor Lawrence / Caleb Williams | in progress |
+| Sun 06 Dec 1:00 PM ET | LAC @ **TB** | 76% | 72% | 72% | 72% | LAC 15 – TB 25 | TB by 9.6 / TB by 6.0 | 39.8 / 41.5 | Justin Herbert / Baker Mayfield | in progress |
+| Sun 06 Dec 1:00 PM ET | SF @ **NYG** | 27% | 28% | 28% | 28% | SF 29 – NYG 21 | SF by 8.4 / SF by 6.5 | 49.6 / 46.5 | Brock Purdy / J.J. McCarthy | in progress |
+| Sun 06 Dec 1:00 PM ET | WAS @ **TEN** | 41% | 36% | 34% | 34% | WAS 24 – TEN 21 | WAS by 2.9 / WAS by 3.5 | 45.7 / 42.5 | Jayden Daniels / Cam Ward | in progress |
+| Sun 06 Dec 4:05 PM ET | MIA @ **DEN** | 84% | 92% | 92% | 92% | MIA 12 – DEN 26 | DEN by 13.5 / DEN by 16.5 | 38.6 / 36.5 | Kyle McCord / Bo Nix |  |
+| Sun 06 Dec 4:05 PM ET | PHI @ **ARI** | 47% | 35% | 34% | 34% | PHI 21 – ARI 20 | PHI by 1.1 / PHI by 3.5 | 41.0 / 38.5 | Joe Milton III / Kedon Slovis |  |
+| Sun 06 Dec 4:25 PM ET | BUF @ **NE** | 25% | 21% | 20% | 22% | BUF 29 – NE 20 | BUF by 9.2 / BUF by 8.5 | 48.2 / 44.5 | Josh Allen / Tommy DeVito |  |
+| Sun 06 Dec 4:25 PM ET | CAR @ **MIN** | 61% | 72% | 72% | 72% | CAR 20 – MIN 24 | MIN by 3.6 / MIN by 6.5 | 43.5 / 44.5 | Bryce Young / Kirk Cousins |  |
+| Sun 06 Dec 8:20 PM ET | HOU @ **PIT** | 52% | 46% | 46% | 46% | HOU 21 – PIT 22 | PIT by 0.6 / HOU by 2.5 | 43.4 / 36.5 | C.J. Stroud / Mason Rudolph |  |
+| Mon 07 Dec 8:15 PM ET | DAL @ **SEA** | 65% | 74% | 74% | 74% | DAL 22 – SEA 27 | SEA by 5.2 / SEA by 7.0 | 48.6 / 51.5 | Dak Prescott / Sam Darnold |  |
 
 **Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
 
