@@ -1,6 +1,6 @@
 # 2026 week 5
 
-_Reconstructed after the fact (saved live only from week 13): the model as of the week before, the starting QBs who played, and the sportsbook's closing line._
+_Reconstructed after the fact (saved live only from week 14): the model as of the week before, the starting QBs who played, and the sportsbook's closing line._
 
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|

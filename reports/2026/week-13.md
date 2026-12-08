@@ -1,7 +1,5 @@
 # 2026 week 13
 
-_Updated 2026-12-08 00:23 UTC._
-
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
 | Thu 03 Dec 8:15 PM ET | KC @ **LA** | 59% | 48% | 48% | 46% | KC 21 – LA 24 | LA by 3.2 / KC by 1.5 | 45.0 / 42.5 | Patrick Mahomes / Matthew Stafford | **KC 17 – LA 10** |
@@ -17,8 +15,4 @@ _Updated 2026-12-08 00:23 UTC._
 | Sun 06 Dec 4:25 PM ET | BUF @ **NE** | 25% | 21% | 20% | 22% | BUF 29 – NE 20 | BUF by 9.2 / BUF by 8.5 | 48.2 / 44.5 | Josh Allen / Tommy DeVito | **BUF 24 – NE 26** |
 | Sun 06 Dec 4:25 PM ET | CAR @ **MIN** | 61% | 72% | 72% | 72% | CAR 20 – MIN 24 | MIN by 3.6 / MIN by 6.5 | 43.5 / 44.5 | Bryce Young / Kirk Cousins | **CAR 17 – MIN 30** |
 | Sun 06 Dec 8:20 PM ET | HOU @ **PIT** | 52% | 46% | 46% | 46% | HOU 21 – PIT 22 | PIT by 0.6 / HOU by 2.5 | 43.4 / 36.5 | C.J. Stroud / Mason Rudolph | **HOU 10 – PIT 13** |
-| Mon 07 Dec 8:15 PM ET | DAL @ **SEA** | 65% | 70% | 70% | 70% | DAL 22 – SEA 27 | SEA by 5.2 / SEA by 6.0 | 48.6 / 51.5 | Dak Prescott / Sam Darnold |  |
-
-**Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
-
-- No venue price beats the sportsbook's fair price by 2¢ or more after fees and tax, and no cross-venue arbitrage survives tax.
+| Mon 07 Dec 8:15 PM ET | DAL @ **SEA** | 65% | 70% | 70% | 70% | DAL 22 – SEA 27 | SEA by 5.2 / SEA by 6.0 | 48.6 / 51.5 | Dak Prescott / Sam Darnold | **DAL 10 – SEA 36** |
