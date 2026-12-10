@@ -12,52 +12,53 @@ Updated every morning by a GitHub Actions workflow. Each game shows:
 
 The home team is in **bold**. Probabilities are the home team's chance of winning.
 
-_Updated 2026-12-08 22:15 UTC._
+_Updated 2026-12-10 01:21 UTC._
 
 ## Week 14
 
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
-| Thu 10 Dec 8:15 PM ET | MIN @ **NE** | 39% | 33% | 32% | 30% | MIN 22 – NE 18 | MIN by 3.8 / MIN by 4.5 | 40.3 / 39.5 | Kirk Cousins / Tommy DeVito |  |
-| Sun 13 Dec 1:00 PM ET | ATL @ **CLE** | 60% | 66% | 68% | 68% | ATL 17 – CLE 21 | CLE by 3.6 / CLE by 4.5 | 37.7 / 35.5 | Michael Penix Jr. / Shedeur Sanders |  |
-| Sun 13 Dec 1:00 PM ET | CHI @ **MIA** | 14% | 8% | 8% | 8% | CHI 29 – MIA 14 | CHI by 14.7 / CHI by 16.5 | 42.5 / 43.5 | Caleb Williams / Kyle McCord |  |
+| Thu 10 Dec 8:15 PM ET | MIN @ **NE** | 39% | 33% | 32% | 32% | MIN 22 – NE 18 | MIN by 3.8 / MIN by 4.5 | 40.3 / 39.5 | Kirk Cousins / Tommy DeVito |  |
+| Sun 13 Dec 1:00 PM ET | ATL @ **CLE** | 67% | 62% | 62% | 62% | ATL 16 – CLE 22 | CLE by 5.8 / CLE by 3.5 | 37.3 / 35.5 | Andy Dalton / Shedeur Sanders |  |
+| Sun 13 Dec 1:00 PM ET | CHI @ **MIA** | 14% | 11% | 8% | 8% | CHI 29 – MIA 14 | CHI by 14.7 / CHI by 15.5 | 42.5 / 40.5 | Caleb Williams / Kyle McCord |  |
 | Sun 13 Dec 1:00 PM ET | DEN @ **NYJ** | 37% | 42% | 42% | 42% | DEN 24 – NYJ 20 | DEN by 4.5 / DEN by 3.0 | 44.2 / 42.5 | Bo Nix / Geno Smith |  |
-| Sun 13 Dec 1:00 PM ET | HOU @ **WAS** | 43% | 43% | 42% | 42% | HOU 23 – WAS 21 | HOU by 2.2 / HOU by 2.5 | 44.1 / 44.5 | C.J. Stroud / Jayden Daniels |  |
-| Sun 13 Dec 1:00 PM ET | IND @ **PHI** | 63% | 59% | 60% | 60% | IND 18 – PHI 23 | PHI by 4.6 / PHI by 3.0 | 40.8 / 41.5 | Anthony Richardson / Joe Milton III |  |
-| Sun 13 Dec 1:00 PM ET | KC @ **CIN** | 45% | 43% | 42% | 42% | KC 24 – CIN 23 | KC by 1.7 / KC by 2.5 | 46.9 / 47.5 | Patrick Mahomes / Joe Burrow |  |
-| Sun 13 Dec 1:00 PM ET | NO @ **CAR** | 72% | 69% | 70% | 70% | NO 19 – CAR 27 | CAR by 7.9 / CAR by 5.5 | 45.6 / 45.5 | Spencer Rattler / Bryce Young |  |
+| Sun 13 Dec 1:00 PM ET | HOU @ **WAS** | 43% | 41% | 40% | 40% | HOU 23 – WAS 21 | HOU by 2.2 / HOU by 3.0 | 44.1 / 44.5 | C.J. Stroud / Jayden Daniels |  |
+| Sun 13 Dec 1:00 PM ET | IND @ **PHI** | 63% | 56% | 56% | 56% | IND 18 – PHI 23 | PHI by 4.6 / PHI by 2.5 | 40.8 / 41.5 | Anthony Richardson / Joe Milton III |  |
+| Sun 13 Dec 1:00 PM ET | KC @ **CIN** | 45% | 43% | 42% | 42% | KC 24 – CIN 23 | KC by 1.7 / KC by 2.5 | 46.9 / 46.5 | Patrick Mahomes / Joe Burrow |  |
+| Sun 13 Dec 1:00 PM ET | NO @ **CAR** | 72% | 68% | 70% | 70% | NO 19 – CAR 27 | CAR by 7.9 / CAR by 5.5 | 45.6 / 45.5 | Spencer Rattler / Bryce Young |  |
 | Sun 13 Dec 1:00 PM ET | TB @ **BAL** | 52% | 56% | 56% | 56% | TB 21 – BAL 22 | BAL by 0.5 / BAL by 2.5 | 42.9 / 43.5 | Baker Mayfield / Jacoby Brissett |  |
-| Sun 13 Dec 1:00 PM ET | TEN @ **DET** | 84% | 78% | 80% | 80% | TEN 20 – DET 33 | DET by 13.1 / DET by 7.5 | 52.0 / 54.5 | Cam Ward / Jared Goff |  |
-| Sun 13 Dec 4:05 PM ET | LAC @ **LV** | 54% | 58% | 60% | 60% | LAC 22 – LV 24 | LV by 1.5 / LV by 3.0 | 45.6 / 43.5 | Justin Herbert / Fernando Mendoza |  |
-| Sun 13 Dec 4:25 PM ET | LA @ **SF** | 68% | 69% | 70% | 70% | LA 22 – SF 28 | SF by 6.1 / SF by 5.5 | 49.2 / 46.5 | Matthew Stafford / Brock Purdy |  |
-| Sun 13 Dec 4:25 PM ET | NYG @ **SEA** | 73% | 74% | 74% | 74% | NYG 16 – SEA 25 | SEA by 8.4 / SEA by 7.0 | 40.8 / 40.5 | J.J. McCarthy / Sam Darnold |  |
-| Sun 13 Dec 8:20 PM ET | BUF @ **GB** | 41% | 43% | 44% | 42% | BUF 25 – GB 22 | BUF by 3.0 / BUF by 2.5 | 46.4 / 49.5 | Josh Allen / Jordan Love |  |
-| Mon 14 Dec 8:15 PM ET | PIT @ **JAX** | 73% | 71% | 74% | 72% | PIT 17 – JAX 25 | JAX by 8.3 / JAX by 6.5 | 42.2 / 39.5 | Mason Rudolph / Trevor Lawrence |  |
+| Sun 13 Dec 1:00 PM ET | TEN @ **DET** | 84% | 81% | 80% | 80% | TEN 20 – DET 33 | DET by 13.1 / DET by 9.5 | 52.0 / 54.5 | Cam Ward / Jared Goff |  |
+| Sun 13 Dec 4:05 PM ET | LAC @ **LV** | 54% | 59% | 60% | 58% | LAC 22 – LV 24 | LV by 1.5 / LV by 3.0 | 45.6 / 43.5 | Justin Herbert / Fernando Mendoza |  |
+| Sun 13 Dec 4:25 PM ET | LA @ **SF** | 68% | 70% | 70% | 70% | LA 22 – SF 28 | SF by 6.1 / SF by 5.5 | 49.2 / 46.5 | Matthew Stafford / Brock Purdy |  |
+| Sun 13 Dec 4:25 PM ET | NYG @ **SEA** | 73% | 74% | 76% | 76% | NYG 16 – SEA 25 | SEA by 8.4 / SEA by 7.0 | 40.8 / 40.5 | J.J. McCarthy / Sam Darnold |  |
+| Sun 13 Dec 8:20 PM ET | BUF @ **GB** | 41% | 43% | 44% | 44% | BUF 25 – GB 22 | BUF by 3.0 / BUF by 2.5 | 46.4 / 49.5 | Josh Allen / Jordan Love |  |
+| Mon 14 Dec 8:15 PM ET | PIT @ **JAX** | 73% | 72% | 72% | 72% | PIT 17 – JAX 25 | JAX by 8.3 / JAX by 6.5 | 42.2 / 38.5 | Mason Rudolph / Trevor Lawrence |  |
 
 **Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
 
 - No venue price beats the sportsbook's fair price by 2¢ or more after fees and tax, and no cross-venue arbitrage survives tax.
+- 2 price(s) clear that bar before tax but not after, e.g. CHI@MIA: MIA on kalshi at 0.08 is +2.2c before tax, +0.5c after.
 
 ## Week 15
 
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
-| Thu 17 Dec 8:15 PM ET | SF @ **LAC** | 18% | 12% | 12% | 10% | SF 31 – LAC 18 | SF by 12.5 / SF by 13.5 | 49.2 / 46.5 | ? / ? |  |
-| Sat 19 Dec 5:00 PM ET | SEA @ **PHI** | 32% | 24% | 21% | 23% | SEA 22 – PHI 16 | SEA by 6.2 / SEA by 7.5 | 38.8 / 39.5 | ? / ? |  |
-| Sat 19 Dec 8:20 PM ET | CHI @ **BUF** | 60% | 53% | 55% | 53% | CHI 22 – BUF 25 | BUF by 3.3 / BUF by 1.5 | 46.7 / 51.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | ATL @ **WAS** | 63% | 67% | 68% | 68% | ATL 19 – WAS 23 | WAS by 4.4 / WAS by 5.5 | 41.6 / 42.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | BAL @ **PIT** | 65% | 57% | 57% | 57% | BAL 19 – PIT 24 | PIT by 5.2 / PIT by 2.5 | 42.8 / 40.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | CIN @ **CAR** | 49% | 38% | 38% | 37% | CIN 26 – CAR 25 | CIN by 0.3 / CIN by 3.5 | 50.8 / 50.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | CLE @ **NYG** | 60% | 57% | 59% | 58% | CLE 19 – NYG 22 | NYG by 3.4 / NYG by 2.5 | 40.7 / 40.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | IND @ **TEN** | 57% | 56% | 54% | 55% | IND 22 – TEN 24 | TEN by 2.3 / TEN by 2.5 | 45.5 / 46.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | JAX @ **HOU** | 44% | 48% | 47% | 48% | JAX 24 – HOU 21 | JAX by 2.1 / JAX by 1.5 | 44.8 / 47.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | MIA @ **GB** | 80% | 89% | 91% | 90% | MIA 16 – GB 27 | GB by 11.4 / GB by 14.5 | 42.6 / 43.5 | ? / ? |  |
-| Sun 20 Dec 1:00 PM ET | NO @ **TB** | 65% | 69% | 70% | 68% | NO 18 – TB 23 | TB by 5.2 / TB by 6.0 | 41.1 / 42.5 | ? / ? |  |
-| Sun 20 Dec 4:05 PM ET | NYJ @ **ARI** | 50% | 39% | 42% | 40% | NYJ 23 – ARI 23 | NYJ by 0.1 / NYJ by 3.0 | 45.8 / 45.5 | ? / ? |  |
-| Sun 20 Dec 4:25 PM ET | DAL @ **LA** | 72% | 70% | 72% | 71% | DAL 23 – LA 31 | LA by 7.9 / LA by 6.5 | 53.7 / 51.5 | ? / ? |  |
-| Sun 20 Dec 4:25 PM ET | DEN @ **LV** | 36% | 36% | 32% | 33% | DEN 26 – LV 22 | DEN by 4.7 / DEN by 3.5 | 48.0 / 43.5 | ? / ? |  |
-| Sun 20 Dec 8:20 PM ET | DET @ **MIN** | 49% | 57% | 56% | 56% | DET 23 – MIN 22 | DET by 0.5 / MIN by 2.5 | 44.6 / 45.5 | ? / ? |  |
-| Mon 21 Dec 8:15 PM ET | NE @ **KC** | 67% | 80% | 82% | 82% | NE 20 – KC 26 | KC by 6.0 / KC by 9.5 | 45.1 / 42.5 | ? / ? |  |
+| Thu 17 Dec 8:15 PM ET | SF @ **LAC** | 15% | 12% | 12% | 11% | SF 32 – LAC 18 | SF by 13.8 / SF by 13.5 | 49.4 / 46.5 | Brock Purdy / Justin Herbert |  |
+| Sat 19 Dec 5:00 PM ET | SEA @ **PHI** | 27% | 22% | 22% | 22% | SEA 23 – PHI 15 | SEA by 8.2 / SEA by 7.5 | 38.4 / 40.5 | Sam Darnold / Joe Milton III |  |
+| Sat 19 Dec 8:20 PM ET | CHI @ **BUF** | 59% | 53% | 52% | 52% | CHI 22 – BUF 25 | BUF by 3.0 / BUF by 1.5 | 46.9 / 52.5 | Caleb Williams / Josh Allen |  |
+| Sun 20 Dec 1:00 PM ET | ATL @ **WAS** | 70% | 68% | 66% | 68% | ATL 17 – WAS 24 | WAS by 7.2 / WAS by 5.5 | 41.1 / 42.5 | Andy Dalton / Jayden Daniels |  |
+| Sun 20 Dec 1:00 PM ET | BAL @ **PIT** | 64% | 57% | 58% | 58% | BAL 19 – PIT 24 | PIT by 4.8 / PIT by 2.5 | 42.4 / 40.5 | Jacoby Brissett / Mason Rudolph |  |
+| Sun 20 Dec 1:00 PM ET | CIN @ **CAR** | 45% | 37% | 38% | 38% | CIN 26 – CAR 25 | CIN by 1.6 / CIN by 3.5 | 50.9 / 50.5 | Joe Burrow / Bryce Young |  |
+| Sun 20 Dec 1:00 PM ET | CLE @ **NYG** | 63% | 57% | 58% | 57% | CLE 18 – NYG 22 | NYG by 4.3 / NYG by 3.0 | 40.3 / 40.5 | Shedeur Sanders / J.J. McCarthy |  |
+| Sun 20 Dec 1:00 PM ET | IND @ **TEN** | 61% | 56% | 55% | 54% | IND 21 – TEN 24 | TEN by 3.8 / TEN by 2.5 | 45.0 / 46.5 | Anthony Richardson / Cam Ward |  |
+| Sun 20 Dec 1:00 PM ET | JAX @ **HOU** | 44% | 48% | 48% | 48% | JAX 23 – HOU 22 | JAX by 1.9 / JAX by 1.5 | 44.9 / 47.5 | Trevor Lawrence / C.J. Stroud |  |
+| Sun 20 Dec 1:00 PM ET | MIA @ **GB** | 86% | 89% | 90% | 89% | MIA 14 – GB 28 | GB by 14.8 / GB by 14.5 | 42.1 / 42.5 | Kyle McCord / Jordan Love |  |
+| Sun 20 Dec 1:00 PM ET | NO @ **TB** | 72% | 69% | 69% | 69% | NO 16 – TB 24 | TB by 8.0 / TB by 6.0 | 40.7 / 42.5 | Spencer Rattler / Baker Mayfield |  |
+| Sun 20 Dec 4:05 PM ET | NYJ @ **ARI** | 42% | 39% | 40% | 40% | NYJ 24 – ARI 21 | NYJ by 2.8 / NYJ by 3.0 | 45.5 / 45.5 | Geno Smith / Kedon Slovis |  |
+| Sun 20 Dec 4:25 PM ET | DAL @ **LA** | 72% | 69% | 71% | 72% | DAL 23 – LA 31 | LA by 7.9 / LA by 6.5 | 53.8 / 51.5 | Dak Prescott / Matthew Stafford |  |
+| Sun 20 Dec 4:25 PM ET | DEN @ **LV** | 28% | 35% | 35% | 34% | DEN 28 – LV 20 | DEN by 7.8 / DEN by 4.5 | 47.5 / 43.5 | Bo Nix / Fernando Mendoza |  |
+| Sun 20 Dec 8:20 PM ET | DET @ **MIN** | 52% | 56% | 56% | 56% | DET 22 – MIN 23 | MIN by 0.8 / MIN by 2.5 | 45.0 / 45.5 | Jared Goff / Kirk Cousins |  |
+| Mon 21 Dec 8:15 PM ET | NE @ **KC** | 79% | 81% | 82% | 82% | NE 17 – KC 28 | KC by 10.8 / KC by 9.5 | 44.4 / 42.5 | Tommy DeVito / Patrick Mahomes |  |
 
 **Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
 
