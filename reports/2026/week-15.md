@@ -1,7 +1,5 @@
 # 2026 week 15
 
-_Updated 2026-12-21 20:06 UTC._
-
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
 | Thu 17 Dec 8:15 PM ET | SF @ **LAC** | 17% | 17% | 16% | 16% | SF 32 – LAC 19 | SF by 12.8 / SF by 10.5 | 50.8 / 50.5 | Brock Purdy / Justin Herbert | **SF 31 – LAC 21** |
@@ -19,8 +17,4 @@ _Updated 2026-12-21 20:06 UTC._
 | Sun 20 Dec 4:25 PM ET | DAL @ **LA** | 67% | 66% | 66% | 66% | DAL 24 – LA 30 | LA by 6.1 / LA by 3.5 | 54.0 / 51.5 | Dak Prescott / Matthew Stafford | **DAL 23 – LA 30** |
 | Sun 20 Dec 4:25 PM ET | DEN @ **LV** | 26% | 28% | 26% | 26% | DEN 28 – LV 20 | DEN by 8.7 / DEN by 6.5 | 47.7 / 44.5 | Bo Nix / Fernando Mendoza | **DEN 31 – LV 30** |
 | Sun 20 Dec 8:20 PM ET | DET @ **MIN** | 59% | 63% | 64% | 64% | DET 20 – MIN 24 | MIN by 3.2 / MIN by 3.5 | 44.3 / 45.5 | Jared Goff / Kirk Cousins | **DET 27 – MIN 24** |
-| Mon 21 Dec 8:15 PM ET | NE @ **KC** | 79% | 83% | 84% | 84% | NE 16 – KC 27 | KC by 10.8 / KC by 10.5 | 43.1 / 36.5 | Tommy DeVito / Patrick Mahomes |  |
-
-**Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
-
-- No venue price beats the sportsbook's fair price by 2¢ or more after fees and tax, and no cross-venue arbitrage survives tax.
+| Mon 21 Dec 8:15 PM ET | NE @ **KC** | 79% | 83% | 84% | 84% | NE 16 – KC 27 | KC by 10.8 / KC by 10.5 | 43.1 / 36.5 | Tommy DeVito / Patrick Mahomes | **NE 23 – KC 20** |
