@@ -12,28 +12,28 @@ Updated every morning by a GitHub Actions workflow. Each game shows:
 
 The home team is in **bold**. Probabilities are the home team's chance of winning.
 
-_Updated 2026-12-22 17:52 UTC._
+_Updated 2026-12-23 17:46 UTC._
 
 ## Week 16
 
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
-| Thu 24 Dec 8:15 PM ET | HOU @ **PHI** | 32% | 25% | 24% | 24% | HOU 23 – PHI 17 | HOU by 6.2 / HOU by 7.0 | 40.6 / 36.5 | C.J. Stroud / Joe Milton III |  |
-| Fri 25 Dec 1:00 PM ET | GB @ **CHI** | 64% | 63% | 66% | 64% | GB 22 – CHI 27 | CHI by 4.8 / CHI by 3.5 | 48.5 / 49.5 | Jordan Love / Caleb Williams |  |
+| Thu 24 Dec 8:15 PM ET | HOU @ **PHI** | 32% | 24% | 24% | 24% | HOU 23 – PHI 17 | HOU by 6.2 / HOU by 7.0 | 40.6 / 36.5 | C.J. Stroud / Joe Milton III |  |
+| Fri 25 Dec 1:00 PM ET | GB @ **CHI** | 64% | 61% | 62% | 62% | GB 22 – CHI 27 | CHI by 4.8 / CHI by 3.5 | 48.5 / 48.5 | Jordan Love / Caleb Williams |  |
 | Fri 25 Dec 4:30 PM ET | BUF @ **DEN** | 40% | 39% | 38% | 38% | BUF 26 – DEN 22 | BUF by 3.3 / BUF by 3.0 | 47.7 / 52.5 | Josh Allen / Bo Nix |  |
-| Fri 25 Dec 8:15 PM ET | LA @ **SEA** | 64% | 64% | 66% | 66% | LA 18 – SEA 23 | SEA by 4.7 / SEA by 3.5 | 40.9 / 40.5 | Matthew Stafford / Sam Darnold |  |
+| Fri 25 Dec 8:15 PM ET | LA @ **SEA** | 64% | 63% | 64% | 64% | LA 18 – SEA 23 | SEA by 4.7 / SEA by 3.5 | 40.9 / 40.5 | Matthew Stafford / Sam Darnold |  |
 | Sat 26 Dec 4:30 PM ET | CIN @ **IND** | 37% | 26% | 24% | 24% | CIN 26 – IND 21 | CIN by 4.6 / CIN by 7.0 | 46.4 / 53.5 | Joe Burrow / Anthony Richardson |  |
-| Sat 26 Dec 8:00 PM ET | WAS @ **MIN** | 70% | 73% | 76% | 76% | WAS 17 – MIN 24 | MIN by 7.1 / MIN by 7.0 | 40.5 / 42.5 | Jayden Daniels / Kirk Cousins |  |
-| Sun 27 Dec 1:00 PM ET | ARI @ **NO** | 72% | 70% | 72% | 72% | ARI 20 – NO 27 | NO by 7.8 / NO by 6.5 | 47.0 / 44.5 | Kedon Slovis / Spencer Rattler |  |
-| Sun 27 Dec 1:00 PM ET | CAR @ **PIT** | 39% | 42% | 40% | 40% | CAR 25 – PIT 21 | CAR by 3.8 / CAR by 3.0 | 45.5 / 42.5 | Bryce Young / Will Howard |  |
-| Sun 27 Dec 1:00 PM ET | CLE @ **BAL** | 58% | 57% | 57% | 57% | CLE 20 – BAL 22 | BAL by 2.7 / BAL by 3.0 | 41.8 / 40.5 | Shedeur Sanders / Jacoby Brissett |  |
-| Sun 27 Dec 1:00 PM ET | LAC @ **MIA** | 38% | 34% | 32% | 34% | LAC 22 – MIA 18 | LAC by 4.3 / LAC by 4.5 | 39.8 / 41.5 | Justin Herbert / Kyle McCord |  |
-| Sun 27 Dec 1:00 PM ET | NE @ **NYJ** | 52% | 55% | 55% | 54% | NE 22 – NYJ 23 | NYJ by 0.8 / NYJ by 1.5 | 45.5 / 40.5 | Tommy DeVito / Geno Smith |  |
-| Sun 27 Dec 1:00 PM ET | TB @ **ATL** | 47% | 42% | 42% | 42% | TB 21 – ATL 20 | TB by 0.9 / TB by 3.0 | 41.8 / 42.5 | Baker Mayfield / Daniel Jones |  |
-| Sun 27 Dec 4:05 PM ET | TEN @ **LV** | 48% | 58% | 58% | 58% | TEN 26 – LV 25 | TEN by 0.8 / LV by 2.5 | 51.2 / 51.5 | Cam Ward / Fernando Mendoza |  |
-| Sun 27 Dec 4:25 PM ET | SF @ **KC** | 43% | 40% | 39% | 38% | SF 25 – KC 23 | SF by 2.5 / SF by 3.0 | 48.1 / 46.5 | Brock Purdy / Patrick Mahomes |  |
+| Sat 26 Dec 8:00 PM ET | WAS @ **MIN** | 70% | 73% | 75% | 74% | WAS 17 – MIN 24 | MIN by 7.1 / MIN by 7.0 | 40.5 / 42.5 | Jayden Daniels / Kirk Cousins |  |
+| Sun 27 Dec 1:00 PM ET | ARI @ **NO** | 72% | 70% | 72% | 70% | ARI 20 – NO 27 | NO by 7.8 / NO by 6.0 | 47.0 / 44.5 | Kedon Slovis / Spencer Rattler |  |
+| Sun 27 Dec 1:00 PM ET | CAR @ **PIT** | 39% | 43% | 40% | 40% | CAR 25 – PIT 21 | CAR by 3.8 / CAR by 3.0 | 45.5 / 42.5 | Bryce Young / Will Howard |  |
+| Sun 27 Dec 1:00 PM ET | CLE @ **BAL** | 58% | 58% | 57% | 58% | CLE 20 – BAL 22 | BAL by 2.7 / BAL by 3.0 | 41.8 / 40.5 | Shedeur Sanders / Jacoby Brissett |  |
+| Sun 27 Dec 1:00 PM ET | LAC @ **MIA** | 38% | 36% | 32% | 34% | LAC 22 – MIA 18 | LAC by 4.3 / LAC by 4.5 | 39.8 / 41.5 | Justin Herbert / Kyle McCord |  |
+| Sun 27 Dec 1:00 PM ET | NE @ **NYJ** | 52% | 54% | 55% | 54% | NE 22 – NYJ 23 | NYJ by 0.8 / NYJ by 1.5 | 45.5 / 40.5 | Tommy DeVito / Geno Smith |  |
+| Sun 27 Dec 1:00 PM ET | TB @ **ATL** | 47% | 42% | 40% | 42% | TB 21 – ATL 20 | TB by 0.9 / TB by 3.0 | 41.8 / 42.5 | Baker Mayfield / Daniel Jones |  |
+| Sun 27 Dec 4:05 PM ET | TEN @ **LV** | 48% | 58% | 58% | 58% | TEN 26 – LV 25 | TEN by 0.8 / LV by 3.0 | 51.2 / 51.5 | Cam Ward / Fernando Mendoza |  |
+| Sun 27 Dec 4:25 PM ET | SF @ **KC** | 43% | 38% | 38% | 38% | SF 25 – KC 23 | SF by 2.5 / SF by 3.0 | 48.1 / 46.5 | Brock Purdy / Patrick Mahomes |  |
 | Sun 27 Dec 8:20 PM ET | JAX @ **DAL** | 49% | 35% | 34% | 34% | JAX 25 – DAL 25 | JAX by 0.2 / JAX by 3.5 | 50.4 / 54.5 | Quinn Ewers (Trevor Lawrence out) / Dak Prescott |  |
-| Mon 28 Dec 8:15 PM ET | NYG @ **DET** | 73% | 70% | 72% | 72% | NYG 21 – DET 30 | DET by 8.4 / DET by 6.0 | 51.1 / 50.5 | J.J. McCarthy / Jared Goff |  |
+| Mon 28 Dec 8:15 PM ET | NYG @ **DET** | 73% | 69% | 72% | 70% | NYG 21 – DET 30 | DET by 8.4 / DET by 6.0 | 51.1 / 50.5 | J.J. McCarthy / Jared Goff |  |
 
 **Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
 
@@ -43,22 +43,22 @@ _Updated 2026-12-22 17:52 UTC._
 
 | Kickoff | Game | Model | Sportsbook | Kalshi | Polymarket | Projected score | Favorite by (model / line) | Total (model / line) | Starting QBs | Result |
 |---|---|---:|---:|---:|---:|---|---|---|---|---|
-| Thu 31 Dec 8:15 PM ET | BAL @ **CIN** | 67% | 77% | 76% | 75% | BAL 22 – CIN 27 | CIN by 5.9 / CIN by 7.0 | 49.0 / 51.5 | Jacoby Brissett / Joe Burrow |  |
-| Sun 03 Jan 1:00 PM ET | BUF @ **MIA** | 12% | 8% | 10% | 8% | BUF 31 – MIA 15 | BUF by 15.7 / BUF by 16.5 | 45.5 / 47.5 | Josh Allen / Kyle McCord |  |
-| Sun 03 Jan 1:00 PM ET | DEN @ **NE** | 47% | 36% | – | 36% | DEN 23 – NE 22 | DEN by 1.1 / DEN by 4.5 | 44.1 / 38.5 | Bo Nix / Tommy DeVito |  |
-| Sun 03 Jan 1:00 PM ET | IND @ **CLE** | 63% | 67% | 68% | 68% | IND 17 – CLE 22 | CLE by 4.6 / CLE by 4.5 | 39.2 / 40.5 | Anthony Richardson / Shedeur Sanders |  |
-| Sun 03 Jan 1:00 PM ET | KC @ **LAC** | 29% | 19% | – | 20% | KC 25 – LAC 18 | KC by 7.5 / KC by 8.5 | 43.3 / 46.5 | Patrick Mahomes / Justin Herbert |  |
-| Sun 03 Jan 1:00 PM ET | LA @ **TB** | 39% | 33% | – | 34% | LA 23 – TB 19 | LA by 3.8 / LA by 4.5 | 41.9 / 42.5 | Matthew Stafford / Baker Mayfield |  |
-| Sun 03 Jan 1:00 PM ET | MIN @ **NYJ** | 39% | 36% | 34% | 34% | MIN 22 – NYJ 18 | MIN by 3.6 / MIN by 3.5 | 39.4 / 42.5 | Kirk Cousins / Geno Smith |  |
-| Sun 03 Jan 1:00 PM ET | NO @ **ATL** | 57% | 53% | 53% | 55% | NO 20 – ATL 23 | ATL by 2.4 / ATL by 1.5 | 43.0 / 44.5 | Spencer Rattler / Daniel Jones |  |
-| Sun 03 Jan 1:00 PM ET | NYG @ **DAL** | 60% | 55% | 57% | 57% | NYG 25 – DAL 28 | DAL by 3.3 / DAL by 2.5 | 52.8 / 52.5 | J.J. McCarthy / Dak Prescott |  |
-| Sun 03 Jan 1:00 PM ET | PIT @ **TEN** | 51% | 48% | 47% | 47% | PIT 21 – TEN 21 | TEN by 0.4 / PIT by 1.5 | 41.9 / 40.5 | Will Howard / Cam Ward |  |
-| Sun 03 Jan 1:00 PM ET | SEA @ **CAR** | 44% | 35% | 35% | 35% | SEA 25 – CAR 23 | SEA by 2.0 / SEA by 3.5 | 47.6 / 44.5 | Sam Darnold / Bryce Young |  |
-| Sun 03 Jan 1:00 PM ET | WAS @ **JAX** | 68% | 79% | – | 79% | WAS 18 – JAX 24 | JAX by 6.3 / JAX by 7.5 | 42.2 / 46.5 | Jayden Daniels / Quinn Ewers (Trevor Lawrence out) |  |
-| Sun 03 Jan 4:05 PM ET | LV @ **ARI** | 48% | 42% | 40% | 40% | LV 24 – ARI 23 | LV by 0.7 / LV by 3.0 | 47.4 / 45.5 | Fernando Mendoza / Kedon Slovis |  |
-| Sun 03 Jan 4:25 PM ET | DET @ **CHI** | 59% | 65% | 63% | 64% | DET 24 – CHI 27 | CHI by 2.9 / CHI by 3.5 | 50.4 / 53.5 | Jared Goff / Caleb Williams |  |
-| Sun 03 Jan 8:20 PM ET | PHI @ **SF** | 92% | 90% | 90% | 90% | PHI 14 – SF 33 | SF by 18.8 / SF by 15.5 | 47.3 / 45.5 | Joe Milton III / Brock Purdy |  |
-| Mon 04 Jan 8:15 PM ET | HOU @ **GB** | 62% | 66% | 68% | 66% | HOU 20 – GB 25 | GB by 4.1 / GB by 4.5 | 45.0 / 45.5 | C.J. Stroud / Jordan Love |  |
+| Thu 31 Dec 8:15 PM ET | BAL @ **CIN** | 67% | 74% | 73% | 72% | BAL 22 – CIN 27 | CIN by 5.9 / CIN by 7.0 | 49.0 / 50.5 | Jacoby Brissett / Joe Burrow |  |
+| Sun 03 Jan 1:00 PM ET | BUF @ **MIA** | 12% | 10% | 8% | 8% | BUF 31 – MIA 15 | BUF by 15.7 / BUF by 15.5 | 45.5 / 46.5 | Josh Allen / Kyle McCord |  |
+| Sun 03 Jan 1:00 PM ET | DEN @ **NE** | 47% | 39% | 39% | 40% | DEN 23 – NE 22 | DEN by 1.1 / DEN by 3.5 | 44.1 / 39.5 | Bo Nix / Tommy DeVito |  |
+| Sun 03 Jan 1:00 PM ET | IND @ **CLE** | 63% | 67% | 70% | 70% | IND 17 – CLE 22 | CLE by 4.6 / CLE by 5.5 | 39.2 / 40.5 | Anthony Richardson / Shedeur Sanders |  |
+| Sun 03 Jan 1:00 PM ET | KC @ **LAC** | 29% | 22% | 20% | 20% | KC 25 – LAC 18 | KC by 7.5 / KC by 7.5 | 43.3 / 45.5 | Patrick Mahomes / Justin Herbert |  |
+| Sun 03 Jan 1:00 PM ET | LA @ **TB** | 39% | 35% | 34% | 34% | LA 23 – TB 19 | LA by 3.8 / LA by 4.5 | 41.9 / 42.5 | Matthew Stafford / Baker Mayfield |  |
+| Sun 03 Jan 1:00 PM ET | MIN @ **NYJ** | 39% | 36% | 34% | 36% | MIN 22 – NYJ 18 | MIN by 3.6 / MIN by 3.5 | 39.4 / 42.5 | Kirk Cousins / Geno Smith |  |
+| Sun 03 Jan 1:00 PM ET | NO @ **ATL** | 57% | 52% | 53% | 53% | NO 20 – ATL 23 | ATL by 2.4 / ATL by 1.5 | 43.0 / 45.5 | Spencer Rattler / Daniel Jones |  |
+| Sun 03 Jan 1:00 PM ET | NYG @ **DAL** | 60% | 57% | 55% | 55% | NYG 25 – DAL 28 | DAL by 3.3 / DAL by 2.5 | 52.8 / 52.5 | J.J. McCarthy / Dak Prescott |  |
+| Sun 03 Jan 1:00 PM ET | PIT @ **TEN** | 51% | 44% | 45% | 44% | PIT 21 – TEN 21 | TEN by 0.4 / PIT by 2.5 | 41.9 / 41.5 | Will Howard / Cam Ward |  |
+| Sun 03 Jan 1:00 PM ET | SEA @ **CAR** | 44% | 37% | 36% | 36% | SEA 25 – CAR 23 | SEA by 2.0 / SEA by 3.5 | 47.6 / 46.5 | Sam Darnold / Bryce Young |  |
+| Sun 03 Jan 1:00 PM ET | WAS @ **JAX** | 68% | 78% | 80% | 80% | WAS 18 – JAX 24 | JAX by 6.3 / JAX by 7.5 | 42.2 / 46.5 | Jayden Daniels / Quinn Ewers (Trevor Lawrence out) |  |
+| Sun 03 Jan 4:05 PM ET | LV @ **ARI** | 48% | 40% | 39% | 40% | LV 24 – ARI 23 | LV by 0.7 / LV by 3.0 | 47.4 / 45.5 | Fernando Mendoza / Kedon Slovis |  |
+| Sun 03 Jan 4:25 PM ET | DET @ **CHI** | 59% | 62% | 63% | 62% | DET 24 – CHI 27 | CHI by 2.9 / CHI by 3.5 | 50.4 / 52.5 | Jared Goff / Caleb Williams |  |
+| Sun 03 Jan 8:20 PM ET | PHI @ **SF** | 92% | 90% | 90% | 90% | PHI 14 – SF 33 | SF by 18.8 / SF by 16.5 | 47.3 / 46.5 | Joe Milton III / Brock Purdy |  |
+| Mon 04 Jan 8:15 PM ET | HOU @ **GB** | 62% | 66% | 67% | 66% | HOU 20 – GB 25 | GB by 4.1 / GB by 4.5 | 45.0 / 46.5 | C.J. Stroud / Jordan Love |  |
 
 **Price checks** (after fees and tax; taxes: gambling treatment, wins taxed 42.0%, losses save 31.5% (federal 35% x 90% deductible; state 6.99%, losses not deductible)):
 
